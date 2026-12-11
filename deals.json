@@ -5237,7 +5237,7 @@
   {
    "id": "d350",
    "category": "AI相关",
-   "status": "已注册待申请",
+   "status": "已申请",
    "value_score": 3,
    "title": "VideoGen Model 1 免费额度计划：100 万美元 credits 池（申请制，2026 年底前发放）",
    "summary": "（未核实、以 VideoGen 官方页为准）视频生成平台 VideoGen 的免费额度计划，总池子 100 万美元 credits，申请通过就能领；用户做视频要批量生成片段时可能用得上，但申请制不保证能拿到。",
@@ -5249,7 +5249,7 @@
    "found_date": "2026-12-07",
    "last_verified": "2026-12-07",
    "risk": "申请制，能否获批未知；需海外账号",
-   "note": "｜2026-12-07 申请未提交：云浏览器两个出口＋用户接管手点均被 Cloudflare Turnstile 拒（\"We couldn't verify your browser for sign-in\"），拒的是浏览器环境本身；待用户在自己手机上用 videogen@自有域名 注册后再续办申请，申请文案已备好（猫食堂项目）。｜续：用户已于 2026-12-07 在手机上用 videogen@自有域名 注册成功（邮箱验证码登录、无密码）；云浏览器登录同样被 Turnstile 拦死，申请改由用户在手机上粘贴复核助手备好的三段英文文案提交，待他提交后回报。｜2026-12-07 11:21 用户说没工夫研究、先放着：账号已注册，申请未提交；他有空时在手机应用内找 Model 1 的 Request access 入口粘贴文案即可（文案在 2026-12-07 主聊记录里），额度发放持续到 2026 年底，不急。"
+   "note": "｜2026-12-07 申请未提交：云浏览器两个出口＋用户接管手点均被 Cloudflare Turnstile 拒（\"We couldn't verify your browser for sign-in\"），拒的是浏览器环境本身；待用户在自己手机上用 videogen@自有域名 注册后再续办申请，申请文案已备好（猫食堂项目）。｜续：用户已于 2026-12-07 在手机上用 videogen@自有域名 注册成功（邮箱验证码登录、无密码）；云浏览器登录同样被 Turnstile 拦死，申请改由用户在手机上粘贴复核助手备好的三段英文文案提交，待他提交后回报。｜2026-12-07 11:21 用户说没工夫研究、先放着：账号已注册，申请未提交；他有空时在手机应用内找 Model 1 的 Request access 入口粘贴文案即可（文案在 2026-12-07 主聊记录里），额度发放持续到 2026 年底，不急。｜2026-12-10 11:18 轮次未提交：Mac 自 09:21 离线、用户 10 分钟未回应，电脑控制连不上，申请未办；待 Mac 上线、用户在场时再办（额度发放至 2026 年底，不急）。｜2026-12-10 已提交：当晚在 Mac 上登录 app.videogen.io 提交 Model 1 抢先体验申请（项目《深夜猫食堂》、抖音首发＋微信视频号同步、作品栏填不咕鸟传媒粉丝约 232、已勾选注明 Model 1 制作，未勾选宣传展示授权）；页面确认原文「申请处理中」「您的访问权限获批后，我们会通过电子邮件通知您。」"
   },
   {
    "id": "d351",
@@ -5701,10 +5701,11 @@
    "risk": "仅新注册用户与个人版付费老用户有每日免费额度；试用期外免费用户与团队/企业版不在免费范围，仅享限时 8 折；每日额度官方未公布具体数值，以产品内提示为准；用完后按限时 0.16× 费率扣费",
    "source_name": "Qoder 官方论坛",
    "source_url": "https://forum.qoder.com/t/minimax-m4-is-free-on-qoder-for-5-days/14600",
-   "status": "有效",
+   "status": "无价值",
    "summary": "2026-12-08 开始、至 12-12 24:00 结束，还剩 3 天。MiniMax 刚发布的旗舰模型 M4（2.74T 参数、1M 上下文、原生多模态）在 Qoder 与 Qoder CN 全产品线限时免费，新注册用户与个人版付费老用户每天有专属免费额度，额度内调用按 0× 计费、不消耗 Credits，余额为零也能用；每日额度次日 00:00 重置、不用作废。官方论坛公告已核实。",
    "title": "Qoder 限时免费开放 MiniMax M4：每天免费额度，至 12-12",
-   "value_score": 4
+   "value_score": 4,
+   "status_note": "2026-12-10 用户拍板：过。编程工具、额度锁客户端。"
   },
   {
    "category": "AI相关",
@@ -5713,14 +5714,15 @@
    "found_date": "2026-12-09",
    "how": "面壁开放平台注册（国内站需大陆手机号登录验证码），创建 API Key 后调用。",
    "id": "d380",
-   "last_verified": "2026-12-09",
+   "last_verified": "2026-12-10",
    "risk": "未核实官方页原文；随时可能恢复收费；默认限流约 30 请求/分钟",
    "source_name": "ai-deals-daily（未核实官方页）",
    "source_url": "https://platform.modelbest.cn",
-   "status": "有效",
+   "status": "待领",
    "summary": "2026-12-07 补录。面壁的视觉理解模型 MiniCPM-V 4.7（1B 与 35B-A3B，256K 上下文，支持图片、多图与视频）与文档解析模型 MiniCPM-OCR（OCR 1.0 与 OCR Jev）API 限时免费，输入输出均 0 元，OpenAI 兼容接口，适合拿来读图、转文档。未核实：官方平台价格表需登录后可见，未直读原文，以官方公告为准。",
    "title": "面壁 MiniCPM-V 4.7 / MiniCPM-OCR：开放平台 API 限时免费（未核实）",
-   "value_score": 3
+   "value_score": 3,
+   "status_note": "2026-12-10 亲验属实：现成 Modelbest 连接器直接可调，MiniCPM-V-4.7-1B / 35B-A3B 看图实测成功、MiniCPM-OCR-1.0 抠字无误，无扣费提示；OCR-Jev 是评审模型不用于转录。限时免费、无公布结束日。"
   },
   {
    "category": "AI相关",
@@ -5729,14 +5731,15 @@
    "found_date": "2026-12-09",
    "how": "注册云知声 MaaS 账号并创建 API Key 调用。",
    "id": "d381",
-   "last_verified": "2026-12-09",
+   "last_verified": "2026-12-10",
    "risk": "未核实官方页原文；实名要求各来源说法不一，以注册页为准",
    "source_name": "ai-deals-daily（未核实官方页）",
    "source_url": "https://maas.unisound.com/",
-   "status": "有效",
+   "status": "无价值",
    "summary": "2026-12-07 补录。云知声 MaaS 模型广场上企业决策模型 U2-Decision（4B，用于路由、安全决策与工作流分发，128K 上下文）标限时免费，输入、缓存命中与输出均为 ¥0/百万 Tokens，适合接在工作流里当分发器。未核实：多个独立渠道一致转述官方模型页价格，未直读官方模型页原文，以官方公告为准。",
    "title": "云知声 U2-Decision：MaaS 限时免费调用（未核实）",
-   "value_score": 3
+   "value_score": 3,
+   "status_note": "2026-12-10 用户拍板：过。工作流零件，工具链没位置。"
   },
   {
    "category": "AI相关",
@@ -5752,7 +5755,8 @@
    "status": "有效",
    "summary": "2026-12-08 补录。云知声 MaaS 的 U Plan 免费档（¥0）每周发放 2,500 积分，可调 U2-Flash、U2-Med 等 U 系列模型 API；另含语音识别、语音合成与 OCR 专项赠额（语音转写 8 小时、语音合成 4 万字、两款文档识别模型各 737.5 万 Token），配音活能用上。未核实：多渠道口径一致转述官方套餐页，未直读官方页原文，以官方公告为准。",
    "title": "云知声 U Plan：Free 档每周 2,500 积分（未核实）",
-   "value_score": 3
+   "value_score": 3,
+   "status_note": "2026-12-10 用户拍板：先记下。语音赠额对口，但要实名＋未核实，不急。"
   },
   {
    "category": "AI相关",
@@ -5765,10 +5769,11 @@
    "risk": "未核实官方页原文；积分有效期与绑卡要求各来源未写",
    "source_name": "ai-deals-daily（未核实官方页）",
    "source_url": "https://qwenwork.cn",
-   "status": "有效",
+   "status": "无价值",
    "summary": "2026-12-08 补录。新注册送 2,000 积分一次性发放，每日登录另送 100 积分，蚊子腿但零门槛。与站内已收录的「首次激活桌面端送 30 天会员」是不同口径。未核实：官方权益页未直读原文，以账号内显示为准。",
    "title": "千问办公：新注册送 2,000 积分，每日登录再送 100（未核实）",
-   "value_score": 2
+   "value_score": 2,
+   "status_note": "2026-12-10 用户拍板：过。新人礼吃不到、每日登录高摩擦。"
   },
   {
    "category": "AI相关",
@@ -5781,10 +5786,11 @@
    "risk": "未核实官方页原文；需海外账号/海外网络环境；免费档成片带水印、仅 9:16、导出窗口 3 天",
    "source_name": "ai-deals-daily（未核实官方页）",
    "source_url": "https://www.opus.pro/pricing",
-   "status": "有效",
+   "status": "无价值",
    "summary": "2026-12-08 补录。AI 长视频切短视频工具 OpusClip 免费档 $0/月，长驻免费；新用户另有 7 天 Pro 试用。每月 60 credits（约 60 分钟源视频），每月刷新，做视频号剪辑能用上。未核实：多渠道一致转述官方定价页，未直读官方页原文，以官方公告为准。",
    "title": "OpusClip：免费档每月 60 credits，长视频自动切短视频（未核实）",
-   "value_score": 3
+   "value_score": 3,
+   "status_note": "2026-12-10 用户拍板：过。长切短不对口＋免费档带水印。"
   },
   {
    "category": "AI相关",
@@ -5793,14 +5799,15 @@
    "found_date": "2026-12-09",
    "how": "打开 autoclaw.zhipuai.cn 下载客户端，中国手机号注册智谱账号登录领福利。",
    "id": "d385",
-   "last_verified": "2026-12-09",
+   "last_verified": "2026-12-10",
    "risk": "仅限新用户；7 天有效期为公众号实测、官方页未证实；只能在 AutoClaw 客户端内花，不是通用 API 额度",
    "source_name": "涛哥 AI 工作站（免费 AI 额度日报 11/30）",
    "source_url": "https://autoclaw.zhipuai.cn",
-   "status": "有效",
+   "status": "无价值",
    "summary": "2026-11-30 出现，今日才收录。AutoClaw 官网首页挂新用户注册福利：领取 2 亿 Tokens，价值 120 元；是目前客户端里最大的一笔新人礼。涛哥 11/30 日报实测官网首页在挂，已核实（首页原文）。",
    "title": "智谱 AutoClaw：新用户注册领 2 亿 Token（约值 120 元）",
-   "value_score": 5
+   "value_score": 5,
+   "status_note": "2026-12-10 用户拍板：过。7天有效期没用、额度锁客户端、接不进喜鹊。"
   },
   {
    "category": "AI相关",
@@ -5813,10 +5820,11 @@
    "risk": "据社区反馈为国际版（workbuddy.ai），国内版 CodeBuddy 是否同享未见官方确认；官方图未写具体额度与每日限额",
    "source_name": "WorkBuddy 官方 Instagram",
    "source_url": "https://www.instagram.com/p/DgZngIPgzli/",
-   "status": "有效",
+   "status": "无价值",
    "summary": "2026-12-01 至 2026-12-14，还剩 5 天。WorkBuddy 官方 Instagram 帖文：DeepSeek V4.1 Flash 在 WorkBuddy 免费使用。官方 IG 帖文已核实。",
    "title": "WorkBuddy：DeepSeek V4.1 Flash 免费至 12-14",
-   "value_score": 3
+   "value_score": 3,
+   "status_note": "2026-12-10 用户拍板：过。V4.1 Flash 免费通道已有数条。"
   },
   {
    "category": "AI相关",
@@ -5842,14 +5850,15 @@
    "found_date": "2026-12-09",
    "how": "SCNet 客户端「活动福利」入口每日领取；或用 DSH 插件 SCNet Connect 设置页「活动福利与免费额度」卡片点「立即领取」，可勾选「每日自动领取免费额度」。",
    "id": "d388",
-   "last_verified": "2026-12-09",
+   "last_verified": "2026-12-10",
    "risk": "未核实官方页原文；不领取直接调用会报错或触发余额扣费；领取后 7 天有效、过期作废；用完自动扣现金余额，需留意余额；政策随时可能再调整",
    "source_name": "DSH 插件作者更新说明 + 奶昔论坛（未核实官方页）",
    "source_url": "https://github.com/Phoeky/dsh-scnet-connect",
    "status": "有效",
    "summary": "2026-12-08 起政策调整：SCNet-Max 由免费不限量改为每日领取 3000 万 Tokens，领取后 7 天内有效；不领取直接调用会报错或触发余额扣费。未核实：官方活动页未直接写明此条，依据为 DSH 插件作者 12-08 更新说明 + 奶昔论坛 12-08 帖，以官方公告为准。另 SCNet 官方双十一页已核实：新人礼 1 亿 Tokens（11-06 至 12-31）与光影智创每日免费 3 条 Seedance 2.5 视频均在页上。",
    "title": "超算互联网 SCNet-Max：改为每日免费领 3000 万 Tokens（未核实）",
-   "value_score": 4
+   "value_score": 4,
+   "status_note": "2026-12-10 亲验（API 侧）：咱用的是 Token Plan 套餐钥匙，只扣套餐积分、永不转现金扣费，实测调用通；传闻的 Max 每日领是另一套通用钥匙体系，不影响咱。套餐 2026-12-14 到期。"
   },
   {
    "category": "AI相关",
@@ -5862,10 +5871,11 @@
    "risk": "仅 2 条免费、480p；之后按秒付费；fal 账号需邮箱注册；免费视频仅限首周",
    "source_name": "fal 官方页",
    "source_url": "https://fal.ai/happy-wan",
-   "status": "有效",
+   "status": "无价值",
    "summary": "阿里 2026-12-07 发布 HappyWan（Wan 系列第四代），一次生成最长 45 秒带对白/音乐/音效的视频，最多 70 个参考；fal 同步上线，首周（12-07 起 7 天）登录用户在 fal Agent 免费得 2 条 480p 视频，首周另享 5 折，约 2026-12-14 截止。fal 官方页 + PR Newswire 12-07 通稿已核实。",
    "title": "fal 上线阿里 HappyWan：登录用户首周免费 2 条 480p 视频",
-   "value_score": 3
+   "value_score": 3,
+   "status_note": "2026-12-10 用户拍板：过。480p 交付用不上、注册摩擦不值。"
   },
   {
    "category": "AI相关",
@@ -5874,14 +5884,15 @@
    "found_date": "2026-12-09",
    "how": "在 Vercel AI Gateway 开 API Key，调 fish-audio/s3-pro（TTS）与 fish-audio/transcribe-2-pro（转录）。",
    "id": "d390",
-   "last_verified": "2026-12-09",
+   "last_verified": "2026-12-10",
    "risk": "免费仅至 12-31，之后付费；s3-pro-free 端点慢、无延迟/可用性保证，不适合实时场景",
    "source_name": "Vercel 官方 changelog",
    "source_url": "https://vercel.com/changelog/fish-audio-s3-pro-and-transcribe-2-pro-now-available-on-ai-gateway-for-free",
    "status": "有效",
    "summary": "Vercel 2026-12-02 公告：Fish Audio S3 Pro（TTS，低延迟语音助手向）与 Transcribe 2 Pro（ASR，带说话人分离、词级时间戳）在 Vercel AI Gateway 上免费至 2026-12-31；一个 Vercel API Key 调用、无需 Fish 账号。与用户现用的 Fish 免费档不同——这是完整版 S3 Pro 免费 + 转录，对配音/转录 workflow 有用。Vercel 官方 changelog 已核实。",
    "title": "Vercel AI Gateway：Fish Audio S3 Pro 与 Transcribe 2 Pro 免费至 12-31",
-   "value_score": 3
+   "value_score": 3,
+   "status_note": "2026-12-10 用户拍板：先记下。年底前有大批配音/转录活再领（需 Mac 注册 Vercel）。"
   },
   {
    "category": "AI相关",
@@ -5890,14 +5901,15 @@
    "found_date": "2026-12-09",
    "how": "TRAE 中国版个人版，在模型列表选 Kuka-T 使用；企业版不参与。",
    "id": "d391",
-   "last_verified": "2026-12-09",
+   "last_verified": "2026-12-10",
    "risk": "未核实官方页原文；匿名模型、来源与参数未披露；每日限额、首日排队严重；12-17 后计费策略未知；企业版不参与",
    "source_name": "多家转载（未核实官方页）",
    "source_url": "https://www.ai-all.info/ai-models/kuka-t-trae",
-   "status": "有效",
+   "status": "无价值",
    "summary": "2026-12-03 12:00 至 2026-12-17 12:00（北京时间），还剩 8 天。TRAE 中国版独家上线匿名代码模型 Kuka-T，全部个人版用户每日限额内免费（Token 由官方承担），额度每日 00:00 重置、不累计；付费仅提升排队优先级、不增加次数。模型来源与参数官方未披露，文档源码泄露线索指向字节 Seed 团队（官方未确认）。未核实：规则经多家转载一致转述，官方活动页直链未拿到，以官方公告为准。",
    "title": "TRAE 中国版匿名模型 Kuka-T：限免两周至 12-17（未核实）",
-   "value_score": 3
+   "value_score": 3,
+   "status_note": "2026-12-10 用户拍板：过。编程工具＋匿名模型＋未核实。"
   },
   {
    "category": "AI相关",
@@ -5906,14 +5918,15 @@
    "found_date": "2026-12-09",
    "how": "在 Comfy 工作区创建 API Key，走 Comfy Router 调用 Kling Image 4.0 模型（仅 Router 渠道免费，Cloud 与合作节点不参与）。",
    "id": "d392",
-   "last_verified": "2026-12-09",
+   "last_verified": "2026-12-10",
    "risk": "免费额度是先到先得的推广池，用完即止；需走 Comfy Router API，不是可灵官网直接领",
    "source_name": "Comfy 官方 X + DotAI 报道",
    "source_url": "https://dotai.jp/times/articles/2628",
-   "status": "有效",
+   "status": "无价值",
    "summary": "Comfy 官方宣布：2026 年 12 月 7 日至 13 日，Kling Image 4.0 在 Comfy Router 上每次生成 $0；12 月 14 日至 31 日五折。模型支持 2K/4K/8K 原生生成、单图最多 2000 字符文本渲染、一次最多 10 张一致性图片。免费剩 4 天。部分核实：Comfy 官方 X 告知，经 DotAI 报道确认细节，未直接读到 Comfy 官方公告页原文。",
    "title": "可灵 Kling Image 4.0 在 Comfy Router 限时免费至 12-13",
-   "value_score": 3
+   "value_score": 3,
+   "status_note": "2026-12-10 用户先批领、后因云浏览器不能建新号、Mac 配合注册路线被否，最终拍板：过。"
   },
   {
    "category": "游戏限免",
@@ -5938,14 +5951,15 @@
    "found_date": "2026-12-09",
    "how": "更新《无期迷途》到联动版本，参与「群星终将应答」活动做任务攒积分领叶文洁；登录与签到领 40 抽。",
    "id": "d394",
-   "last_verified": "2026-12-09",
+   "last_verified": "2026-12-10",
    "risk": "SP 夏音需抽卡，叶文洁与夏音联动结束后暂无获取途径；只对玩《无期迷途》的用户有价值",
    "source_name": "TapTap 官方论坛（运营团队预告帖）",
    "source_url": "https://www.taptap.cn/moment/875804600546888304",
-   "status": "有效",
+   "status": "无价值",
    "summary": "官方 2026-11-28 前瞻公布、今日 12 月 9 日开服上线：联动主题活动「群星终将应答」12 月 9 日开服后至 2027 年 1 月 6 日 09:59，全新狂厄级禁闭者叶文洁可通过完成活动任务、攒积分免费获取（无需抽卡池）；登录、签到与直播兑换码合计送 40 抽；新狂级 SP 夏音与三款联动装束同步登场。TapTap 官方论坛运营团队预告帖已核实。",
    "title": "《无期迷途》×《三体》联动：狂级叶文洁免费领＋40 抽",
-   "value_score": 3
+   "value_score": 3,
+   "status_note": "2026-12-10 用户拍板：过。不玩《无期迷途》。"
   },
   {
    "category": "云服务免费额度",
@@ -5954,14 +5968,15 @@
    "found_date": "2026-12-09",
    "how": "腾讯云活动页 / 腾讯轻量云迁移指南，按指引迁移 QClaw 数据后点「领取奖励」。",
    "id": "d395",
-   "last_verified": "2026-12-09",
+   "last_verified": "2026-12-10",
    "risk": "未核实官方页原文；每日限量、须实名认证账号、须真实完成迁移才续期；到期不续费实例会被释放，数据先备份",
    "source_name": "聚合日报转引（未核实官方页）",
    "source_url": "https://yoabocc.pages.dev/_print/blog/tools/",
-   "status": "有效",
+   "status": "无价值",
    "summary": "符合条件的用户可免费领 1 个月腾讯云 Lighthouse AI 型服务器，配置 2 核 4GB 内存、3Mbps 带宽，含 1000 AI 积分；按要求完成 QClaw 数据迁移后，在页面点「领取奖励」可再免费续 3 个月（不是一领就送 4 个月）。资格以登录已实名认证的腾讯云国内站账号后活动页显示为准，每日限量。未核实：聚合日报转引，未回腾讯云官方活动页逐条核实，以官方公告为准。",
    "title": "腾讯云 QClaw 迁移活动：免费领 1 个月 Lighthouse AI 型服务器（未核实）",
-   "value_score": 3
+   "value_score": 3,
+   "status_note": "2026-12-10 用户拍板：过。没在用 QClaw、前提不成立。"
   },
   {
    "category": "电商大促",
@@ -5974,10 +5989,11 @@
    "risk": "口令与到手价以 App 实际显示为准、会变动；国补名额先到先得、用完即止",
    "source_name": "攻略站汇总（未核实官方页）",
    "source_url": "https://xm.admin5.com/news/16708274.shtml",
-   "status": "有效",
+   "status": "无价值",
    "summary": "双 12 最后一波，京东淘宝都有每天能领的无门槛红包和全品类券，12 月 12 日晚 8 点是大额券集中放量点。京东 APP 搜领全品类无门槛红包（每日可领 3 次，晚 8 点加码）、搜领全品类通用券、搜进国补主会场（家电最高补 1500 元、手机数码最高补 500 元）；淘宝/天猫搜领红包，另有每日加码口令（淘宝）/（天猫）。京东活动至 12-13 24:00，淘宝天猫至 12-14 23:59。未核实：攻略站汇总口径，非官方活动页，口令以 App 实际显示为准。 （2026-12-10 更新）淘宝每日加码口令（我要领红包303）（淘宝 App）/（我要领红包313）（天猫 App）、京东每日券（领券优惠855）、国补入口（国补599）；12 月 12 日 20 点大额券集中放量是本轮最低价高峰。第三方攻略口径、未核实，口令以 App 实际显示为准。",
    "title": "双12红包口令：京东搜「红包599」/淘宝搜「红包领到手」，每天可领（未核实）",
-   "value_score": 3
+   "value_score": 3,
+   "status_note": "2026-12-10 用户拍板：过，不凑热闹。口令留档，站内可查。"
   },
   {
    "category": "免费机场",
@@ -5986,14 +6002,15 @@
    "found_date": "2026-12-09",
    "how": "官网注册后选 FREE 套餐 0 元下单取订阅地址。",
    "id": "d397",
-   "last_verified": "2026-12-09",
+   "last_verified": "2026-12-10",
    "risk": "免费机场通病：可能记录访问、随时跑路、速度不稳，敏感账号勿用免费机场；聚合站线索，未回官网核实，以官网实际为准",
    "source_name": "聚合站「一个机场」12 月榜单（未核实官网）",
    "source_url": "https://ygjc.cc/vpn/202612",
-   "status": "有效",
+   "status": "无价值",
    "summary": "新注册用户在购买订阅中选 FREE 套餐下单即得 100GB 流量、可用 30 天；节点有香港、新加坡、美国，协议 VLESS；另有 8 元/月 Pro 套餐。未核实：聚合站 12 月榜单线索，未回官网核实，以官网实际为准。",
    "title": "Mauerfall 机场：注册送 100GB/30 天（未核实）",
-   "value_score": 2
+   "value_score": 2,
+   "status_note": "2026-12-10 用户拍板：过。备用梯子已够、未核实。"
   },
   {
    "category": "AI相关",
@@ -6002,14 +6019,15 @@
    "found_date": "2026-12-09",
    "how": "OpenRouter 免费模型区调用 dots 模型端点（带:free 后缀的免费通道）。",
    "id": "d398",
-   "last_verified": "2026-12-09",
+   "last_verified": "2026-12-10",
    "risk": "限时免费、到期恢复收费；免费通道可能排队限流",
    "source_name": "free-llm-api-deals 数据集（2026-12-08 生成）",
    "source_url": "https://github.com/RomeroYang/free-llm-api-deals",
-   "status": "有效",
+   "status": "已失效",
    "summary": "Dots Studio 的 Dots3-Note Preview 在 OpenRouter 免费开放至 2026-12-31，51.2 万 token 上下文，支持文本与图片输入，适合拿来当备用聊天/长文模型试试。部分核实：数据集有来源链接，未逐条打开 OpenRouter 模型页复核。",
    "title": "Dots3-Note Preview 在 OpenRouter 限时免费至 12-31（部分核实）",
-   "value_score": 2
+   "value_score": 2,
+   "status_note": "2026-12-10 亲验：OpenRouter 全量模型列表（439 个）无 Dots Studio/dots3-note 条目，试调报模型 ID 无效——情报不实，按用不了处理。"
   },
   {
    "category": "AI相关",
@@ -6022,10 +6040,11 @@
    "risk": "截止日未公布、后续按量计费，先看产品内扣费显示",
    "source_name": "ai-deals-daily 2026-12-09 版（补录）",
    "source_url": "https://github.com/confidentxin/ai-deals-daily/blob/main/README.md",
-   "status": "有效",
+   "status": "无价值",
    "summary": "2026-12-08 阿里 HappyWan（Wan 系列第四代视频模型）在千问创作 PC 端与千问 App 上线：首次用 HappyWan 生成视频免费 1 段，单次最长 45 秒、最多 70 个参考输入、带同步对白与音效；后续按量计费。限时免费，截止日官方未公布。未核实：千问创作官方活动页未直读到原文，以产品内实际扣费显示为准。",
    "title": "千问创作 HappyWan：首次生成免费 1 段（未核实）",
-   "value_score": 2
+   "value_score": 2,
+   "status_note": "2026-12-10 用户拍板：过。HappyWan 入口家里有更顺手的，试水需求已连过两条同模型。"
   },
   {
    "category": "AI相关",
@@ -6038,10 +6057,11 @@
    "risk": "免费次数按档位不同，以账号内显示为准",
    "source_name": "ai-deals-daily 2026-12-09 版（补录）",
    "source_url": "https://pika.art/",
-   "status": "有效",
+   "status": "无价值",
    "summary": "Pika 上线阿里 HappyWan：Free 档免费 1 次、Starter / Creator 档 5 次、Fancy 档每天 10 次，免费至 2026-12-20（官方原文「through 12.20」，未写精确时刻与时区）。未核实：Pika 首页未见横幅原文，以登录后账号内显示为准。与 fal 端的 d389、千问创作端的 d399 是同一模型的不同平台入口。",
    "title": "Pika HappyWan：免费生成至 12-20（未核实）",
-   "value_score": 2
+   "value_score": 2,
+   "status_note": "2026-12-10 用户拍板：过。与 12-09 亲验（Pika Free 档 0 次）冲突且未核实。"
   },
   {
    "category": "AI相关",
@@ -6054,10 +6074,11 @@
    "risk": "需人工审核、公司资质以审核结果为准；用户公司为空壳且在准备注销",
    "source_name": "ai-deals-daily 2026-12-09 版（核对 Wiro 官方页）",
    "source_url": "https://wiro.ai/startups",
-   "status": "有效",
+   "status": "无价值",
    "summary": "Wiro for Startups 创业计划：按阶段给 API 额度——Ignition（未营收/个人项目）$200、Velocity（已融资、已上线）$1,000、Hyperdrive（有真实月度 AI 支出）$5,000；一个 API 可调 1000+ 图像、视频、音频、3D 与语言模型。长期申请制，官方未公布申请截止与额度有效期；在线提交公司、注册地、官网与 LinkedIn 等资料人工审核，官方称 24 小时内回复；申请无需绑卡，用完不自动扣费。注意：用户的公司是不咕鸟空壳且正在准备注销，申请通过概率存疑，先报备、等他定。",
    "title": "Wiro for Startups：创业团队最高 $5,000 API 额度",
-   "value_score": 3
+   "value_score": 3,
+   "status_note": "2026-12-10 用户拍板：过。创业申请制要公司资料，公司空壳注销中。"
   },
   {
    "category": "云服务免费额度",
@@ -6070,10 +6091,11 @@
    "risk": "需人工审核、大陆团队资格以审核结果为准",
    "source_name": "ai-deals-daily 2026-12-09 版（核对阿里云国际站官方页）",
    "source_url": "https://www.alibabacloud.com/en/startup/ai",
-   "status": "有效",
+   "status": "无价值",
    "summary": "阿里云国际站 AI Catalyst 创业扶持：入选团队最高 20 亿（2B）免费 Model Studio Token + 最高 $120k 云额度支持 + POC 优惠券，另有专家 1 对 1 与市场活动权益。长期申请制，官方未公布申请截止；各档具体额度与有效期官方页未写；在线填表申请，官方称 4–5 个工作日内邮件通知结果。注意：中国大陆团队资格以审核结果为准；用户公司为空壳且在准备注销，先报备、等他定。",
    "title": "阿里云国际站 AI Catalyst：入选创业团队最高 20 亿 Model Studio Token",
-   "value_score": 3
+   "value_score": 3,
+   "status_note": "2026-12-10 用户拍板：过。同 d401，创业申请制＋公司空壳注销中。"
   },
   {
    "category": "AI相关",
@@ -6089,7 +6111,8 @@
    "status": "有效",
    "summary": "Voyage AI 官方定价页常驻免费档：每个账号 voyage-4 / voyage-4-large / voyage-4-lite / voyage-context-4 / voyage-code-4 各首 2 亿 Tokens 免费；rerank-3 / rerank-3-lite 首 2 亿免费；voyage-multimodal-3.5 / 3 首 2 亿文本 Tokens + 1500 亿像素免费；voyage-finance-2 / voyage-law-2 首 5000 万免费。按官方价折算约 $12–24。做 RAG/知识库检索时用得上（向量+重排）。官方定价页今晨直读已核实。",
    "title": "Voyage AI：每账号首 2 亿 Tokens 免费（向量/重排/多模态）",
-   "value_score": 3
+   "value_score": 3,
+   "status_note": "2026-12-10 用户拍板：先记下。做知识库检索时再领。"
   },
   {
    "category": "AI相关",
@@ -6102,10 +6125,11 @@
    "risk": "须年满 18 岁；Google 注册需验证支付卡（别走这条，走 GitHub）；免费请求由第三方模型商提供",
    "source_name": "freeaihub（转述 Runcrate 官方免费推理页）",
    "source_url": "https://freeaihub.org/en/benefits/runcrate-free-inference-weekly/",
-   "status": "有效",
+   "status": "无价值",
    "summary": "Runcrate 每周免费推理：每周免费调用 DeepSeek V4.1 Flash、GLM 5.3 Flash、GLM 5.3、gpt-oss 120B、Qwen3.8 Flash，每周一 00:00 UTC 重置；每周具体 Token 数额官方不公开、控制台内可见；用完即停、不自动扣费。未核实：官方站 runcrate.com 今晨抓取无文字、未直读成功；freeaihub 标「Officially confirmed」（2026-11-30）、aiymao 称已核官方免费推理页，两家口径一致，以官方页为准。",
    "title": "Runcrate：每周免费推理 5 款开源编程模型（未核实）",
-   "value_score": 3
+   "value_score": 3,
+   "status_note": "2026-12-10 用户拍板：过。GitHub 网页登录已死、登录路堵死，模型重复。"
   },
   {
    "category": "云服务免费额度",
@@ -6121,7 +6145,8 @@
    "status": "有效",
    "summary": "Docker 官方活动：新用户领 $250 云沙箱（Cloud Sandboxes）算力额度，Micro 档 $0.07/小时、约 3570 小时；额度到账后 6 个月内有效，超额才扣费。2026-09-22 开始、2026-12-10 才收录，已进行多日；活动截止 2027-01-31（美西时间 23:59）。Docker 官方活动页已核实。注意：领取须绑一张有效信用卡/借记卡（会预授权约 $1 再退回），用户暂无境外卡、中行万事达卡还没取到，领之前先想好用什么卡。",
    "title": "Docker Cloud Sandboxes：新用户领 $250 云沙箱算力额度",
-   "value_score": 4
+   "value_score": 4,
+   "status_note": "2026-12-10 用户拍板：先记下，等周末取中行万事达卡后领（活动至 2027-01-31，绑卡须本人）。"
   },
   {
    "category": "AI相关",
@@ -6134,10 +6159,11 @@
    "risk": "每月额度不结转",
    "source_name": "Firecrawl 官方定价页",
    "source_url": "https://www.firecrawl.dev/pricing",
-   "status": "有效",
+   "status": "无价值",
    "summary": "Firecrawl 官方定价页长期免费档：每月 1000 credits（约 1000 页抓取或 500 次搜索），每月 1 日重置、不结转；注册即为免费档、不用绑卡；另有免 Key 的 keyless 端口可直接试。官方定价页与官方文档 Billing 页一致、已核实。网页抓取/转 Markdown 的开发者工具，晨扫抓页面可用，日常用不上可不领。",
    "title": "Firecrawl 免费档：每月 1000 credits，免绑卡",
-   "value_score": 2
+   "value_score": 2,
+   "status_note": "2026-12-10 用户拍板：过。抓取工具箱不缺它。"
   },
   {
    "category": "其他",
@@ -6150,10 +6176,11 @@
    "risk": "一次性额度、用完不续",
    "source_name": "Workato 官方免费页",
    "source_url": "https://www.workato.com/free",
-   "status": "有效",
+   "status": "无价值",
    "summary": "Workato 官方免费页长期免费档：注册送一次性 50,000 credits，用完不续；含企业级 MCP 与 AI Agent、工作流编排、1 万+应用集成。官网邮箱/Google/GitHub 注册，默认即 Free 档、不用绑卡。官方免费页与官方文档一致、已核实。企业级自动化平台，对用户日常用处有限，额度一次性、用完即止。",
    "title": "Workato Free：注册送一次性 50,000 credits，免绑卡",
-   "value_score": 2
+   "value_score": 2,
+   "status_note": "2026-12-10 用户拍板：过。企业自动化平台，与日常不沾边。"
   },
   {
    "category": "电商大促",
@@ -6166,10 +6193,11 @@
    "risk": "价格随时变动，下单前核对到手价",
    "source_name": "什么值得买好价频道",
    "source_url": "https://faxian.smzdm.com/",
-   "status": "有效",
+   "status": "无价值",
    "summary": "什么值得买今日好价：酷态科 CP24 充电宝 20000mAh 自带线到手 56.14 元；参考：站内已收的酷态科 10000mAh 款为 56.8 元（d368），同价买到双倍容量。未核实：未回京东官方旗舰店核对到手价，以 App 实际显示为准。",
    "title": "酷态科 CP24 充电宝 20000mAh 自带线 56.14 元（未核实）",
-   "value_score": 2
+   "value_score": 2,
+   "status_note": "2026-12-10 用户拍板：过。家里不缺充电宝。"
   },
   {
    "category": "软件限免",
@@ -6182,10 +6210,11 @@
    "risk": "",
    "source_name": "异次元软件世界",
    "source_url": "https://iplaysoft.com/",
-   "status": "有效",
+   "status": "无价值",
    "summary": "免费开源下载器 Mister Download Manager：Rust 重写，界面功能对标 IDM，支持 BT/磁力，跨平台 Win/Mac/Linux；$0 永久免费（IDM 正版约 200+ 元）。未核实：仅异次元首页介绍，未单独核对官网下载页。",
    "title": "Mister Download Manager：免费开源下载器（IDM 平替）（未核实）",
-   "value_score": 2
+   "value_score": 2,
+   "status_note": "2026-12-10 用户拍板：过。下载需求不强。"
   },
   {
    "category": "软件限免",
@@ -6198,10 +6227,11 @@
    "risk": "",
    "source_name": "异次元软件世界",
    "source_url": "https://iplaysoft.com/",
-   "status": "有效",
+   "status": "无价值",
    "summary": "免费开源远程桌面工具 CrossDesk：支持局域网直连、浏览器远控、命令行控制，可把远程电脑交给 AI Agent 操作；$0 永久免费（网易 UU 远程已收费、向日葵/ToDesk 均付费）。未核实：仅异次元首页介绍，未单独核对官网下载页。",
    "title": "CrossDesk：免费开源远程桌面工具（未核实）",
-   "value_score": 2
+   "value_score": 2,
+   "status_note": "2026-12-10 用户拍板：过。已有 Mac 电脑控制路线。"
   },
   {
    "category": "AI相关",
@@ -6217,7 +6247,8 @@
    "status": "有效",
    "summary": "NVIDIA build 免费推理端点：注册取 Key 可试多个模型，如 nemotron-3.5-super-vl-120b、kimi-k3.1-pro、Nemotron 等，$0 调用、长期免费层（限速）。未核实：仅见炙心排行榜免费 API 榜，未回 NVIDIA 官方页核对，以官方页为准。",
    "title": "NVIDIA build 免费推理端点（未核实）",
-   "value_score": 3
+   "value_score": 3,
+   "status_note": "2026-12-10 领取卡住已收摊：登录成功、免费目录已核实（nemotron-3.5-super-vl-120b-a12b、kimi-k3.1-pro、nemotron-3 均为 Free Endpoint，组织 muse），但建 Key 前的手机验证短信两次发送均未到达用户国内主号，判定 NVIDIA 短信发不进 +86。等有能收海外码的号再办。"
   },
   {
    "category": "免费机场",
@@ -6230,10 +6261,11 @@
    "risk": "免费机场通病：可能记录访问、随时跑路、速度不稳，敏感账号勿用；运营方不明",
    "source_name": "一个机场（聚合站线索）",
    "source_url": "https://ygjc.cc/vpn/202612",
-   "status": "有效",
+   "status": "无价值",
    "summary": "胖崽小屋试用机场：新用户注册送 100GB 流量、试用 30 天；节点含香港、台湾、韩国、日本、新加坡、印度、泰国、卡塔尔、以色列、美国、英国，协议 VLESS；收费套餐 2 元/月起。未核实：仅聚合站线索（2026-12-09 更新），未找到该机场官网、未回官方页核对。",
    "title": "胖崽小屋：新用户注册送 100GB 流量，试用 30 天（未核实）",
-   "value_score": 2
+   "value_score": 2,
+   "status_note": "2026-12-10 用户拍板：过。连官网都没找到、运营方不明。"
   },
   {
    "category": "免费机场",
@@ -6246,10 +6278,204 @@
    "risk": "免费机场通病：可能记录访问、随时跑路、速度不稳，敏感账号勿用；聚合站称「可多邮箱重复注册」，此操作不建议，敏感账号勿用",
    "source_name": "一个机场（聚合站线索）",
    "source_url": "https://ygjc.cc/vpn/202612",
-   "status": "有效",
+   "status": "无价值",
    "summary": "FREE FLY 免费机场：注册后 0 元购买 200GB 套餐，用 30 天。未核实：仅聚合站线索，未找到该机场官网、未回官方页核对。",
    "title": "FREE FLY：注册 0 元领 200GB 套餐，用 30 天（未核实）",
-   "value_score": 2
+   "value_score": 2,
+   "status_note": "2026-12-10 用户拍板：过。聚合站称可多邮箱重复注册，不取。"
+  },
+  {
+   "category": "AI 额度",
+   "expires": "新人额度 7/30 天有效，邀请奖励 90 天有效",
+   "expires_date": "",
+   "found_date": "2026-12-10",
+   "how": "注册后装桌面 App 完成新手引导得 $5（7 天有效），带邀请人聊满 2 轮再得 $10（30 天有效）。",
+   "id": "d414",
+   "last_verified": "2026-12-10",
+   "risk": "额度只能在 Mira App 内花，大概率接不进中转站；同设备只给第一个账号，自己邀自己不算；新平台规则可变。",
+   "source_name": "Mira 官网邀请规则页（群友海报线索）",
+   "source_url": "https://mirasim.ai/invite/rules",
+   "status": "无价值",
+   "summary": "Mira（mirasim.ai）桌面 AI 编程工作台新人 $15 额度：引导 $5（7 天）+带邀请人聊 2 轮 $10（30 天）；邀请阶梯最高 $300（拉 50 人）。额度池调 Claude/GPT/Gemini 等，GPT 系限时 10 倍率、Claude 2 倍率。官网规则已核实。",
+   "title": "Mira 新人 $15 额度（须装桌面 App，额度 App 内专用）",
+   "value_score": 3,
+   "status_note": "2026-12-10 用户拍板：过，不弄。摩擦高、额度过期快且只能 App 内花，咱免费池已够。"
+  },
+  {
+   "id": "d415",
+   "category": "AI相关",
+   "title": "复旦 MOSS-Live-1.1 实时语音/视频限时免费（¥0）",
+   "summary": "复旦 MOSS 实时对话模型 MOSS-Live-1.1 官方定价页明示限时免费：语音通话、视频通话、待机、会话内联网搜索全按 ¥0 计费（原价语音 ¥0.25/分钟、视频 ¥0.40/分钟），0 积分扣除。能听能看，可做语音助手/视频问答原型。官方未公布截止日。已回官方定价页核实。",
+   "how": "在 MOSS 开放平台注册开通后调用 MOSS-Live-1.1，限时免费期内 0 积分扣除。",
+   "expires": "限时免费，官方未公布截止日，随时可能恢复收费",
+   "expires_date": "",
+   "source_name": "复旦 MOSS 官方定价页",
+   "source_url": "https://platform.moss.cn/pricing",
+   "found_date": "2026-12-11",
+   "last_verified": "2026-12-11",
+   "risk": "未公布截止日，可能随时恢复收费；调用前先在定价页确认仍为 ¥0。",
+   "value_score": 4,
+   "status": "有效"
+  },
+  {
+   "id": "d416",
+   "category": "AI相关",
+   "title": "Keenable 搜索/抓取 API：每月 10 万次免费（绑卡解锁全量）",
+   "summary": "给 AI 配的联网搜索+抓网页正文接口，官方文档写明有 API Key 的组织每月 100,000 次免费（官方自估值 $400），按月重置、10 次/秒；无 Key 也能免费调（按 IP 限速）。量比现有 TinyFish 还大，晨扫/情报类活能直接用。已回官方文档核实。属新发现的存量好货，非今日首发。",
+   "how": "在 Keenable 注册拿 API Key 调用；注意一次性/隐私邮箱注册只给 1,000 次/月，存一张卡（不扣费）才解锁全量 10 万次——绑卡这步须用户拍板。",
+   "expires": "每月重置，长期免费档（以官方文档为准）",
+   "expires_date": "",
+   "source_name": "Keenable 官方文档",
+   "source_url": "https://docs.keenable.ai/pricing",
+   "found_date": "2026-12-11",
+   "last_verified": "2026-12-11",
+   "risk": "全量额度需绑卡解锁（官方称不扣费）；绑卡前须用户拍板。隐私邮箱只给 1,000 次/月。",
+   "value_score": 4,
+   "status": "有效"
+  },
+  {
+   "id": "d417",
+   "category": "AI相关",
+   "title": "Speechmatics 新账号 $100 额度 + TTS 前 100 万字符免费",
+   "summary": "老牌语音转写厂，55+ 语言、带说话人分离。官方定价页「Start free · $100」：注册赠金 12 个月有效，用完免费档直接暂停不自动扣费；TTS 首 100 万字符免费。$100 按其 Melia 1 价约够转 600 小时音频。配音/转写线多一个大额备胎。已回官方定价页核实，绑卡口径未核实。",
+   "how": "在 Speechmatics 官网注册新账号领 $100 额度，TTS 前 100 万字符免费。",
+   "expires": "赠金自注册起 12 个月有效",
+   "expires_date": "",
+   "source_name": "Speechmatics 官方定价页",
+   "source_url": "https://www.speechmatics.com/pricing",
+   "found_date": "2026-12-11",
+   "last_verified": "2026-12-11",
+   "risk": "绑卡要求官方页未明写（多家聚合称免绑卡，未核实）；注册时若要求绑卡先停下报用户。",
+   "value_score": 4,
+   "status": "有效"
+  },
+  {
+   "id": "d418",
+   "category": "云服务免费额度",
+   "title": "E2B Hobby 免费档：一次性 $100 云沙箱算力",
+   "summary": "给 AI Agent 跑代码的云沙箱，官方定价页 Hobby $0/月 + $100 一次性额度，10 并发、单会话最长 1 小时、最高 8 vCPU/8 GiB，按秒计费慢慢烧，跑脚本/爬虫/批处理都能用。已回官方定价页核实。",
+   "how": "在 E2B 注册 Hobby 免费档领 $100 一次性额度。",
+   "expires": "一次性额度，用完为止",
+   "expires_date": "",
+   "source_name": "E2B 官方定价页",
+   "source_url": "https://e2b.dev/pricing",
+   "found_date": "2026-12-11",
+   "last_verified": "2026-12-11",
+   "risk": "官方明写部分账号会被要求先付 $5 做防滥用验证（转额度不退）——撞上这步别付，先报用户。",
+   "value_score": 4,
+   "status": "有效"
+  },
+  {
+   "id": "d419",
+   "category": "云服务免费额度",
+   "title": "OVHcloud 首个 Public Cloud 项目送 $200（须绑支付方式，慎领）",
+   "summary": "欧洲大厂云试用金，官方文档确认首个 Public Cloud 项目送 $200，能真开 GPU 机器（官方举例约 35 小时 GPU Notebook）。美区口径须先买至少 $0.99、限美国机房、额度 90 天；其他地区口径 1 个月。已回官方文档核实。",
+   "how": "在 OVHcloud 开通首个 Public Cloud 项目领 $200（须绑支付方式）。",
+   "expires": "额度有效期美区 90 天/其他地区约 1 个月（以官方为准）",
+   "expires_date": "",
+   "source_name": "OVHcloud 官方文档",
+   "source_url": "https://docs.us.ovhcloud.com/en/public-cloud/cross-functional/create-a-public-cloud-project",
+   "found_date": "2026-12-11",
+   "last_verified": "2026-12-11",
+   "risk": "必须绑支付方式，额度用完自动按量扣费，不删资源就真扣钱——与咱不绑卡偏好冲突，建议只报不领、用户拍板。",
+   "value_score": 4,
+   "status": "有效"
+  },
+  {
+   "id": "d420",
+   "category": "AI相关",
+   "title": "OpenCode Go × StepFun：$10 订阅含 $60 的 Step 5 用量（期限未核实）",
+   "summary": "编程订阅套餐 OpenCode Go（$10/月）内阶跃 Step 5 限时给到 $60/月用量上限，相当于 6 倍杠杆。不是免费，是打折买。OpenCode 官方 Go 页已核实套餐与共享额度规则；「Step 5 $60、至 12-21」只见二手转述官方帖，期限未核实。",
+   "how": "订阅 OpenCode Go 后在套餐内选用 Step 5 模型。",
+   "expires": "据二手转述至 2026-12-21（未核实）",
+   "expires_date": "2026-12-21",
+   "source_name": "OpenCode 官方 Go 文档",
+   "source_url": "https://opencode.ai/docs/console/go",
+   "found_date": "2026-12-11",
+   "last_verified": "2026-12-11",
+   "risk": "付费订阅、自动续费风险；Step 5 的 $60 上限与截止日未回官方页核实，以官方页/App 显示为准。",
+   "value_score": 3,
+   "status": "有效"
+  },
+  {
+   "id": "d421",
+   "category": "AI相关",
+   "title": "智谱 ZCode 周末包疑似今晚 19:00 开领（未核实）",
+   "summary": "All Agent 百科 12-10 福利速递称 ZCode 周末包按惯例 2026-12-11 19:00 开领，官方尚未发帖。按往例为 3 亿 GLM-5.3-Flash Token、仅 ZCode 客户端内、周末窗口使用。未核实、以官方公告为准，今晚 19 点前须再核一次客户端/X。",
+   "how": "今晚 19:00 前后打开 ZCode 客户端看周末包入口（若官方发布）。",
+   "expires": "疑似 2026-12-11 19:00 开领，周末窗口（未核实）",
+   "expires_date": "2026-12-11",
+   "source_name": "All Agent 百科福利速递（线索，未核实）",
+   "source_url": "https://www.allagent.wiki/blog/",
+   "found_date": "2026-12-11",
+   "last_verified": "2026-12-11",
+   "risk": "未核实：官方尚未发帖，可能不开或口径变化；只剩今天开领窗口，错过作废。",
+   "value_score": 5,
+   "status": "有效"
+  },
+  {
+   "id": "d422",
+   "category": "游戏限免",
+   "title": "Epic 移动端本周免费《Horn（霍恩号角）》：领了永久归你",
+   "summary": "Epic 手机端每周送一款付费手游，本周（12-10 上架）换成奇幻动作冒险《Horn》。安卓全球可领，iOS 仅部分地区。同批 PC 端《碧海黑帆》按站规只收移动端、不算。多家来源一致，未直接抓到 Epic 官方页原文，以 Epic 移动端 App 内显示为准。",
+   "how": "在 Epic 移动端 App 内本周免费区领取《Horn》。",
+   "expires": "领取截止北京时间 2026-12-18 00:00",
+   "expires_date": "2026-12-18",
+   "source_name": "AppGamer 本周 Epic 免费汇总",
+   "source_url": "https://www.appgamer.com/free-epic-games-this-week-free-pc-and-mobile-game",
+   "found_date": "2026-12-11",
+   "last_verified": "2026-12-11",
+   "risk": "iOS 仅部分地区可领；以 Epic 移动端 App 实际显示为准。",
+   "value_score": 3,
+   "status": "有效"
+  },
+  {
+   "id": "d424",
+   "category": "软件限免",
+   "title": "File Explorer & Player [Pro] iOS 本体限免（原价约 86 元）",
+   "summary": "把 iPhone/iPad 变成 Mac 的无线 U 盘，隔空看 Mac 里的视频、照片、文件。App Store 官方页当前显示 Free，12-09/12-10 起限免、截止未公布。用户是安卓机，这条主要给家里 iOS 设备备着，用处有限。",
+   "how": "在 App Store 搜索 File Explorer & Player [Pro] 免费下载（限免随时恢复收费）。",
+   "expires": "限免中，截止未公布",
+   "expires_date": "",
+   "source_name": "App Store 官方页",
+   "source_url": "https://apps.apple.com/tj/app/file-explorer-player-pro/id1095142462",
+   "found_date": "2026-12-11",
+   "last_verified": "2026-12-11",
+   "risk": "原价口径不一（约 86 元/$14.99 两说）；限免随时结束，以 App Store 显示为准。",
+   "value_score": 2,
+   "status": "有效"
+  },
+  {
+   "id": "d425",
+   "category": "流媒体会员",
+   "title": "喜马拉雅年卡 + 京东 PLUS/唯品会年卡联名包 158 元起（未核实）",
+   "summary": "双12联名包：喜马拉雅年卡搭一张购物会员年卡打包 158 元起（搭 88VIP 198 元、搭 B站大会员 218 元）。坑在第二张卡要手动领、15 天内不领作废，喜马拉雅普通 VIP 与白金不是一回事。未回官方旗舰店核到手价，标未核实。",
+   "how": "在喜马拉雅官方旗舰店/活动页核对到手价后再下单，第二张卡记得手动领。",
+   "expires": "双12期间，截止未核实",
+   "expires_date": "",
+   "source_name": "聚合转述什么值得买帖（未核实）",
+   "source_url": "https://www.waxb.cn/article/1668930",
+   "found_date": "2026-12-11",
+   "last_verified": "2026-12-11",
+   "risk": "未核实到手价；第二张年卡须手动领取、15 天不领作废；不听喜马拉雅则浪费。",
+   "value_score": 3,
+   "status": "有效"
+  },
+  {
+   "id": "d426",
+   "category": "免费机场",
+   "title": "svpn 机场注册送 100GB/7 天（未核实）",
+   "summary": "新机场注册白送 100GB 试用流量、只能用 7 天，每日签到再送 1GB，节点含加拿大、台湾、新加坡、日本、法国、美国。聚合站 12-06 更新，未找到可核对的官网直链，标未核实。",
+   "how": "经聚合页线索找官网注册领 100GB/7 天试用。",
+   "expires": "试用 7 天（注册后起算）",
+   "expires_date": "",
+   "source_name": "聚合站线索（未核实）",
+   "source_url": "https://ygjc.cc/vpn/202612",
+   "found_date": "2026-12-11",
+   "last_verified": "2026-12-11",
+   "risk": "免费机场通病：可能记录访问、随时跑路、速度不稳，敏感账号勿用；运营方不明，勿传隐私内容。",
+   "value_score": 2,
+   "status": "有效"
   },
   {
    "id": "s1",
@@ -6285,5 +6511,5 @@
   }
  ],
  "note": "分享定制版：已剔除宠物猫咪、英雄联盟手游分类与仅限中国联通用户的条目，新增平台游戏分类；个人称呼与账号信息已中性化；原状态「已领」统一改为「待领」。情报时效性强，以各平台活动页当时显示为准。",
- "updated_at": "2026-12-10"
+ "updated_at": "2026-12-11"
 }
