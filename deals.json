@@ -41,7 +41,7 @@
    "source_name": "腾讯云官网活动页",
    "source_url": "https://cloud.tencent.com.cn/act",
    "status": "有效",
-   "summary": "腾讯云试用专区：轻量应用服务器 2核2G、CVM 2核4G 均可试用 3 个月，另有 60+ 款云产品免费试用权益。注意：每个产品每个账号只能试一次，买过或试过的不能再参加。",
+   "summary": "腾讯云试用专区：轻量应用服务器 2核2G、CVM 2核4G 均可试用 3 个月，另有 60+ 款云产品免费试用权益。注意：每个产品每个账号只能试一次，买过或试过的不能再参加。 网站可用：测试/备用服务器（腾讯云试用，2026-12-16回扫：可领未领，试用机不支持备案）",
    "title": "腾讯云免费试用：轻量服务器 / CVM 试用 3 个月，60+ 款产品可试",
    "value_score": 3
   },
@@ -101,12 +101,12 @@
    "found_date": "2026-11-08",
    "how": "京东主 App 顶部搜索框输入「国补909」进会场，先核验当地剩余额度再下单。",
    "id": "d11",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "risk": "国补额度用完即止，下单前先核验当地剩余额度",
    "source_name": "舜网新闻",
    "source_url": "https://news.e23.cn/caijing/2026-11-06/2026B0600244.html",
    "status": "有效",
-   "summary": "双11红包口令活动已于 2026-11-13 23:59 结束（原口令已失效，不再收录）。国补仍在继续：京东搜「国补909」进总会场，一级能效家电补 15%、单件最高 1500 元，6000 元内 3C 数码补 15%、单件上限 500 元；补贴持续至 2026-12-31，但额度用完即止，先核验资格再锁单。口令与额度以 App 实际显示为准。2026-11-21 复核：未发现国补结束公告，「国补909」入口仍在；但双11后大家电、手机国补基本用光，今日剩余额度未核实到，以 App 实际显示为准，下单前先核验资格。 2026-11-22 复核：未发现国补结束公告，「国补909」入口仍在；今日剩余额度未核实到，以 App 实际显示为准。（2026-12-08 注）新版双12攻略口径已变为京东搜「国补606」/淘宝「补贴好运来」，「国补909」未能核实当下仍有效，以 App 实际显示为准；国补 12-31 全国统一收官，中央额度到期收回。 （2026-12-13 复核）已回官方页核实：深圳市商务局实施指引（引国家文件）写明 6 类一级能效家电补贴 15%、每件封顶 1500 元，4 类数码（单件不超过 6000 元）补贴 15%、封顶 500 元，活动截止 2026-12-31，总额控制先到先得，还剩 18 天；剩余额度以 App 实际显示为准。（2026-12-15 复核）双12主期已结束，国补为年底最后窗口，至 2026-12-31，还剩 16 天，额度先到先得，以 App 实际显示为准。",
+   "summary": "双11红包口令活动已于 2026-11-13 23:59 结束（原口令已失效，不再收录）。国补仍在继续：京东搜「国补909」进总会场，一级能效家电补 15%、单件最高 1500 元，6000 元内 3C 数码补 15%、单件上限 500 元；补贴持续至 2026-12-31，但额度用完即止，先核验资格再锁单。口令与额度以 App 实际显示为准。2026-11-21 复核：未发现国补结束公告，「国补909」入口仍在；但双11后大家电、手机国补基本用光，今日剩余额度未核实到，以 App 实际显示为准，下单前先核验资格。 2026-11-22 复核：未发现国补结束公告，「国补909」入口仍在；今日剩余额度未核实到，以 App 实际显示为准。（2026-12-08 注）新版双12攻略口径已变为京东搜「国补606」/淘宝「补贴好运来」，「国补909」未能核实当下仍有效，以 App 实际显示为准；国补 12-31 全国统一收官，中央额度到期收回。 （2026-12-13 复核）已回官方页核实：深圳市商务局实施指引（引国家文件）写明 6 类一级能效家电补贴 15%、每件封顶 1500 元，4 类数码（单件不超过 6000 元）补贴 15%、封顶 500 元，活动截止 2026-12-31，总额控制先到先得，还剩 18 天；剩余额度以 App 实际显示为准。（2026-12-15 复核）双12主期已结束，国补为年底最后窗口，至 2026-12-31，还剩 16 天，额度先到先得，以 App 实际显示为准。（2026-12-16 复核：商务部官方通知确认 2026 年国补 12 月 31 日截止，只剩最后 15 天；家电 6 类 1 级能效补 15% 封顶 1500 元、数码 4 类单件不超 6000 元补 15% 封顶 500 元，申领人/付款人/收货人/发票抬头须一致，2027 年细则未出。）",
    "title": "国补延续：京东搜「国补909」，家电最高立减1500元",
    "value_score": 4
   },
@@ -138,7 +138,7 @@
    "source_name": "阿里云开发者社区",
    "source_url": "https://developer.aliyun.com/article/1779711",
    "status": "待领",
-   "summary": "阿里云百炼双11：新用户实名开通即领超7000万免费Tokens（每款主流模型约100万，额度独立、90天有效，仅限华北2北京地域）；Token Plan 个人版新客首购5折，Lite 月付低至19.5元；另有抵扣包首购5折、夜间22:00–次日8:00 Qwen3.8系列4折。活动至11月30日，以百炼页面实际显示为准。【2026-11-18 政策变化】阿里云百炼《新人免费额度》文档 2026-11-15 起下架 4 个模型的免费额度：deepseek-v4.1-flash-1017、qwen3.8-max-0902、deepseek-v4-pro、kimi-k3；已领到手的额度不会被收回，新开通用户拿不到这 4 个模型的免费额度。（来源：涛哥日报 11/18，核对阿里云官方帮助中心）另 11月13日已下架 wan3.0-video 的新人免费额度。（2026-12-01 复核）双11活动已于 11 月 30 日结束。",
+   "summary": "阿里云百炼双11：新用户实名开通即领超7000万免费Tokens（每款主流模型约100万，额度独立、90天有效，仅限华北2北京地域）；Token Plan 个人版新客首购5折，Lite 月付低至19.5元；另有抵扣包首购5折、夜间22:00–次日8:00 Qwen3.8系列4折。活动至11月30日，以百炼页面实际显示为准。【2026-11-18 政策变化】阿里云百炼《新人免费额度》文档 2026-11-15 起下架 4 个模型的免费额度：deepseek-v4.1-flash-1017、qwen3.8-max-0902、deepseek-v4-pro、kimi-k3；已领到手的额度不会被收回，新开通用户拿不到这 4 个模型的免费额度。（来源：涛哥日报 11/18，核对阿里云官方帮助中心）另 11月13日已下架 wan3.0-video 的新人免费额度。（2026-12-01 复核）双11活动已于 11 月 30 日结束。 网站可用：校对/试玩/拟稿供能（百炼，2026-12-16回扫：已接入，额度至2027-02-11）",
    "title": "阿里云百炼双11：新客领7000万免费Tokens，Token Plan 新客首购5折",
    "value_score": 5
   },
@@ -149,12 +149,12 @@
    "found_date": "2026-11-09",
    "how": "登录后打开 bigmodel.cn/activity/trial-card/ 领取（建议先登录再领）。",
    "id": "d18",
-   "last_verified": "2026-12-13",
+   "last_verified": "2026-12-16",
    "risk": "领取后第 7 天到期、不用作废；积分不能抵标准 API 账单",
-   "source_name": "AI工具网（11月AI福利汇总）",
-   "source_url": "https://www.aihr.wang/18231.html",
+   "source_name": "Z.ai 官方领取页（2026-12-16 直读核实）",
+   "source_url": "https://z.ai/landing-page/coding-plan/trial-card/C1I3FQ646F",
    "status": "有效",
-   "summary": "智谱 GLM Coding Plan 7天体验卡：限从未订阅过 Coding Plan 的用户，每人一次，领取即生效，2000积分，每日限量1万张；积分可用于 Claude Code、Codex、Cursor、TRAE、WorkBuddy、ZCode 等工具与模型，不能抵标准API账单、不能提现，领取后第7天到期、不用作废。（2026-12-08 复核）官方试用卡页确认：首次用户 7 天有效、2000 trial credits；「30 天」口径未见官方依据，不成立。 （2026-12-13 复核）智谱官方体验卡页仍列首次用户、2000 积分、7 天有效，仍可领。",
+   "summary": "智谱 GLM Coding Plan 7天体验卡：限从未订阅过 Coding Plan 的用户，每人一次，领取即生效，2000积分，每日限量1万张；积分可用于 Claude Code、Codex、Cursor、TRAE、WorkBuddy、ZCode 等工具与模型，不能抵标准API账单、不能提现，领取后第7天到期、不用作废。（2026-12-08 复核）官方试用卡页确认：首次用户 7 天有效、2000 trial credits；「30 天」口径未见官方依据，不成立。 （2026-12-13 复核）智谱官方体验卡页仍列首次用户、2000 积分、7 天有效，仍可领。（2026-12-16 复核：第三轮体验卡 12 月 15 日起发放，官方领取页已直读核实卡面，仍为首次用户 2000 credits、领取后 7 天有效。）",
    "title": "智谱 GLM Coding Plan 7天体验卡：2000积分免费领",
    "value_score": 2
   },
@@ -238,7 +238,7 @@
    "source_name": "涛哥 AI 工作站（免费 AI 额度日报 11/5）",
    "source_url": "https://www.tgjai.cn/article/free-ai-quota-20261105.html",
    "status": "待领",
-   "summary": "腾讯云 TokenHub 新用户福利：DeepSeek、Kimi、GLM 等每个模型各送 100 万 Token，互不挤占；12月31日前领取，领后有效期 1 年。比起 30 天短效额度，这个能慢慢用，适合囤着备用。【2026-11-18 复核】知乎文章核对腾讯云官方文档确认仍可领：语言模型各 100 万 Token、有效期 1 年，活动截止 2026-12-31；当前模型含 Hy4 preview、Kimi K3.1 Pro、MiniMax-M3.1-Flash、MiMo-V2.6-Pro、DeepSeek-V4.1-Flash-1017、GLM-5.3-Flash，图片/视频理解模型 YT-VITA、HY-Vision-2.0-Instruct 同样各 100 万；混元 3D 系列十个型号各 100 积分。注意官方文档同时写有\"同一账号下的所有模型共享额度\"与\"每个模型限领一次\"，以控制台实际显示为准。 （2026-12-07）Hy4 preview 于 12-07 下线，TokenHub 其余模型口径不变。",
+   "summary": "腾讯云 TokenHub 新用户福利：DeepSeek、Kimi、GLM 等每个模型各送 100 万 Token，互不挤占；12月31日前领取，领后有效期 1 年。比起 30 天短效额度，这个能慢慢用，适合囤着备用。【2026-11-18 复核】知乎文章核对腾讯云官方文档确认仍可领：语言模型各 100 万 Token、有效期 1 年，活动截止 2026-12-31；当前模型含 Hy4 preview、Kimi K3.1 Pro、MiniMax-M3.1-Flash、MiMo-V2.6-Pro、DeepSeek-V4.1-Flash-1017、GLM-5.3-Flash，图片/视频理解模型 YT-VITA、HY-Vision-2.0-Instruct 同样各 100 万；混元 3D 系列十个型号各 100 积分。注意官方文档同时写有\"同一账号下的所有模型共享额度\"与\"每个模型限领一次\"，以控制台实际显示为准。 （2026-12-07）Hy4 preview 于 12-07 下线，TokenHub 其余模型口径不变。 网站可用：校对/试玩/拟稿供能（TokenHub，2026-12-16回扫：已接入，额度至2027-11-12）",
    "title": "腾讯云 TokenHub：每个模型独立送 100 万 Token，领后 1 年有效",
    "value_score": 4
   },
@@ -271,7 +271,7 @@
    "source_name": "ai-deals-daily（核对火山引擎官方活动页）",
    "source_url": "https://www.volcengine.com/activity/ai618",
    "status": "待领",
-   "summary": "火山引擎「11.11 AI 智选」活动（11月11日上线，活动至11月30日）：注册登录后在火山方舟控制台开通服务、一键授权即可领——不是一笔到账，而是方舟上几十个模型每个模型送 50 万 Tokens 免费 API 额度，累计号称 2500 万+，具体以控制台页面展示为准。注意：这是 API 调用额度，不能当豆包会员聊天用；领取需火山引擎账号，开通方舟需实名认证。 11.11 AI 智选活动口径含「个人实名认证后，每个模型每天再送 200 万 Tokens 自动刷新」（主推 Kimi-K3.1-Pro、DeepSeek-V4.1、GLM-5.3、Doubao-Seed-2.1 四模型），活动至 11-30。（2026-12-01 复核）11.11 AI 智选活动已于 11 月 30 日结束。 （2026-12-10 复核）同一口径换包装延续：火山官方活动页「AI 普惠季」仍挂「注册即可领取 2500 万 Tokens」「单个模型可免费领取 50 万 Tokens」，聚合站引官方规则文档称活动至 2026-12-31 23:59:59；这是同一底层免费额度（每模型 50 万），用户 11 月已领过，不是新一笔可重复领的额度，不另建新条。",
+   "summary": "火山引擎「11.11 AI 智选」活动（11月11日上线，活动至11月30日）：注册登录后在火山方舟控制台开通服务、一键授权即可领——不是一笔到账，而是方舟上几十个模型每个模型送 50 万 Tokens 免费 API 额度，累计号称 2500 万+，具体以控制台页面展示为准。注意：这是 API 调用额度，不能当豆包会员聊天用；领取需火山引擎账号，开通方舟需实名认证。 11.11 AI 智选活动口径含「个人实名认证后，每个模型每天再送 200 万 Tokens 自动刷新」（主推 Kimi-K3.1-Pro、DeepSeek-V4.1、GLM-5.3、Doubao-Seed-2.1 四模型），活动至 11-30。（2026-12-01 复核）11.11 AI 智选活动已于 11 月 30 日结束。 （2026-12-10 复核）同一口径换包装延续：火山官方活动页「AI 普惠季」仍挂「注册即可领取 2500 万 Tokens」「单个模型可免费领取 50 万 Tokens」，聚合站引官方规则文档称活动至 2026-12-31 23:59:59；这是同一底层免费额度（每模型 50 万），用户 11 月已领过，不是新一笔可重复领的额度，不另建新条。 网站可用：大模型+Seedream生图+语音额度（火山方舟，2026-12-16回扫：已接入，安心体验防扣费）",
    "title": "火山引擎 11.11 AI 智选：2500 万 Tokens 免费领",
    "value_score": 4
   },
@@ -288,7 +288,7 @@
    "source_url": "https://www.ucloud.cn/site/active/astraflow-credit",
    "status": "有效",
    "status_note": "2026-12-14 直读 UCloud 官方活动页核实：现行口径为新客 25 元算力金（非旧 50 元口径），邮箱注册+实名领取，每人限领限兑一张，名额有限先到先得；活动页未公布截止日期与算力金有效期",
-   "summary": "UCloud 星图新客 25 元算力金补贴计划：新客邮箱注册并完成实名认证后领取，每人限领限兑一张，名额有限先到先得；可抵扣星图大模型服务（DeepSeek、通义千问、Kimi、智谱 GLM、MiniMax 等）。2026-12-14 官方活动页直读核实为 25 元，旧 50 元口径已作废；活动页未公布截止日期与有效期。",
+   "summary": "UCloud 星图新客 25 元算力金补贴计划：新客邮箱注册并完成实名认证后领取，每人限领限兑一张，名额有限先到先得；可抵扣星图大模型服务（DeepSeek、通义千问、Kimi、智谱 GLM、MiniMax 等）。2026-12-14 官方活动页直读核实为 25 元，旧 50 元口径已作废；活动页未公布截止日期与有效期。 网站可用：校对/试玩补充池（UCloud星图¥25算力金，2026-12-16回扫：可领未领，第一批已发完待第二批）",
    "title": "UCloud 星图：新客 25 元算力金（注册+实名）",
    "value_score": 2
   },
@@ -354,7 +354,7 @@
    "source_name": "涛哥 AI 工作站（免费 AI 额度日报 11/9，核对官方文档）",
    "source_url": "https://cloud.baidu.com/doc/qianfan/s/Imi2rpirg",
    "status": "有效",
-   "summary": "百度千帆新用户免费额度（11月9日核实转正）：首次开通千帆大模型时自动发放，17 个指定模型各 100 万 Token、合计 1700 万，按服务独立计算、互不挤占；仅抵扣预置模型在线推理消耗，不可用于批量推理；每笔自首次开通起 3 个月有效。需注册百度智能云并完成实名认证。",
+   "summary": "百度千帆新用户免费额度（11月9日核实转正）：首次开通千帆大模型时自动发放，17 个指定模型各 100 万 Token、合计 1700 万，按服务独立计算、互不挤占；仅抵扣预置模型在线推理消耗，不可用于批量推理；每笔自首次开通起 3 个月有效。需注册百度智能云并完成实名认证。 网站评估（2026-12-16回扫）：不可用——千帆已摘除，1700万免费Token不存在且账号欠费停服",
    "title": "百度千帆：17 个模型各 100 万 Token（合计 1700 万）",
    "value_score": 3
   },
@@ -370,7 +370,7 @@
    "source_name": "ai-deals-daily（核对七牛云官方活动页）",
    "source_url": "https://www.qiniu.com/ai/free-models/conatus-2026",
    "status": "待领",
-   "summary": "七牛云 1024 程序员节限时免费融合模型：登录并实名认证后每日 1 亿 Token，每日 00:00 重置、不结转；活动 10月24日开始、12月31日 23:59 结束。此前站内写的 11 月 30 日截止有误，今晨直读七牛官方活动页核实：活动至 2026-12-31 23:59，每天 1 亿还能领一个月，今天不是最后一天。任意一笔大于 100 元且已到账的充值后每日上限提升至 10 亿（充值非必需）。（2026-12-01 复核）今晨直读七牛官方活动页：活动进行中，2026-10-24 至 2026-12-31 23:59，每日 1 亿 Token；ai-deals-daily 11-28 版与 AllAgent 11-30 文称 11-30 到期有误，以官方页为准。 （2026-12-03 复核）ai-deals-daily 12-02 版确认：活动至 2026-12-31 23:59，每日 1 亿 Token 仍可领。 （2026-12-13 复核）今晨直读七牛官方活动页：活动进行中，2026-10-24 至 2026-12-31 23:59，实名每日 1 亿 Token，口径无变化。",
+   "summary": "七牛云 1024 程序员节限时免费融合模型：登录并实名认证后每日 1 亿 Token，每日 00:00 重置、不结转；活动 10月24日开始、12月31日 23:59 结束。此前站内写的 11 月 30 日截止有误，今晨直读七牛官方活动页核实：活动至 2026-12-31 23:59，每天 1 亿还能领一个月，今天不是最后一天。任意一笔大于 100 元且已到账的充值后每日上限提升至 10 亿（充值非必需）。（2026-12-01 复核）今晨直读七牛官方活动页：活动进行中，2026-10-24 至 2026-12-31 23:59，每日 1 亿 Token；ai-deals-daily 11-28 版与 AllAgent 11-30 文称 11-30 到期有误，以官方页为准。 （2026-12-03 复核）ai-deals-daily 12-02 版确认：活动至 2026-12-31 23:59，每日 1 亿 Token 仍可领。 （2026-12-13 复核）今晨直读七牛官方活动页：活动进行中，2026-10-24 至 2026-12-31 23:59，实名每日 1 亿 Token，口径无变化。 网站评估（2026-12-16回扫）：七牛conatus-free活动已于2026-11-30结束；Nemotron 0元模型见d203，调用须用户批准",
    "title": "七牛云 Conatus Free：实名每日 1 亿 Token",
    "value_score": 5
   },
@@ -419,7 +419,7 @@
    "source_name": "涛哥 AI 工作站（免费 AI 额度日报 11/8，核对商汤官方订阅页）",
    "source_url": "https://www.sensenova.cn/token-plan",
    "status": "有效",
-   "summary": "商汤 SenseNova Token Plan 公测期完全免费开放：¥0/月，含 SenseNova 6.8 Flash Lite 与 SenseNova U1 Fast，OpenAI 兼容 API，最多 20 个 API Key；付费档位即将上线，公测结束日未公布。⚠️实测补充（2026-11-12 晚）：平台注册现已被「注册邀请码」硬性卡住（页面标题即「验证注册邀请码」，空码无法继续，网上老教程的手机号直注册已失效）；官方获取途径是页内「如何获取邀请码」的飞书内测申请问卷，用户已提交、待官方审核发码。切勿购买第三方邀请码（官方无通用码在售，卖码基本为钓鱼）。额度口径更新（2026-11-13 核实）：10月27日起通用积分翻倍为每滚动5小时12万、滚动周120万；Flash-Lite专属池每5小时6万、每周60万；豆包说的“每5小时6万”是翻倍前旧口径。同一 Key 可调 GLM-5.2、Kimi K3、DeepSeek V4.1 Flash 等，Base URL https://token.sensenova.cn/v1。①2026-11-04 起平台暂停公开注册、转邀请码注册（与本条邀请码硬挡记录一致）；②公测无硬截止日，「限免至 12 月 1 日」指的是小浣熊客户端的模型限免、不是 Token Plan 的截止日；③12 万/120 万是积分不是 Token，别写成 Token 数。（2026-12-15 更新）商汤 12月14日晚发布 SenseNova 6.9 Flash（轻量多模态，主打代码生成动画视频、联动 Blender 建 3D 场景），已上架 Token Plan，官方发布页写明注册用户可限免体验，小浣熊桌面端与 Seko 也可体验；API 牌价输入 1 元/百万 Token、输出 4 元、缓存命中 0.1 元。限免截止日官方未公布；第三方称公测额度单模型每 5 小时 1500 次等数字未在官方发布页核实，以控制台显示为准。来源：商汤官网发布页 https://www.sensetime.com/cn/news/sensenova-6-9-flash-launch-20261214-1902 。",
+   "summary": "商汤 SenseNova Token Plan 公测期完全免费开放：¥0/月，含 SenseNova 6.8 Flash Lite 与 SenseNova U1 Fast，OpenAI 兼容 API，最多 20 个 API Key；付费档位即将上线，公测结束日未公布。⚠️实测补充（2026-11-12 晚）：平台注册现已被「注册邀请码」硬性卡住（页面标题即「验证注册邀请码」，空码无法继续，网上老教程的手机号直注册已失效）；官方获取途径是页内「如何获取邀请码」的飞书内测申请问卷，用户已提交、待官方审核发码。切勿购买第三方邀请码（官方无通用码在售，卖码基本为钓鱼）。额度口径更新（2026-11-13 核实）：10月27日起通用积分翻倍为每滚动5小时12万、滚动周120万；Flash-Lite专属池每5小时6万、每周60万；豆包说的“每5小时6万”是翻倍前旧口径。同一 Key 可调 GLM-5.2、Kimi K3、DeepSeek V4.1 Flash 等，Base URL https://token.sensenova.cn/v1。①2026-11-04 起平台暂停公开注册、转邀请码注册（与本条邀请码硬挡记录一致）；②公测无硬截止日，「限免至 12 月 1 日」指的是小浣熊客户端的模型限免、不是 Token Plan 的截止日；③12 万/120 万是积分不是 Token，别写成 Token 数。（2026-12-15 更新）商汤 12月14日晚发布 SenseNova 6.9 Flash（轻量多模态，主打代码生成动画视频、联动 Blender 建 3D 场景），已上架 Token Plan，官方发布页写明注册用户可限免体验，小浣熊桌面端与 Seko 也可体验；API 牌价输入 1 元/百万 Token、输出 4 元、缓存命中 0.1 元。限免截止日官方未公布；第三方称公测额度单模型每 5 小时 1500 次等数字未在官方发布页核实，以控制台显示为准。来源：商汤官网发布页 https://www.sensetime.com/cn/news/sensenova-6-9-flash-launch-20261214-1902 。 网站可用：校对主力候选（SenseNova Token Plan公测免费，2026-12-16回扫：可领未领，邀请制、内测申请已提交等发码）",
    "title": "商汤 SenseNova Token Plan：公测期完全免费",
    "value_score": 3
   },
@@ -485,7 +485,7 @@
    "source_name": "硅基流动官方价目页（经多源交叉核对）",
    "source_url": "https://cloud.siliconflow.cn/models",
    "status": "待领",
-   "summary": "硅基流动价目页把 14 个模型标为免费：Hunyuan-MT-7B 翻译、PaddleOCR-VL 文字识别、BAAI bge 系列向量/重排、SenseVoiceSmall 语音识别、XingChen 语音合成与识别系列、Kolors 生图、DeepSeek-OCR、Qwen3-8B 等，注册账号即可调用；免费名单会调整，调用前看价目页当前标价。另：新用户注册得 ¥14 平台赠金（官方称约 2000 万 Token 量级），完成实名认证另得 ¥16 通用券。长期权益、非限时活动。【2026-11-19 复核】免费名单由 13 个增至 14 个，新增 GLM-Z1-9B-0414；OCR 模型更名为 PaddleOCR-VL-1.5。另一家聚合站 freetokens 11月19日称 GLM-Z1-9B-0414 已从免费示例中移除，与赛博鸡蛋 11月19日核验（14 个含 GLM-Z1）口径不一致，以官方价目页实时显示为准。2026-11-21 复核：免费名单仍为 14 个（含 GLM-Z1-9B-0414、Hunyuan-MT-7B、Xing4.0-29B、PaddleOCR-VL-1.5、bge 系列、Kolors、SenseVoiceSmall、XingChen 系列），与 11月19日复核一致；标题已由 13 改为 14。 2026-11-22 复核：官方价目页跳登录墙未直读，第三方 11-19 实测对话类免费仍在，条目暂不改动。 （2026-11-26 复核）官方价目页今晨跳登录墙未直读；第三方目录称免费名单已变（现为 Qwen3-8B、Qwen3.5-4B、Qwen2.5-7B、PaddleOCR-VL-1.5、DeepSeek-OCR 等），并出现「需实名并充值 1 元激活」的新口径，未核实，以官方价目页实时显示为准。 （2026-11-29 复核）炙心 11/28 调整记录：免费名单调整，SenseVoiceSmall 出局、Xing4.1-Preview 入列，仍为 14 款；11-26「需实名并充值 1 元激活」新口径仍未核实，以官方价目页实时显示为准。（2026-12-01 复核）11 月 28 日/11 月 30 日核验免费名单仍为 14 个，与 11 月 29 日复核一致，无新变化。 （2026-12-04 更新）免费名单由 14 个变为 15 个，新增 Xing4.1-Preview（免费至 12 月 15 日，见 d261）；Xing4.0-29B 于 2026-12-04 下线，tencent/Hy4-preview 将于 2026-12-07 下线；免费名单以官方价目页实时显示为准。 （2026-12-05 复核）价目页脚本渲染未直读完整名单；Xing4.1-Preview 限时免费至 12 月 15 日已确认（12-16 起改 2 折）；Hy4-preview 将于 12 月 7 日下线。 （2026-12-07 复核）炙心榜称免费名单现为 14 个、Xing4.0-29B 已不在价目页；官方价目页需登录未直读，暂以官方页实时显示为准；tencent/Hy4-preview 今日下线。（2026-12-08 复核）免费名单已大幅缩水：第三方价目追踪显示当前 $0 模型仅 5 个：Qwen3.5-4B、Qwen2.5-7B-Instruct、Qwen3-8B、DeepSeek-OCR、PaddleOCR-VL-1.5；原「15 个模型长期免费」已过时；Xing4.0-29B 已不在价目页；硅基官方价目页需登录未直读，以官方价目页实时显示为准。（2026-12-09 预警）硅基价目页显示 4 个星辰 ASR 模型（XingChenASR-V3.2、XingChenGSR-V1.0、XingChenASR-V3.2-Ultra、XingChenASR-Diarize-V3.0）自 2026-12-14 00:00 起由免费转为按时长计费 ¥0.000168/秒；免费名单以官方价目页实时显示为准。 （2026-12-13 复核·重要）硅基流动官方更新公告 12-10 发布安全事件处置：平台遭恶意攻击、部分旧 Key 有未授权获取风险；2026-12-09 20:00 前创建的旧版 Key 将于 2027-01-01 统一失效清理，有暴露风险且无正常调用的旧 Key 将被自动冻结；异常消耗 15 个工作日内原路返还、欠费自动核销。用户与家人的硅基 Key（含中转站 #27）须尽快轮转到新版 Key，别等 1 月 1 日被清。另更正 12-09 预警口径：转付费的是 3 款 XingChen ASR（V3.2、V3.2-Ultra、Diarize-V3.0）自 12-14 00:00 起按 ¥0.000168/秒计费；XingChenGSR-V1.0 不在转付费名单，而是 12-25 下线。免费模型名单 12-11 至 12-13 无新增。（2026-12-15 复核）3 款 XingChen ASR 已于 12-14 起转按时长计费（与此前预警一致、已生效）；Xing4.1-Preview 免费今日结束、明日起 2 折至 12-20（见 d261）；12-10 安全事件旧 Key 2027-01-01 失效口径无新变化，用户与家人的硅基 Key 仍须尽快轮转新版。",
+   "summary": "硅基流动价目页把 14 个模型标为免费：Hunyuan-MT-7B 翻译、PaddleOCR-VL 文字识别、BAAI bge 系列向量/重排、SenseVoiceSmall 语音识别、XingChen 语音合成与识别系列、Kolors 生图、DeepSeek-OCR、Qwen3-8B 等，注册账号即可调用；免费名单会调整，调用前看价目页当前标价。另：新用户注册得 ¥14 平台赠金（官方称约 2000 万 Token 量级），完成实名认证另得 ¥16 通用券。长期权益、非限时活动。【2026-11-19 复核】免费名单由 13 个增至 14 个，新增 GLM-Z1-9B-0414；OCR 模型更名为 PaddleOCR-VL-1.5。另一家聚合站 freetokens 11月19日称 GLM-Z1-9B-0414 已从免费示例中移除，与赛博鸡蛋 11月19日核验（14 个含 GLM-Z1）口径不一致，以官方价目页实时显示为准。2026-11-21 复核：免费名单仍为 14 个（含 GLM-Z1-9B-0414、Hunyuan-MT-7B、Xing4.0-29B、PaddleOCR-VL-1.5、bge 系列、Kolors、SenseVoiceSmall、XingChen 系列），与 11月19日复核一致；标题已由 13 改为 14。 2026-11-22 复核：官方价目页跳登录墙未直读，第三方 11-19 实测对话类免费仍在，条目暂不改动。 （2026-11-26 复核）官方价目页今晨跳登录墙未直读；第三方目录称免费名单已变（现为 Qwen3-8B、Qwen3.5-4B、Qwen2.5-7B、PaddleOCR-VL-1.5、DeepSeek-OCR 等），并出现「需实名并充值 1 元激活」的新口径，未核实，以官方价目页实时显示为准。 （2026-11-29 复核）炙心 11/28 调整记录：免费名单调整，SenseVoiceSmall 出局、Xing4.1-Preview 入列，仍为 14 款；11-26「需实名并充值 1 元激活」新口径仍未核实，以官方价目页实时显示为准。（2026-12-01 复核）11 月 28 日/11 月 30 日核验免费名单仍为 14 个，与 11 月 29 日复核一致，无新变化。 （2026-12-04 更新）免费名单由 14 个变为 15 个，新增 Xing4.1-Preview（免费至 12 月 15 日，见 d261）；Xing4.0-29B 于 2026-12-04 下线，tencent/Hy4-preview 将于 2026-12-07 下线；免费名单以官方价目页实时显示为准。 （2026-12-05 复核）价目页脚本渲染未直读完整名单；Xing4.1-Preview 限时免费至 12 月 15 日已确认（12-16 起改 2 折）；Hy4-preview 将于 12 月 7 日下线。 （2026-12-07 复核）炙心榜称免费名单现为 14 个、Xing4.0-29B 已不在价目页；官方价目页需登录未直读，暂以官方页实时显示为准；tencent/Hy4-preview 今日下线。（2026-12-08 复核）免费名单已大幅缩水：第三方价目追踪显示当前 $0 模型仅 5 个：Qwen3.5-4B、Qwen2.5-7B-Instruct、Qwen3-8B、DeepSeek-OCR、PaddleOCR-VL-1.5；原「15 个模型长期免费」已过时；Xing4.0-29B 已不在价目页；硅基官方价目页需登录未直读，以官方价目页实时显示为准。（2026-12-09 预警）硅基价目页显示 4 个星辰 ASR 模型（XingChenASR-V3.2、XingChenGSR-V1.0、XingChenASR-V3.2-Ultra、XingChenASR-Diarize-V3.0）自 2026-12-14 00:00 起由免费转为按时长计费 ¥0.000168/秒；免费名单以官方价目页实时显示为准。 （2026-12-13 复核·重要）硅基流动官方更新公告 12-10 发布安全事件处置：平台遭恶意攻击、部分旧 Key 有未授权获取风险；2026-12-09 20:00 前创建的旧版 Key 将于 2027-01-01 统一失效清理，有暴露风险且无正常调用的旧 Key 将被自动冻结；异常消耗 15 个工作日内原路返还、欠费自动核销。用户与家人的硅基 Key（含中转站 #27）须尽快轮转到新版 Key，别等 1 月 1 日被清。另更正 12-09 预警口径：转付费的是 3 款 XingChen ASR（V3.2、V3.2-Ultra、Diarize-V3.0）自 12-14 00:00 起按 ¥0.000168/秒计费；XingChenGSR-V1.0 不在转付费名单，而是 12-25 下线。免费模型名单 12-11 至 12-13 无新增。（2026-12-15 复核）3 款 XingChen ASR 已于 12-14 起转按时长计费（与此前预警一致、已生效）；Xing4.1-Preview 免费今日结束、明日起 2 折至 12-20（见 d261）；12-10 安全事件旧 Key 2027-01-01 失效口径无新变化，用户与家人的硅基 Key 仍须尽快轮转新版。 网站可用：校对/试玩兜底（硅基流动免费模型，2026-12-16回扫：已接入）",
    "title": "硅基流动：免费模型已缩至 5 个 + 新人 ¥14 赠金",
    "value_score": 3
   },
@@ -533,7 +533,7 @@
    "source_name": "zzznav 免费 API 指南 / freetokens（核对 Dahl 官方定价页，2026-11-13）",
    "source_url": "https://inference.dahl.global",
    "status": "待领",
-   "summary": "Dahl Inference（豆包说的 Dark Inference 实为 Dahl，inference.dahl.global）：注册只需用户名、无需邮箱无需绑卡，送 1 亿 Token，OpenAI 兼容接口，可调 GLM-5.3-Flash、DeepSeek-V4-Flash、MiniMax-M2.7（模型随容量轮换，以 /v1/models 为准）。注意三点：①注册后显示的指纹就是密码，务必保存、无法找回；②赠送 Token 需在 /account 页手动分配给 API Key，不分配调不通；③免费 Token 连续 7 天无请求即失效；去中心化 GPU 网络，别传敏感内容。经多源交叉核实（2026-11-13）。 本条已由站主于 2026-11-13 注册、分配并接通使用。",
+   "summary": "Dahl Inference（豆包说的 Dark Inference 实为 Dahl，inference.dahl.global）：注册只需用户名、无需邮箱无需绑卡，送 1 亿 Token，OpenAI 兼容接口，可调 GLM-5.3-Flash、DeepSeek-V4-Flash、MiniMax-M2.7（模型随容量轮换，以 /v1/models 为准）。注意三点：①注册后显示的指纹就是密码，务必保存、无法找回；②赠送 Token 需在 /account 页手动分配给 API Key，不分配调不通；③免费 Token 连续 7 天无请求即失效；去中心化 GPU 网络，别传敏感内容。经多源交叉核实（2026-11-13）。 本条已由站主于 2026-11-13 注册、分配并接通使用。 网站可用：粗活供能（Dahl 1亿Token，2026-12-16回扫：已接入，去中心化网络不派隐私稿）",
    "title": "Dahl Inference：注册送 1 亿 Token，可调 GLM-5.3-Flash / DeepSeek V4 Flash / MiniMax M2.7",
    "value_score": 5
   },
@@ -549,7 +549,7 @@
    "source_name": "讯飞星辰 MaaS 官方页 / 凤凰网 / 多源交叉（2026-11-13）",
    "source_url": "https://maas.xfyun.cn",
    "status": "待领",
-   "summary": "讯飞星辰 MaaS 平台：Spark-X2.6（293B MoE、1M 上下文）零门槛领 10 亿 Token，手机号注册 + 实名认证即可，新老用户都能领、每人一次；额度开通后 31 天内有效，仅限调用 Spark-X2.6，不能用于别的模型。按官方限时 6 折价折算约值 900 元，但 31 天要烧完需日均 3000 多万 Token。实领更正（2026-11-13 已领取验证）：真实弹窗并无“自动扣钱”勾选，只有“阅读须知”（预授权服务，额度用完/到期自动失效），页面确认后付费未开通、未绑支付。活动自 10 月 22 日 1024 开发者节起，已进行约 3 周、不是今天的新活动；领取截止日官方未写明。经多源交叉核实（2026-11-13）。 本条已由站主于 2026-11-13 领取并接通使用。涛哥 11月19日在 maas.xfyun.cn 首页核到官方原文「零门槛领取 10 亿 tokens 免费额度」，此前待核实状态已解除。",
+   "summary": "讯飞星辰 MaaS 平台：Spark-X2.6（293B MoE、1M 上下文）零门槛领 10 亿 Token，手机号注册 + 实名认证即可，新老用户都能领、每人一次；额度开通后 31 天内有效，仅限调用 Spark-X2.6，不能用于别的模型。按官方限时 6 折价折算约值 900 元，但 31 天要烧完需日均 3000 多万 Token。实领更正（2026-11-13 已领取验证）：真实弹窗并无“自动扣钱”勾选，只有“阅读须知”（预授权服务，额度用完/到期自动失效），页面确认后付费未开通、未绑支付。活动自 10 月 22 日 1024 开发者节起，已进行约 3 周、不是今天的新活动；领取截止日官方未写明。经多源交叉核实（2026-11-13）。 本条已由站主于 2026-11-13 领取并接通使用。涛哥 11月19日在 maas.xfyun.cn 首页核到官方原文「零门槛领取 10 亿 tokens 免费额度」，此前待核实状态已解除。 网站评估（2026-12-16回扫）：不可用——讯飞X2.6 10亿池已于2026-12-14到期作废",
    "title": "讯飞星火 X2.6：领 10 亿 Token（31 天有效，仅限该模型）",
    "value_score": 5
   },
@@ -565,7 +565,7 @@
    "source_name": "超算互联网官方活动页（2026-11-13 核实）",
    "source_url": "https://www.scnet.cn/home/subject/double11/index.html",
    "status": "待领",
-   "summary": "国家超算互联网（SCNet）11.11 年终钜惠（官方活动页已核实）：2026-11-06 至 12-31，活动期间新注册用户在客户端「新人专享」入口免费领 1 亿 Tokens，实时到账、到账后 30 天有效，首期默认 GLM-5.3-Flash，每日库存有限。注意口径：这 1 亿是客户端内科学计算智能体应用额度，不是开放 API 通用额度、接不进自己的代码（ai-deals-daily 已注明此差异）；MaaS 特惠专场另有新客免费 1000 万 API Token（同为 GLM-5.3-Flash、30 天）。另据多源提示：赠送额度优先扣除、用完后可能自动扣现金余额，领取时不要绑支付方式、用完留意。2026-11-14 复核官方活动页：新人礼02「1亿 Tokens 免费领」已正常展示领取步骤（注册→下载客户端→客户端「新人专享」入口领取）。2026-11-21 复核：官方 11.11 活动页直读，新人礼02「1 亿 Tokens 免费领」正常展示，领取三步不变；Token Plan 区写明 Auto 模型（GLM-5.3-Flash）夜间闲时免费进行中，会场档期至 12月31日；客户端 SCNet-Max 不限量另见 d138。 2026-11-22 复核：官方 11.11 活动页直读，新人礼02 正常展示；Token Plan Auto（GLM-5.3-Flash）夜间闲时免费进行中。",
+   "summary": "国家超算互联网（SCNet）11.11 年终钜惠（官方活动页已核实）：2026-11-06 至 12-31，活动期间新注册用户在客户端「新人专享」入口免费领 1 亿 Tokens，实时到账、到账后 30 天有效，首期默认 GLM-5.3-Flash，每日库存有限。注意口径：这 1 亿是客户端内科学计算智能体应用额度，不是开放 API 通用额度、接不进自己的代码（ai-deals-daily 已注明此差异）；MaaS 特惠专场另有新客免费 1000 万 API Token（同为 GLM-5.3-Flash、30 天）。另据多源提示：赠送额度优先扣除、用完后可能自动扣现金余额，领取时不要绑支付方式、用完留意。2026-11-14 复核官方活动页：新人礼02「1亿 Tokens 免费领」已正常展示领取步骤（注册→下载客户端→客户端「新人专享」入口领取）。2026-11-21 复核：官方 11.11 活动页直读，新人礼02「1 亿 Tokens 免费领」正常展示，领取三步不变；Token Plan 区写明 Auto 模型（GLM-5.3-Flash）夜间闲时免费进行中，会场档期至 12月31日；客户端 SCNet-Max 不限量另见 d138。 2026-11-22 复核：官方 11.11 活动页直读，新人礼02 正常展示；Token Plan Auto（GLM-5.3-Flash）夜间闲时免费进行中。 网站评估（2026-12-16回扫）：不可用——超算Token Plan已于2026-12-14到期；新客API量包见d388",
    "title": "国家超算互联网：新用户领 1 亿 Token（客户端内用）+ MaaS 新客 1000 万",
    "value_score": 4
   },
@@ -581,7 +581,7 @@
    "source_name": "Fish Audio 官方文档与博客（2026-11-13 核实）",
    "source_url": "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits",
    "status": "待领",
-   "summary": "Fish Audio 官方文档已核实：旗舰语音合成模型 S2.1-Pro 的免费版 s2.1-pro-free 与付费版同品质，$0 调用、无硬性字数上限（受公平使用政策约束），免费期至 2026-11-30。注册免费账号建 API Key 即可用，账户零余额时付费模型会直接报错、不会扣费。注意两点：①调用时 model 必须精确填 s2.1-pro-free，填错或不填会回退到付费版（账户里有余额才会真扣，保持零余额最稳）；②免费档请求可能被用于改进模型，别拿敏感文本试。支持 83 种语言与声音克隆生态，适合给短视频统一配音。（2026-12-01 复核）按官方博客口径免费期已于 11 月 30 日结束，全网未见延期公告；但官方定价页（11-28 更新）仍标 s2.1-pro-free 为 $0.00/M 且未写截止日，口径有出入，今天能否继续免费调用需实测一发才能定；配音先改走仍有效的 d71（讯飞 SparkAudio 200 万）或 d195（讯飞国际站各 10 万次），若实测仍免费再改回。 （2026-12-02 复核）ai-deals-daily 12-01 版已将其移入已过期归档，确认免费期 11 月 30 日结束、未延期；官方定价页仍标 $0.00/M 的口径出入未消除，实测一发才能定。",
+   "summary": "Fish Audio 官方文档已核实：旗舰语音合成模型 S2.1-Pro 的免费版 s2.1-pro-free 与付费版同品质，$0 调用、无硬性字数上限（受公平使用政策约束），免费期至 2026-11-30。注册免费账号建 API Key 即可用，账户零余额时付费模型会直接报错、不会扣费。注意两点：①调用时 model 必须精确填 s2.1-pro-free，填错或不填会回退到付费版（账户里有余额才会真扣，保持零余额最稳）；②免费档请求可能被用于改进模型，别拿敏感文本试。支持 83 种语言与声音克隆生态，适合给短视频统一配音。（2026-12-01 复核）按官方博客口径免费期已于 11 月 30 日结束，全网未见延期公告；但官方定价页（11-28 更新）仍标 s2.1-pro-free 为 $0.00/M 且未写截止日，口径有出入，今天能否继续免费调用需实测一发才能定；配音先改走仍有效的 d71（讯飞 SparkAudio 200 万）或 d195（讯飞国际站各 10 万次），若实测仍免费再改回。 （2026-12-02 复核）ai-deals-daily 12-01 版已将其移入已过期归档，确认免费期 11 月 30 日结束、未延期；官方定价页仍标 $0.00/M 的口径出入未消除，实测一发才能定。 网站评估（2026-12-16回扫）：不可用——Fish S2.1免费已于2026-11-30下线，现行S3 Pro见d308",
    "title": "Fish Audio：S2.1 Pro 语音合成 API 免费调用至 11月30日",
    "value_score": 4
   },
@@ -615,7 +615,7 @@
    "source_url": "https://mimo.mi.com/docs/zh-CN/price/pay-as-you-go",
    "status": "有效",
    "status_note": "2026-12-14 复核：小米 MiMo 官方页仍标三款 TTS 限时免费、不扣套餐 Credits，未公布结束日",
-   "summary": "小米 MiMo 开放平台 TTS 系列（mimo-v2.5-tts、语音克隆 mimo-v2.5-tts-voiceclone、音色设计 mimo-v2.5-tts-voicedesign）在按量接口中标为限时免费，ASR 系列另行计费、不属本条；Studio 可先试听。官方定价页已核实（11月8日新增）；官方未写每人额度上限、绑卡或实名要求，结束日未公布。配音需求可顺手试音色。",
+   "summary": "小米 MiMo 开放平台 TTS 系列（mimo-v2.5-tts、语音克隆 mimo-v2.5-tts-voiceclone、音色设计 mimo-v2.5-tts-voicedesign）在按量接口中标为限时免费，ASR 系列另行计费、不属本条；Studio 可先试听。官方定价页已核实（11月8日新增）；官方未写每人额度上限、绑卡或实名要求，结束日未公布。配音需求可顺手试音色。 网站可用：配音供能（小米MiMo TTS限免，2026-12-16回扫：可领未领，中文音色+克隆，商用授权须上线前书面确认）",
    "title": "小米 MiMo TTS 系列限时免费",
    "value_score": 2
   },
@@ -631,7 +631,7 @@
    "source_name": "ai-deals-daily（核对 EdgeOne 官方配额文档）",
    "source_url": "https://pages.edgeone.ai/document/limits-and-quotas",
    "status": "待领",
-   "summary": "腾讯 EdgeOne Makers 免费版通过 Models 网关调用内置模型，每账号每月 50 万 Token，同账号项目共享；兼容 OpenAI / Anthropic 协议；新用户另获赠 50 万免费 Token（限时赠送），无需信用卡或支付方式。内置模型含 Hy3、DeepSeek-V4-Pro、DeepSeek-V4-Flash、MiniMax-M3、MiniMax-M2.7、Kimi-K2.6 等。官方配额文档已核实（11月8日新增）；免费版配额商业化后可能调整，以控制台公告为准。",
+   "summary": "腾讯 EdgeOne Makers 免费版通过 Models 网关调用内置模型，每账号每月 50 万 Token，同账号项目共享；兼容 OpenAI / Anthropic 协议；新用户另获赠 50 万免费 Token（限时赠送），无需信用卡或支付方式。内置模型含 Hy3、DeepSeek-V4-Pro、DeepSeek-V4-Flash、MiniMax-M3、MiniMax-M2.7、Kimi-K2.6 等。官方配额文档已核实（11月8日新增）；免费版配额商业化后可能调整，以控制台公告为准。 网站可用：小活供能（EdgeOne每月50万，2026-12-16回扫：已接入）",
    "title": "腾讯 EdgeOne Makers：内置模型每月免费 50 万 Token",
    "value_score": 2
   },
@@ -680,7 +680,7 @@
    "source_name": "涛哥 AI 工作站（免费 AI 额度日报 11/10，核对官方文档）",
    "source_url": "https://docs.exaone.ai",
    "status": "有效",
-   "summary": "LG AI Research 11月9日在 NVIDIA AI Day Seoul 2026 发布：750B 总参 / 31B 激活的旗舰 agentic 模型 K-EXAONE 2.5（512K 上下文）通过 EXAONE API Platform 免费调用，OpenAI 兼容，模型名 k-exaone_v2.5。官方 changelog 原文“currently available free of charge”。官方未公布 token 数、调用次数、rate limit 与截止日，“当前免费”不等于永久免费。仅文本、韩英为主，中文非强项；仅限非商业用途。⚠️需海外账号注册。",
+   "summary": "LG AI Research 11月9日在 NVIDIA AI Day Seoul 2026 发布：750B 总参 / 31B 激活的旗舰 agentic 模型 K-EXAONE 2.5（512K 上下文）通过 EXAONE API Platform 免费调用，OpenAI 兼容，模型名 k-exaone_v2.5。官方 changelog 原文“currently available free of charge”。官方未公布 token 数、调用次数、rate limit 与截止日，“当前免费”不等于永久免费。仅文本、韩英为主，中文非强项；仅限非商业用途。⚠️需海外账号注册。 网站可用：校对/试玩供能（EXAONE渠道#38，2026-12-16回扫：已接入）",
    "title": "LG K-EXAONE 2.5 API 免费开放",
    "value_score": 3
   },
@@ -730,7 +730,7 @@
    "source_name": "VPS录（按魔搭官方文档整理，2026-11-10）",
    "source_url": "https://vpslu.com/yangmao/modelscope-notebook-free-compute.html",
    "status": "待领",
-   "summary": "魔搭 ModelScope Notebook 新用户免费算力：CPU 环境 8 核 32G 长期使用不限时长；GPU 环境 8 核 32G、24G 显存，免费限额 36 小时（一次性初始额度，用完即止，官方未说每月续）；另有 100G 持久化存储。领取需授权绑定阿里云账号（无阿里云账号先注册）；官方介绍页未要求绑卡。适合没显卡跑开源模型推理/微调；是网页开发环境，不是 VPS。按魔搭官方文档整理（2026-11-10 核对，未注册实测）。",
+   "summary": "魔搭 ModelScope Notebook 新用户免费算力：CPU 环境 8 核 32G 长期使用不限时长；GPU 环境 8 核 32G、24G 显存，免费限额 36 小时（一次性初始额度，用完即止，官方未说每月续）；另有 100G 持久化存储。领取需授权绑定阿里云账号（无阿里云账号先注册）；官方介绍页未要求绑卡。适合没显卡跑开源模型推理/微调；是网页开发环境，不是 VPS。按魔搭官方文档整理（2026-11-10 核对，未注册实测）。 网站可用：自托管开源TTS/生图算力（魔搭Notebook，2026-12-16回扫：已领，GPU 36小时）",
    "title": "ModelScope 魔搭 Notebook：新用户免费算力（CPU 不限时 + GPU 36 小时）",
    "value_score": 4
   },
@@ -778,7 +778,7 @@
    "source_name": "ai-deals-daily（多源交叉、官方未核实）",
    "source_url": "https://dots.ai/platform",
    "status": "有效",
-   "summary": "小红书 Dots Studio 开放平台的 dots3-note-prev（约 280B 总参 / 16B 激活 MoE，512K 上下文，兼容 OpenAI 与 Anthropic 协议）当前免费体验，标价 Input $0.14 / Output $0.28 每百万 Token 先挂着、暂不收费；恢复收费前将通过官网及 API 页面提前告知。多个第三方一致转述官方定价页原话；官方平台页抓取超时未能直读，OpenRouter 上 dots-studio/dots-3-note-preview:free 标价 $0 可作佐证。限流据第三方报道为 60 RPM / 150 万 TPM（单 Key），官方页未能直读复核。多源交叉、官方未核实。",
+   "summary": "小红书 Dots Studio 开放平台的 dots3-note-prev（约 280B 总参 / 16B 激活 MoE，512K 上下文，兼容 OpenAI 与 Anthropic 协议）当前免费体验，标价 Input $0.14 / Output $0.28 每百万 Token 先挂着、暂不收费；恢复收费前将通过官网及 API 页面提前告知。多个第三方一致转述官方定价页原话；官方平台页抓取超时未能直读，OpenRouter 上 dots-studio/dots-3-note-preview:free 标价 $0 可作佐证。限流据第三方报道为 60 RPM / 150 万 TPM（单 Key），官方页未能直读复核。多源交叉、官方未核实。 网站可用：校对/试玩供能（小红书Dots 512K多模态，2026-12-16回扫：可领未领，60RPM/150万TPM，商用条款接入前再确认）",
    "title": "小红书 Dots Studio：dots3-note-prev API 当前免费",
    "value_score": 2
   },
@@ -794,7 +794,7 @@
    "source_name": "ai-deals-daily（核对 Fish Audio 官方文档）",
    "source_url": "https://docs.fish.audio/agents/pricing",
    "status": "待领",
-   "summary": "11月10日 Fish Audio 推出 Live 3 语音智能体后，Agents 每个账号一次性 $5 试用余额（约 70 分钟对话），可用于网页会话、电话、号码租用、Token 计费模型与模拟测试；Builder 预览通话免费、不扣余额。与已收录的 Fish S2.1 Pro Free 语音 API 不是同一口径。官方定价文档已核实。⚠️需海外账号；大陆可达性未知。",
+   "summary": "11月10日 Fish Audio 推出 Live 3 语音智能体后，Agents 每个账号一次性 $5 试用余额（约 70 分钟对话），可用于网页会话、电话、号码租用、Token 计费模型与模拟测试；Builder 预览通话免费、不扣余额。与已收录的 Fish S2.1 Pro Free 语音 API 不是同一口径。官方定价文档已核实。⚠️需海外账号；大陆可达性未知。 网站可用：配音供能（Fish，2026-12-16回扫：已接入）",
    "title": "Fish Audio Agents：新账号 $5 试用余额（约 70 分钟对话）",
    "value_score": 2
   },
@@ -876,7 +876,7 @@
    "source_name": "涛哥 AI 工作站（免费 AI 额度日报 11/14，核对官方定价页）",
    "source_url": "https://www.tgjai.cn/article/free-ai-quota-20261114.html",
    "status": "待领",
-   "summary": "谷歌 11月12日发布的 Gemini 4 家族首个进 API 免费层的模型 Gemini 4 Hydrogen：官方定价页把输入、输出、缓存全标为 Free of charge，免费层无硬截止日、长期档（rate-limited，随时可能调整）。用户已有 Gemini API Key 可直接调用。另：同日发布的判定模型 Gemini Decision 1 也进了免费层（输入免费、输出 0 Token，一次请求最多约 1000 个是非/多选/打分问题）。⚠️Gemini API 免费层官方不支持中国大陆，以实际调用为准。",
+   "summary": "谷歌 11月12日发布的 Gemini 4 家族首个进 API 免费层的模型 Gemini 4 Hydrogen：官方定价页把输入、输出、缓存全标为 Free of charge，免费层无硬截止日、长期档（rate-limited，随时可能调整）。用户已有 Gemini API Key 可直接调用。另：同日发布的判定模型 Gemini Decision 1 也进了免费层（输入免费、输出 0 Token，一次请求最多约 1000 个是非/多选/打分问题）。⚠️Gemini API 免费层官方不支持中国大陆，以实际调用为准。 网站评估（2026-12-16回扫）：不可用——Gemini免费层账号级关停",
    "title": "Google Gemini 4 Hydrogen 进 API 免费层：输入/输出/缓存全免费",
    "value_score": 4
   },
@@ -892,7 +892,7 @@
    "source_name": "涛哥 AI 工作站（免费 AI 额度日报 11/14）/ ai-deals-daily（核对官方服务页与文档）",
    "source_url": "https://www.xfyun.cn/services/Spark_Audio_1.0",
    "status": "待领",
-   "summary": "讯飞 11月12日上线的语音基座大模型 SparkAudio 1.0（文本/语音输入、文本输出，99 种语言、202 种方言；转写、翻译、方言识别、说话人分离、情感分析、音频问答）：官方价目区挂「个人认证免费包 200W tokens、1 路并发、有效期 1 年、免费」，企业认证免费包 500 万 Tokens。配音/语音识别需求可顺手试。官方价目区标「限时特惠」但未给截止日；200 万数字为官方价目区原文的多方一致转述，以产品页与控制台实际显示为准。",
+   "summary": "讯飞 11月12日上线的语音基座大模型 SparkAudio 1.0（文本/语音输入、文本输出，99 种语言、202 种方言；转写、翻译、方言识别、说话人分离、情感分析、音频问答）：官方价目区挂「个人认证免费包 200W tokens、1 路并发、有效期 1 年、免费」，企业认证免费包 500 万 Tokens。配音/语音识别需求可顺手试。官方价目区标「限时特惠」但未给截止日；200 万数字为官方价目区原文的多方一致转述，以产品页与控制台实际显示为准。 网站可用：配音供能（讯飞在线合成，2026-12-16回扫：已接入）",
    "title": "讯飞 SparkAudio 1.0：个人认证免费包 200 万 Tokens",
    "value_score": 3
   },
@@ -924,7 +924,7 @@
    "source_name": "ai-deals-daily（核对 AMD 官方文档）",
    "source_url": "https://amd-aim.github.io/radeon-cloud-docs/guides/token-factory/",
    "status": "待领",
-   "summary": "AMD Radeon Cloud 中国站 Token Factory：一组模型经 OpenAI 兼容 API 免费调用，也支持 Anthropic Messages API；无需消耗 credits，复制 API Key 改 Base URL 即可调用。免费但有每分钟请求数、并发和每日用量上限（以 pts 计，每日上限北京时间 00:00 重置）；仅限试用和开发，不得用于生产、不得转售；模型由平台选定、不定期调整。",
+   "summary": "AMD Radeon Cloud 中国站 Token Factory：一组模型经 OpenAI 兼容 API 免费调用，也支持 Anthropic Messages API；无需消耗 credits，复制 API Key 改 Base URL 即可调用。免费但有每分钟请求数、并发和每日用量上限（以 pts 计，每日上限北京时间 00:00 重置）；仅限试用和开发，不得用于生产、不得转售；模型由平台选定、不定期调整。 网站可用：校对/试玩供能（AMD Token Factory渠道#34，2026-12-16回扫：已接入）",
    "title": "AMD Radeon Cloud Token Factory 中国站：一组模型免费 API 调用",
    "value_score": 3
   },
@@ -973,7 +973,7 @@
    "source_name": "ai-deals-daily（核对 OpenRouter 官方模型页）",
    "source_url": "https://openrouter.ai/openrouter/free:free",
    "status": "待领",
-   "summary": "OpenRouter 以 :free 结尾的模型 0 元调用：免费档限速约 20 请求/分钟、每天 50 请求，累计购买满 10 美元后每天可到 1000 请求；免费模型会轮换下线。11月新上：百度 ERNIE-5.5-Flash-Preview :free（100 万上下文，11月11日上线）、LiquidAI LFM3-1.7B :free（262K 上下文，支持工具调用）。免费端点数据可能被提供方保留用于训练，敏感内容勿用。【2026-11-17 更新】免费池新增：Inkling 2 Small、Particle-1、Ling-3.2-flash、Perplexity Decider v1.3（约至 11 月 19 日）等 :free 端点。:free 池由 14 个减至 13 个，thinkingmachines/inkling-2-small:free 今日下架；Perplexity Decider:free 11月19日复核仍在架。2026-11-21 更新：免费池新入百度 ERNIE-5.5-Flash-Preview（280B 总参、1M 上下文）、英伟达 Nemotron 3 Ultra（550B MoE、1M 上下文）、Nemotron 3.5 Super VL/Lightning、Dots3-Note、Particle-1、Recursive Flint 40B 等 :free 端点；蚂蚁 Ling-3.2-flash :free 仍在榜；Perplexity Decider :free 11月20日复核仍在架。 2026-11-22 更新：免费池新入 Google Gemma 4（gemma-4-26b-a4b-it:free、gemma-4-31b-it:free，262K 上下文）与 NVIDIA Nemotron 3 Nano Omni（nemotron-3-nano-omni-30b-a3b-reasoning:free，256K 上下文），均为 11月21日上线、输入输出 0 元；:free 池由 13 降至 12（cohere/north-mini-code、Inkling 2 Small:free 下架/转付费）。 （2026-11-24 更新）免费池仍 12 个；Perplexity Decider :free 今日已不在官方模型列表中（11-20 复核时仍在架），已下架。 11-22 新入 RadixArk DaisyRose 27B:free、Thinking Machines Inkling 2 Mini:free；另模真真 11/25 热点称 OpenRouter 突发清退三家服务商、撤销 125 个零保留端点，:free 池现状待复核，以官方模型页为准。 （2026-11-26 复核）免费池新增 Google Lyria 3 Pro/Clip Preview 零价音乐生成模型（不带 :free 后缀、输入输出均 $0）；ERNIE-5.5-Flash-Preview、Ling-3.2-Flash、LFM3-1.7B、Inkling-2-Small、Cohere North Mini Code 等仍在免费池。 （2026-11-28 复核）11 月 27 日当天免费池无新增，Dots3-Note 已下架；Ling 3.2 Flash、Particle-1、LFM3-1.7B 仍在架。 （2026-11-29 复核）第三方按官方页实测：:free 池只剩 10 款（11 月 22 日 12 款→11 月 28 日 10 款，持续缩水）；限额未变：20 次/分钟、每天 50 次。（2026-12-01 复核）11 月 28 日/11 月 30 日核验:free 池为 10 个，Ling-3.2-flash 已掉出名单；HeyGen Voice Turbo 免费至 11-30 已结束（见 d60）。 （2026-12-05 复核）:free 池约 12-14 个（官方 API 切片检出 12 个、第三方追踪称 14 个）：新增 Recursive Flint 1.1（12-02 上线）、ScaleDown Toolcall（12-01）、Particle-1 恢复免费（12-04）；Ling-3.2-flash 已掉出；Dots-3-Note 等疑似下架未定案；以官方模型页为准。 （2026-12-06 复核）:free 池新入隐身模型 Tinsel Alpha（stealth/tinsel-alpha，1M 上下文，免费期未公布结束日），见新条目 d341。 （2026-12-10 复核）12-08 第三方目录审计：:free 池当日新增 0 个、移除 1 个——baidu/ernie-5.5-flash-preview:free 已下架（见 d359）；池内现约 12 个，以官方模型页为准。（2026-12-15 复核）Perplexity Decider v1.3 / Flash v1.3 的 :free 端点今晨仍标免费（此前称免费至 11月19日，实际已延续，官方未写截止日）；判定模型走 Decisions API、不能当聊天模型用，免费档限速 20 次/分、50 次/天。",
+   "summary": "OpenRouter 以 :free 结尾的模型 0 元调用：免费档限速约 20 请求/分钟、每天 50 请求，累计购买满 10 美元后每天可到 1000 请求；免费模型会轮换下线。11月新上：百度 ERNIE-5.5-Flash-Preview :free（100 万上下文，11月11日上线）、LiquidAI LFM3-1.7B :free（262K 上下文，支持工具调用）。免费端点数据可能被提供方保留用于训练，敏感内容勿用。【2026-11-17 更新】免费池新增：Inkling 2 Small、Particle-1、Ling-3.2-flash、Perplexity Decider v1.3（约至 11 月 19 日）等 :free 端点。:free 池由 14 个减至 13 个，thinkingmachines/inkling-2-small:free 今日下架；Perplexity Decider:free 11月19日复核仍在架。2026-11-21 更新：免费池新入百度 ERNIE-5.5-Flash-Preview（280B 总参、1M 上下文）、英伟达 Nemotron 3 Ultra（550B MoE、1M 上下文）、Nemotron 3.5 Super VL/Lightning、Dots3-Note、Particle-1、Recursive Flint 40B 等 :free 端点；蚂蚁 Ling-3.2-flash :free 仍在榜；Perplexity Decider :free 11月20日复核仍在架。 2026-11-22 更新：免费池新入 Google Gemma 4（gemma-4-26b-a4b-it:free、gemma-4-31b-it:free，262K 上下文）与 NVIDIA Nemotron 3 Nano Omni（nemotron-3-nano-omni-30b-a3b-reasoning:free，256K 上下文），均为 11月21日上线、输入输出 0 元；:free 池由 13 降至 12（cohere/north-mini-code、Inkling 2 Small:free 下架/转付费）。 （2026-11-24 更新）免费池仍 12 个；Perplexity Decider :free 今日已不在官方模型列表中（11-20 复核时仍在架），已下架。 11-22 新入 RadixArk DaisyRose 27B:free、Thinking Machines Inkling 2 Mini:free；另模真真 11/25 热点称 OpenRouter 突发清退三家服务商、撤销 125 个零保留端点，:free 池现状待复核，以官方模型页为准。 （2026-11-26 复核）免费池新增 Google Lyria 3 Pro/Clip Preview 零价音乐生成模型（不带 :free 后缀、输入输出均 $0）；ERNIE-5.5-Flash-Preview、Ling-3.2-Flash、LFM3-1.7B、Inkling-2-Small、Cohere North Mini Code 等仍在免费池。 （2026-11-28 复核）11 月 27 日当天免费池无新增，Dots3-Note 已下架；Ling 3.2 Flash、Particle-1、LFM3-1.7B 仍在架。 （2026-11-29 复核）第三方按官方页实测：:free 池只剩 10 款（11 月 22 日 12 款→11 月 28 日 10 款，持续缩水）；限额未变：20 次/分钟、每天 50 次。（2026-12-01 复核）11 月 28 日/11 月 30 日核验:free 池为 10 个，Ling-3.2-flash 已掉出名单；HeyGen Voice Turbo 免费至 11-30 已结束（见 d60）。 （2026-12-05 复核）:free 池约 12-14 个（官方 API 切片检出 12 个、第三方追踪称 14 个）：新增 Recursive Flint 1.1（12-02 上线）、ScaleDown Toolcall（12-01）、Particle-1 恢复免费（12-04）；Ling-3.2-flash 已掉出；Dots-3-Note 等疑似下架未定案；以官方模型页为准。 （2026-12-06 复核）:free 池新入隐身模型 Tinsel Alpha（stealth/tinsel-alpha，1M 上下文，免费期未公布结束日），见新条目 d341。 （2026-12-10 复核）12-08 第三方目录审计：:free 池当日新增 0 个、移除 1 个——baidu/ernie-5.5-flash-preview:free 已下架（见 d359）；池内现约 12 个，以官方模型页为准。（2026-12-15 复核）Perplexity Decider v1.3 / Flash v1.3 的 :free 端点今晨仍标免费（此前称免费至 11月19日，实际已延续，官方未写截止日）；判定模型走 Decisions API、不能当聊天模型用，免费档限速 20 次/分、50 次/天。 网站可用：校对/试玩兜底（OpenRouter :free池，2026-12-16回扫：已接入，未充值限50次/天）",
    "title": "OpenRouter :free 模型池：长期免费调用入口",
    "value_score": 3
   },
@@ -1055,7 +1055,7 @@
    "source_name": "OptraCloud 官方免费页",
    "source_url": "https://optracloud.com/free.html",
    "status": "有效",
-   "summary": "OptraCloud 免费档：新用户验证邮箱+手机号即领 1.5 亿输出 Token，可调 Qwen3.8-27B（27B 参数），免绑卡、无试用倒计时；免费档生成速度 60 token/秒，读文档不计费、只按输出计。官方免费页已核实（2026-11-16），官方未公布截止日。另有邀请双方各得 1.5 亿的奖励，属拉人头类、不建议。",
+   "summary": "OptraCloud 免费档：新用户验证邮箱+手机号即领 1.5 亿输出 Token，可调 Qwen3.8-27B（27B 参数），免绑卡、无试用倒计时；免费档生成速度 60 token/秒，读文档不计费、只按输出计。官方免费页已核实（2026-11-16），官方未公布截止日。另有邀请双方各得 1.5 亿的奖励，属拉人头类、不建议。 网站可用：粗活供能（OptraCloud，2026-12-16回扫：已接入，上游免费档常满员503）",
    "title": "OptraCloud：新用户免费领 1.5 亿输出 Token（Qwen3.8-27B）",
    "value_score": 5
   },
@@ -1071,7 +1071,7 @@
    "source_name": "Fish Audio 官网 Startup Program",
    "source_url": "https://fish.audio/startup/",
    "status": "有效",
-   "summary": "Fish Audio 创业计划（Startup Program）：初创团队申请通过后，每月 1200 万字符（约 240+ 小时音频）免费实时语音合成额度，为期 3 个月，另含高级支持（提高并发、可协助调模型）。需填表申请、人工审核，不是注册即领；申请表要姓名、工作邮箱、公司名、公司官网及项目介绍——用户有注册公司，符合门槛。官方页已核实（2026-11-16），官方未标申请截止日。",
+   "summary": "Fish Audio 创业计划（Startup Program）：初创团队申请通过后，每月 1200 万字符（约 240+ 小时音频）免费实时语音合成额度，为期 3 个月，另含高级支持（提高并发、可协助调模型）。需填表申请、人工审核，不是注册即领；申请表要姓名、工作邮箱、公司名、公司官网及项目介绍——用户有注册公司，符合门槛。官方页已核实（2026-11-16），官方未标申请截止日。 网站可用：配音主力冲刺（Fish创业计划每月1200万字符×3个月，2026-12-16回扫：可领未领，申请制审核）",
    "title": "Fish Audio 创业计划：每月 1200 万字符免费 TTS，3 个月",
    "value_score": 5
   },
@@ -1178,7 +1178,7 @@
    "found_date": "2026-11-17",
    "how": "打开 WorkBuddy（国内版 workbuddy.cn 或国际版 workbuddy.ai），登录后直接选用 Hy4 flash 模型。",
    "id": "d90",
-   "last_verified": "2026-12-05",
+   "last_verified": "2026-12-16",
    "risk": "官方未写每日额度数值与领取条件细节，以 WorkBuddy 端内显示为准",
    "source_name": "GitHub ai-deals-daily（核对腾讯混元官方研究页）",
    "source_url": "https://hy.tencent.com/research/hy4-flash",
@@ -1199,7 +1199,7 @@
    "source_name": "GitHub ai-deals-daily（核对 Kimi 官方文档与帮助中心）",
    "source_url": "https://platform.kimi.com/docs/guide/account-and-payments",
    "status": "有效",
-   "summary": "Kimi 开放平台新用户福利：国内手机号注册并完成实名（个人或企业）认证后获赠 15 元 API 代金券，自动抵扣 API 调用，自发放起 3 个月有效；可用于 Kimi K3.1 Pro 与 Kimi K3，不可用于高速版 Kimi K3.1 Pro Highspeed（官方两处口径冲突，适用模型以平台文档/控制台为准）。官方文档与帮助中心已核实。补录：长期新人福利，今日才收录，非今天的新活动。",
+   "summary": "Kimi 开放平台新用户福利：国内手机号注册并完成实名（个人或企业）认证后获赠 15 元 API 代金券，自动抵扣 API 调用，自发放起 3 个月有效；可用于 Kimi K3.1 Pro 与 Kimi K3，不可用于高速版 Kimi K3.1 Pro Highspeed（官方两处口径冲突，适用模型以平台文档/控制台为准）。官方文档与帮助中心已核实。补录：长期新人福利，今日才收录，非今天的新活动。 网站可用：小额补充池（Kimi ¥15券，2026-12-16回扫：可领未领，可能须先充值、Tier0限速低）",
    "title": "月之暗面 Kimi：新用户认证送 15 元 API 代金券",
    "value_score": 2
   },
@@ -1248,7 +1248,7 @@
    "source_name": "Cloudflare 官方定价页（经 aihot.news 线索核对）",
    "source_url": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
    "status": "有效",
-   "summary": "Cloudflare Workers AI 免费档：每天 1 万 Neurons 免费额度，每日 00:00 UTC 重置、不结转，超额直接报错、不自动扣费；模型池含 DeepSeek V4.1 Flash、DeepSeek V4 Flash、GLM-5.3-Flash、GLM-5.2、Kimi K2.6/K2.5、Qwen3.8-27B、Llama、Gemma 等数十个模型（文本/视觉/向量/生图/音频均有）。官方定价页已核实。长期免费层、非限时活动，今日补录。用户已有 Cloudflare 账号（域名 自有域名 就托管在上面），可直接用。 （2026-12-13 更新）Cloudflare 12-11 上线新一代开源决策模型 Clef 2（模型 ID @cf/cloudflare/clef-2），可在 Workers AI 上调用并消耗本条的每日 1 万 Neurons 免费额度；注意 Clef 2 托管价本身为 $0.24/百万输入 Token（输出免费），不是 0 元模型，免费额度用尽后按量计费；另有 Apache-2.0 开源权重可自部署免费。它是决策模型（给 Agent 做路由/审核/打分），不生成文本。来源：Cloudflare 官方 changelog。",
+   "summary": "Cloudflare Workers AI 免费档：每天 1 万 Neurons 免费额度，每日 00:00 UTC 重置、不结转，超额直接报错、不自动扣费；模型池含 DeepSeek V4.1 Flash、DeepSeek V4 Flash、GLM-5.3-Flash、GLM-5.2、Kimi K2.6/K2.5、Qwen3.8-27B、Llama、Gemma 等数十个模型（文本/视觉/向量/生图/音频均有）。官方定价页已核实。长期免费层、非限时活动，今日补录。用户已有 Cloudflare 账号（域名 自有域名 就托管在上面），可直接用。 （2026-12-13 更新）Cloudflare 12-11 上线新一代开源决策模型 Clef 2（模型 ID @cf/cloudflare/clef-2），可在 Workers AI 上调用并消耗本条的每日 1 万 Neurons 免费额度；注意 Clef 2 托管价本身为 $0.24/百万输入 Token（输出免费），不是 0 元模型，免费额度用尽后按量计费；另有 Apache-2.0 开源权重可自部署免费。它是决策模型（给 Agent 做路由/审核/打分），不生成文本。来源：Cloudflare 官方 changelog。 网站可用：大模型+FLUX生图+Whisper（Cloudflare Workers AI渠道#56，2026-12-16回扫：已接入，每日1万Neurons）",
    "title": "Cloudflare Workers AI：每日 1 万 Neurons 免费调用",
    "value_score": 2
   },
@@ -1264,7 +1264,7 @@
    "source_name": "Reducto 官方定价页（经 aihot.news 线索核对）",
    "source_url": "https://reducto.ai/pricing",
    "status": "有效",
-   "summary": "Reducto（AI 文档解析/抽取平台，Parse / Extract / Split / Edit 等 API，支持 30+ 文件格式）：新账号 Standard 档含 $150 免费额度（约合 1000+ 元），用完后按量计费（r-1 mini 解析 $1/千页、r-1 解析 $10/千页、抽取 $20/千页）。官方定价页已核实。长期新人福利、非限时活动，今日补录。剧本杀语料抽取、PDF/图片转结构化数据可用得上。",
+   "summary": "Reducto（AI 文档解析/抽取平台，Parse / Extract / Split / Edit 等 API，支持 30+ 文件格式）：新账号 Standard 档含 $150 免费额度（约合 1000+ 元），用完后按量计费（r-1 mini 解析 $1/千页、r-1 解析 $10/千页、抽取 $20/千页）。官方定价页已核实。长期新人福利、非限时活动，今日补录。剧本杀语料抽取、PDF/图片转结构化数据可用得上。 网站可用：拆包文档解析（Reducto $150，2026-12-16回扫：可领未领，商用干净）",
    "title": "Reducto 文档解析 API：新账号 $150 免费额度",
    "value_score": 3
   },
@@ -1280,7 +1280,7 @@
    "source_name": "腾讯云开发 CloudBase 官方文档（经 aihot.news 线索核对）",
    "source_url": "https://docs.cloudbase.net/ai/ai-inspire-plan",
    "status": "有效",
-   "summary": "腾讯云开发 CloudBase 微信小程序成长计划二期（2026-07-01 至 2026-12-31）：成功报名的小程序可获 AI 资源包——10 亿 Token + 10 万张生图，自申请成功起 6 个月有效；可用模型含 hy4、hy3、deepseek-v4.1-flash、deepseek-v4.1-flash-1017；另送 6 个月个人版云开发环境（无环境者免费得、有环境者升级，选非开发阶段免费体验环境的可再领 120 元代金券）。官方文档已核实。门槛：须有微信小程序账号报名，一个小程序只能参与一次；额度仅限小程序和云开发服务端内使用，严禁外接第三方工具/API。用户已有注册公司、符合报名条件，待小程序账号注册后随剧本杀作者工具平台启用。补录：二期 7 月已开始，今日才收录，还剩 44 天报名窗口。 （2026-12-02 复核，涛哥日报 11/30 期）生图模型 Hy-Image 3.0 已于 12 月 1 日 0 点下线（换 hy-image-v3.5-preview，需手动改调用方式）；hy4-preview 12 月 7 日 0 点下线、自动切 hy4；一期老用户系统自动补 9 亿 Token + 9 万张生图，补发部分从发放日另算 6 个月。",
+   "summary": "腾讯云开发 CloudBase 微信小程序成长计划二期（2026-07-01 至 2026-12-31）：成功报名的小程序可获 AI 资源包——10 亿 Token + 10 万张生图，自申请成功起 6 个月有效；可用模型含 hy4、hy3、deepseek-v4.1-flash、deepseek-v4.1-flash-1017；另送 6 个月个人版云开发环境（无环境者免费得、有环境者升级，选非开发阶段免费体验环境的可再领 120 元代金券）。官方文档已核实。门槛：须有微信小程序账号报名，一个小程序只能参与一次；额度仅限小程序和云开发服务端内使用，严禁外接第三方工具/API。用户已有注册公司、符合报名条件，待小程序账号注册后随剧本杀作者工具平台启用。补录：二期 7 月已开始，今日才收录，还剩 44 天报名窗口。 （2026-12-02 复核，涛哥日报 11/30 期）生图模型 Hy-Image 3.0 已于 12 月 1 日 0 点下线（换 hy-image-v3.5-preview，需手动改调用方式）；hy4-preview 12 月 7 日 0 点下线、自动切 hy4；一期老用户系统自动补 9 亿 Token + 9 万张生图，补发部分从发放日另算 6 个月。 网站可用：小程序内校对/试玩/生图（成长计划10亿Token+10万生图，2026-12-16回扫：已接入，限小程序云函数、严禁外接，至2027-05-17）",
    "title": "微信小程序成长计划二期：10 亿 Token + 10 万张生图（至 12月31日）",
    "value_score": 5
   },
@@ -1312,7 +1312,7 @@
    "source_name": "小众软件 Appinn 赛博领鸡蛋（2026-11-14）",
    "source_url": "https://www.appinn.com/egg-instabox",
    "status": "有效",
-   "summary": "小众软件赛博领鸡蛋 11 月 13–14 日推荐：InstaBox 免费送云电脑——4 vCPU、8 GiB 内存、20 GiB 硬盘，浏览器里直接用图形桌面（预装 Chromium），左侧 AI Agent、右侧桌面，默认带 Claude Code 与 OpenAI Codex；安装时可选标准 Debian、omarchy 或安卓镜像（开机就是一台安卓系统）；高级版另支持 macOS 26。注册仅支持 Google 与 GitHub 登录，无需绑卡；30 分钟空闲自动关机，可手动或 API 唤醒。免费版硬盘只有 20G。适合当 Simular Box 之外的第二台免费云电脑。",
+   "summary": "小众软件赛博领鸡蛋 11 月 13–14 日推荐：InstaBox 免费送云电脑——4 vCPU、8 GiB 内存、20 GiB 硬盘，浏览器里直接用图形桌面（预装 Chromium），左侧 AI Agent、右侧桌面，默认带 Claude Code 与 OpenAI Codex；安装时可选标准 Debian、omarchy 或安卓镜像（开机就是一台安卓系统）；高级版另支持 macOS 26。注册仅支持 Google 与 GitHub 登录，无需绑卡；30 分钟空闲自动关机，可手动或 API 唤醒。免费版硬盘只有 20G。适合当 Simular Box 之外的第二台免费云电脑。 网站评估（2026-12-16回扫）：不适合——InstaBox非常驻（30分钟空闲暂停），不能当网站主机",
    "title": "InstaBox：免费领 4 核 8GB 云电脑（Linux 桌面/安卓镜像）",
    "value_score": 3
   },
@@ -1459,7 +1459,7 @@
    "source_name": "GitHub ai-deals-daily（核对 HPC-AI 官方博客）",
    "source_url": "https://www.hpc-ai.com/blog/Introducing-Model-API",
    "status": "有效",
-   "summary": "2026-11-18 新增（官方博客已核实）：HPC-AI 上线 Model APIs（OpenAI 兼容），首批模型 Kimi K2.5 与 MiniMax M2.5；每位用户 $2 免费额度，官方称按典型 agent 工作流约合 430 万输入 + 107 万输出 Token。活动为上线推广，官方博客未公布结束日与额度有效期。",
+   "summary": "2026-11-18 新增（官方博客已核实）：HPC-AI 上线 Model APIs（OpenAI 兼容），首批模型 Kimi K2.5 与 MiniMax M2.5；每位用户 $2 免费额度，官方称按典型 agent 工作流约合 430 万输入 + 107 万输出 Token。活动为上线推广，官方博客未公布结束日与额度有效期。 网站评估（2026-12-16回扫）：不可用——HPC-AI条款不向中国大陆境内用户提供",
    "title": "HPC-AI Model APIs：新用户领 $2 免费体验额度（Kimi K2.5 / MiniMax M2.5）",
    "value_score": 2
   },
@@ -1557,7 +1557,7 @@
    "source_name": "Merkium 官方文档",
    "source_url": "https://www.merkium.nl/docs/pricing",
    "status": "待领",
-   "summary": "Merkium（merkium.nl）当前 7 个模型 API 永久免费、不绑卡、无按量计费：ceres-1.0 / ceres-1.0-pro / ganymede-1.1 / pluto-1.1-flash / pluto-1.1-pro / pluto-1.2-flash / pluto-1.2-pro；OpenAI 兼容接口，限速每 Key 每分钟 30 次请求；Ganymede 1.1 上下文 100 万 tokens、支持工具调用与流式推理；后续新模型可能收费，已列模型保持免费。官方定价页与模型页已逐项核实。 【2026-11-20 已领】已用 merkium@自有域名 注册（密码用户亲设、存其 Bitwarden），Console 建 Key「muse」并经保险柜接入连接器 custom.merkium；账号另带 $5 免费 credits。验证环节按钮曾长时间转圈，刷新后确认服务端已验证通过、直接登录。运营方为个人开发者（Afonso Faro），只派不敏感活。 接入实测修正（2026-11-20）：/models 实际返回 6 个模型——ganymede-1.1、ceres-1.1、pluto-1.2-flash、pluto-1.2-pro、pluto-1.1-flash、pluto-1.1-pro（无 ceres-1.0 系列，Ceres 现行版为 1.1）；pluto-1.2-flash 对话实测通过；服务端不稳定，测试窗内多次返回 503「Key service unavailable」，隔约 20 秒重试可恢复；命令行直调须带浏览器 UA，否则被 Cloudflare 1010 拦截。",
+   "summary": "Merkium（merkium.nl）当前 7 个模型 API 永久免费、不绑卡、无按量计费：ceres-1.0 / ceres-1.0-pro / ganymede-1.1 / pluto-1.1-flash / pluto-1.1-pro / pluto-1.2-flash / pluto-1.2-pro；OpenAI 兼容接口，限速每 Key 每分钟 30 次请求；Ganymede 1.1 上下文 100 万 tokens、支持工具调用与流式推理；后续新模型可能收费，已列模型保持免费。官方定价页与模型页已逐项核实。 【2026-11-20 已领】已用 merkium@自有域名 注册（密码用户亲设、存其 Bitwarden），Console 建 Key「muse」并经保险柜接入连接器 custom.merkium；账号另带 $5 免费 credits。验证环节按钮曾长时间转圈，刷新后确认服务端已验证通过、直接登录。运营方为个人开发者（Afonso Faro），只派不敏感活。 接入实测修正（2026-11-20）：/models 实际返回 6 个模型——ganymede-1.1、ceres-1.1、pluto-1.2-flash、pluto-1.2-pro、pluto-1.1-flash、pluto-1.1-pro（无 ceres-1.0 系列，Ceres 现行版为 1.1）；pluto-1.2-flash 对话实测通过；服务端不稳定，测试窗内多次返回 503「Key service unavailable」，隔约 20 秒重试可恢复；命令行直调须带浏览器 UA，否则被 Cloudflare 1010 拦截。 网站可用：粗活供能（Merkium永久免费，2026-12-16回扫：已接入）",
    "title": "Merkium：6 个模型 API 永久免费（免绑卡，每分钟 30 次）",
    "value_score": 3
   },
@@ -1656,7 +1656,7 @@
    "source_name": "iGetoken OpenCode 免费 Token 攻略（聚合站交叉核实，官方未直接核实）",
    "source_url": "https://igetoken.com/models/opencode/",
    "status": "有效",
-   "summary": "开源编程代理 OpenCode 的官方模型网关 Zen 免费池 11 月 18 日新入匿名模型 tidepool-alpha-free，1M 上下文，输入输出 0 元；免费池名单按天轮换、随时可能下线，只当「当下可用」看。两家聚合站（igetoken、saibodan）11月19日复核一致，但官方免费表未直接打开核对。同池的 Hy4 Flash Free（11月16日起免费两周、约至 11月30日）仍在架。2026-11-21 复核：同池部分模型已下线（MiniMax M3.1 Flash Free 11/17 弃用、Nemotron 3 Ultra Free 已移除、GLM-5.3-Flash Free 11/18 弃用），tidepool-alpha-free 本身未见下线消息。 2026-11-22 复核：第三方速报称免费池 11月23日关窗，但 OpenCode 官方文档页未见该日期原文，未核实；11月23日再复核官方页。 免费池现为 11 款：Big Pickle、Tidepool Alpha Free、Iceman Free、DeepSeek V4.1 Flash Free、Beam Free、Flint 40B Free、Hy4 flash Free、MiMo-V2.6-Flash Free、Nemotron 3.5 Lightning Free、Nemotron 3.5 Super VL Free、Jev 1.13 Free；Inkling 2 Small Free 与 LongCat 2.5 Free 已于 11 月 23 日下架；另 GLM-5.3 与 DeepSeek V4.1 Flash 付费档 6 折。免费名单限时、随时可能变动。（2026-11-30 复核）ai-deals-daily 11-28 复核官方 Zen 文档：免费池新入 Seaglass Alpha Free，Hy4 flash Free 仍在架。",
+   "summary": "开源编程代理 OpenCode 的官方模型网关 Zen 免费池 11 月 18 日新入匿名模型 tidepool-alpha-free，1M 上下文，输入输出 0 元；免费池名单按天轮换、随时可能下线，只当「当下可用」看。两家聚合站（igetoken、saibodan）11月19日复核一致，但官方免费表未直接打开核对。同池的 Hy4 Flash Free（11月16日起免费两周、约至 11月30日）仍在架。2026-11-21 复核：同池部分模型已下线（MiniMax M3.1 Flash Free 11/17 弃用、Nemotron 3 Ultra Free 已移除、GLM-5.3-Flash Free 11/18 弃用），tidepool-alpha-free 本身未见下线消息。 2026-11-22 复核：第三方速报称免费池 11月23日关窗，但 OpenCode 官方文档页未见该日期原文，未核实；11月23日再复核官方页。 免费池现为 11 款：Big Pickle、Tidepool Alpha Free、Iceman Free、DeepSeek V4.1 Flash Free、Beam Free、Flint 40B Free、Hy4 flash Free、MiMo-V2.6-Flash Free、Nemotron 3.5 Lightning Free、Nemotron 3.5 Super VL Free、Jev 1.13 Free；Inkling 2 Small Free 与 LongCat 2.5 Free 已于 11 月 23 日下架；另 GLM-5.3 与 DeepSeek V4.1 Flash 付费档 6 折。免费名单限时、随时可能变动。（2026-11-30 复核）ai-deals-daily 11-28 复核官方 Zen 文档：免费池新入 Seaglass Alpha Free，Hy4 flash Free 仍在架。 网站可用：粗活供能（OpenCode Zen，2026-12-16回扫：已接入）",
    "title": "OpenCode Zen 免费池新入 tidepool-alpha-free（匿名档，未核实）",
    "value_score": 2
   },
@@ -1717,14 +1717,16 @@
    "found_date": "2026-11-20",
    "how": "注册/登录移动云（ecloud.10086.cn）并完成实名认证 → 进 MoMA 管理控制台「模型广场」→ 点右上角「新用户 2500w Tokens 免费体验」确认领取 → 控制台建 API Key 接线。",
    "id": "d125",
-   "last_verified": "2026-11-29",
+   "last_verified": "2026-12-15",
    "risk": "官方原文未亲核（官网在核查环境不可达），领取时当场复核；按身份证去重每人一次；限流 3000 tokens/分钟较慢；领后 30 天不用即过期",
    "source_name": "炙心赛博鸡蛋线索；口径据多家来源引用的移动云官方帮助文档（官方页待复核）",
    "source_url": "https://ecloud.10086.cn/op-help-center/doc/article/92837",
    "status": "待领",
-   "summary": "中国移动云 MoMA 模型服务平台新用户免费额度 2500 万 tokens：活动期 2026-02-15 至 2026-12-31，必须在 2026-12-31 前领取，逾期不能再申请；额度自领取日起 30 天有效，用量与有效期先到先失效。限流 3000 tokens/分钟（较慢）；仅支持部分自营模型（DeepSeek-V4.1 Flash、GLM-5.3 系列等在列；自营 Qwen3.5-35B-A3B、合作模型、机密模型不支持）。去重口径：同一身份证信息下所有账户合计只能领一次，多账户只有最先领取的成功——用户、家人各用本人身份证可各领一份。领取前需注册移动云并完成实名认证；多家二手索引标无需绑卡。额度用完自动暂停、不产生账单，用量 70/80/90% 有短信提醒。未查到邀请/推荐奖励计划。核实状态：2026-11-20 核查时 ecloud 官方帮助文档页在核查环境打不开，以上口径来自多家独立来源引用同一篇官方《2500 万 Tokens 免费试用指南》且高度一致，正式领取时须在官网当场复核条款。用户 2026-11-20 拍板：先留存、不急领（用户额度池暂不缺，领即开始 30 天倒计时），有合适的活再领，最迟 12 月中下旬处理、别拖过 12-31。",
+   "summary": "中国移动云 MoMA 模型服务平台新用户免费额度 2500 万 tokens：活动期 2026-02-15 至 2026-12-31，必须在 2026-12-31 前领取，逾期不能再申请；额度自领取日起 30 天有效，用量与有效期先到先失效。限流 3000 tokens/分钟（较慢）；仅支持部分自营模型（DeepSeek-V4.1 Flash、GLM-5.3 系列等在列；自营 Qwen3.5-35B-A3B、合作模型、机密模型不支持）。去重口径：同一身份证信息下所有账户合计只能领一次，多账户只有最先领取的成功——用户、家人各用本人身份证可各领一份。领取前需注册移动云并完成实名认证；多家二手索引标无需绑卡。额度用完自动暂停、不产生账单，用量 70/80/90% 有短信提醒。未查到邀请/推荐奖励计划。核实状态：2026-11-20 核查时 ecloud 官方帮助文档页在核查环境打不开，以上口径来自多家独立来源引用同一篇官方《2500 万 Tokens 免费试用指南》且高度一致，正式领取时须在官网当场复核条款。用户 2026-11-20 拍板：先留存、不急领（用户额度池暂不缺，领即开始 30 天倒计时），有合适的活再领，最迟 12 月中下旬处理、别拖过 12-31。 （2026-12-15 复核）移动云主域名 ecloud.10086.cn 在云端核查环境仍不可达（浏览器 ERR_EMPTY_RESPONSE、Parallel/TinyFish 亦 connect_error/proxy_error，与 11 月记录一致），官方帮助页原文未能直读；百度官方索引确认《MoMA模型服务平台2500万Tokens免费试用指南》仍在（2026-11-26 版），索引片段确认 2500 万额度与模型广场右上角领取入口。两家引用官方链接的核验页（saibodan 核验 2026-12-15、taofai 核验 2026-12-13）一致写活动期至 2026-12-31、领后 30 天有效、同一身份证限领一次、需移动云账号实名、限流 3000 tokens/分钟、免费期不计费、用完未订购模型自动暂停；未见已结束/下线/名额满证据。未核实项：官方原文是否明示免绑卡、支持模型范围两家有出入（saibodan 2026-12-06 后口径为仅部分自营模型、合作与机密不支持、自营 Qwen3.5-35B-A3B 不支持），须领取时在官网当场复核。状态仍为待领，未领过。 网站可用：粗活供能（移动云MoMA 2500万，2026-12-16回扫：已接入，至2027-01-14）",
    "title": "移动云 MoMA 新用户 2500 万 tokens（申请截止 2026-12-31，领后 30 天有效）",
-   "value_score": 2
+   "value_score": 2,
+   "status_note": "2026-12-15 已复核：活动仍在（官方页云端不可达，领取时当场复核），待用户拍板领取",
+   "note": " 2026-12-15 已领取：账号 YDY_1760030_ht6885（moma@xiaoluan.cc），2500万Tokens到账、到期2027-01-14，Key xiaoluan 已建待粘保险柜。免费模型13个（九天系列/Qwen3.5-27B等），限速3000 tokens/分钟，仅华北-呼和浩特池。"
   },
   {
    "category": "AI相关",
@@ -1755,7 +1757,7 @@
    "source_name": "Telnyx 官方帮助中心",
    "source_url": "https://support.telnyx.com/en/articles/14327893-telnyx-pretrial-accounts",
    "status": "待领",
-   "summary": "Telnyx 邮箱注册 Pretrial 账号即得 $25 AI 额度（约 ¥167），免绑卡免充值、注册自动到账，可调 Kimi K3、GLM-5.3、DeepSeek V4.1 Flash 等 7 款模型，另附 1 个美国本地号码；官方帮助中心已核实。额度有使用期限，以账户内显示的剩余天数为准。",
+   "summary": "Telnyx 邮箱注册 Pretrial 账号即得 $25 AI 额度（约 ¥167），免绑卡免充值、注册自动到账，可调 Kimi K3、GLM-5.3、DeepSeek V4.1 Flash 等 7 款模型，另附 1 个美国本地号码；官方帮助中心已核实。额度有使用期限，以账户内显示的剩余天数为准。 网站评估（2026-12-16回扫）：不可用——Telnyx Pretrial不开放推理调用，须升级绑卡",
    "title": "Telnyx：新用户 $25 AI 额度（Pretrial 账号，免绑卡）",
    "value_score": 4
   },
@@ -1804,7 +1806,7 @@
    "source_name": "Novita 官方文档（Sandbox 定价页）",
    "source_url": "https://docs.novita.ai/guides/sandbox-pricing",
    "status": "有效",
-   "summary": "Novita 官方文档已核实：新账号默认免费档，最多 5 个并发 Agent 沙箱（每个 2 vCPU / 4 GiB、单次最长 1 小时）；完成账号设置问卷再领 $100 促销额度，免绑卡，额度优先抵扣沙箱 CPU、内存与计费存储，有效期 90 天。11月12日已上榜、今日补录，非今日新出。",
+   "summary": "Novita 官方文档已核实：新账号默认免费档，最多 5 个并发 Agent 沙箱（每个 2 vCPU / 4 GiB、单次最长 1 小时）；完成账号设置问卷再领 $100 促销额度，免绑卡，额度优先抵扣沙箱 CPU、内存与计费存储，有效期 90 天。11月12日已上榜、今日补录，非今日新出。 网站评估（2026-12-16回扫）：不适合——Novita Sandbox单次1小时会话上限，不适合托管网站",
    "title": "Novita Sandbox：新账号 5 个并发免费沙箱＋问卷领 $100 体验金",
    "value_score": 3
   },
@@ -1884,7 +1886,7 @@
    "source_name": "上海人工智能实验室官方公告（经模真真核对）",
    "source_url": "https://mozhenzhen.com/news/intern-inkstone-four-models-free-20261106",
    "status": "有效",
-   "summary": "上海人工智能实验室官方公告已核实：书生·端砚科研模型「墨点计划」测试期间，每位用户每月可获免费 Token（控制台约每月 10 墨点、月底清零，1 墨点最高抵 5000 万 Token），可调书生自研与 DeepSeek-V4、GLM-5.3、Kimi-K2.6 等第三方模型，兼容 OpenAI 与 Anthropic 协议。11月17日起四款自研模型改按墨点计费、不再全免。",
+   "summary": "上海人工智能实验室官方公告已核实：书生·端砚科研模型「墨点计划」测试期间，每位用户每月可获免费 Token（控制台约每月 10 墨点、月底清零，1 墨点最高抵 5000 万 Token），可调书生自研与 DeepSeek-V4、GLM-5.3、Kimi-K2.6 等第三方模型，兼容 OpenAI 与 Anthropic 协议。11月17日起四款自研模型改按墨点计费、不再全免。 网站可用：校对供能候选（书生·端砚墨点，2026-12-16回扫：可领未领，科研定位、商用未明示须先问官方）",
    "title": "书生·端砚墨点计划：测试期每月免费约 10 墨点",
    "value_score": 2
   },
@@ -1900,7 +1902,7 @@
    "source_name": "VModel 官网（$10 口径经 freetokens 11/20 引官方 API 文档核实；到账 $3 为赛博鸡蛋 11/13 实测）",
    "source_url": "https://vmodel.ai/",
    "status": "有效",
-   "summary": "VModel AI 模型 API 网关新用户注册送免费调用额度，官方 API 文档写 $10、免绑卡，实测注册到账 $3，额度永不过期，可用于 Seedance、Kling、Nano Banana、Seedream、GPT Image 等 126 个视频/图像模型。官网首页宣传 $10 与实测到账 $3 不符，以实际到账为准。",
+   "summary": "VModel AI 模型 API 网关新用户注册送免费调用额度，官方 API 文档写 $10、免绑卡，实测注册到账 $3，额度永不过期，可用于 Seedance、Kling、Nano Banana、Seedream、GPT Image 等 126 个视频/图像模型。官网首页宣传 $10 与实测到账 $3 不符，以实际到账为准。 网站可用：场景图补充（VModel约$3额度，2026-12-16回扫：可领未领，有API，商用条款未核实）",
    "title": "VModel：新用户注册送免费调用额度（官方写 $10，实测到账 $3）",
    "value_score": 2
   },
@@ -1917,7 +1919,7 @@
    "source_url": "https://console.nace.ai/",
    "status": "有效",
    "status_note": "2026-12-14 复核官方定价页：新人 $5（注册后 3 个月有效）+ 注册满一个月起每月 $5（不结转）；免绑卡需 Google 或满 30 天 GitHub 认证，否则验非预付卡（验证不扣费）；不开自动付费则用完即停",
-   "summary": "Nace 文档智能平台新账号得 $5 注册余额（3 个月有效），之后每月再得 $5，可用于文档解析与 Drex 模型；官方 LinkedIn 11/17 帖另称注册得 $25 / Drex 250M 迎新 credits，未在官网核实，以控制台实际到账为准。 （2026-12-13 复核）今晨直读 Drex 官方定价页：注册余额 $5（约 1.25 亿输入 Token，3 个月有效）、每月 $5（不结转），站内原口径正确；aihot 12-12 卡面所称每月 $25、新人 $75 与官方定价页不符，不成立，以官方页为准。领取需真人证明（Google 登录、满 30 天 GitHub 登录或验卡三选一），每邮箱限领一次。",
+   "summary": "Nace 文档智能平台新账号得 $5 注册余额（3 个月有效），之后每月再得 $5，可用于文档解析与 Drex 模型；官方 LinkedIn 11/17 帖另称注册得 $25 / Drex 250M 迎新 credits，未在官网核实，以控制台实际到账为准。 （2026-12-13 复核）今晨直读 Drex 官方定价页：注册余额 $5（约 1.25 亿输入 Token，3 个月有效）、每月 $5（不结转），站内原口径正确；aihot 12-12 卡面所称每月 $25、新人 $75 与官方定价页不符，不成立，以官方页为准。领取需真人证明（Google 登录、满 30 天 GitHub 登录或验卡三选一），每邮箱限领一次。 网站可用：审核/路由辅助（Nace决策模型，2026-12-16回扫：可领未领，非聊天模型）",
    "title": "Nace AI：新账号 $5 注册余额＋每月 $5",
    "value_score": 2
   },
@@ -2000,7 +2002,7 @@
    "source_name": "智谱开放平台官方定价页（炙心免费 API 榜线索）",
    "source_url": "https://open.bigmodel.cn/pricing",
    "status": "有效",
-   "summary": "智谱开放平台定价页标「免费」的模型共 7 个：文本 GLM-4.7-Flash（200K 上下文，30B 级，面向 Agentic Coding）、GLM-4-Flash-250414，视觉 GLM-4.6V-Flash、GLM-4.1V-Thinking-Flash、GLM-4V-Flash，生图 CogView-3-Flash、生视频 CogVideoX-Flash，输入输出缓存全 0 元，只按并发限流、无 Token 额度上限。长期免费档（非今天的新活动，库内缺失故今日补录），官方未标截止日、随时可能调整。注意 GLM-5.3-Flash 不是免费（限时 5 折），带 FlashX 后缀的是收费高速版，GLM-4.5-Flash 已下线别再调。2026-11-21 第三方按官方定价页复核仍在列。 （2026-11-26 复核）炙心 11 月 25 日称免费清单更新，新增 GLM-4.5-Flash，GLM-4V-Flash 疑似不在清单；官方控制台需登录未直读，以官方定价页实时显示为准。",
+   "summary": "智谱开放平台定价页标「免费」的模型共 7 个：文本 GLM-4.7-Flash（200K 上下文，30B 级，面向 Agentic Coding）、GLM-4-Flash-250414，视觉 GLM-4.6V-Flash、GLM-4.1V-Thinking-Flash、GLM-4V-Flash，生图 CogView-3-Flash、生视频 CogVideoX-Flash，输入输出缓存全 0 元，只按并发限流、无 Token 额度上限。长期免费档（非今天的新活动，库内缺失故今日补录），官方未标截止日、随时可能调整。注意 GLM-5.3-Flash 不是免费（限时 5 折），带 FlashX 后缀的是收费高速版，GLM-4.5-Flash 已下线别再调。2026-11-21 第三方按官方定价页复核仍在列。 （2026-11-26 复核）炙心 11 月 25 日称免费清单更新，新增 GLM-4.5-Flash，GLM-4V-Flash 疑似不在清单；官方控制台需登录未直读，以官方定价页实时显示为准。 网站可用：校对/试玩兜底（智谱免费模型，2026-12-16回扫：已接入）",
    "title": "智谱开放平台：GLM-4.7-Flash 等 7 个模型永久免费调用",
    "value_score": 4
   },
@@ -2016,7 +2018,7 @@
    "source_name": "AI 优惠聚合器（引火山方舟官方产品页）",
    "source_url": "https://buguoshixc.github.io/ai-deals-aggregator/deal/d6aaee8c7379/",
    "status": "有效",
-   "summary": "火山方舟产品页「免费额度」表列有图像生成免费额度：Doubao-Seedream-5.0-lite 50 张（聚合器引官方产品页原文，数据更新 2026-11-22）。另有第三方说法称 Seedream 4.5 / 4.0 各 200 张，但该数字仅一家聚合文章口径、且其出处为 BytePlus 国际版免费试用页，国内方舟版是否同额未核实，不采信。11 月 22 日才收录。需在方舟控制台按模型单独开通免费额度。",
+   "summary": "火山方舟产品页「免费额度」表列有图像生成免费额度：Doubao-Seedream-5.0-lite 50 张（聚合器引官方产品页原文，数据更新 2026-11-22）。另有第三方说法称 Seedream 4.5 / 4.0 各 200 张，但该数字仅一家聚合文章口径、且其出处为 BytePlus 国际版免费试用页，国内方舟版是否同额未核实，不采信。11 月 22 日才收录。需在方舟控制台按模型单独开通免费额度。 网站可用：场景图/封面生图（火山Seedream，2026-12-16回扫：已接入）",
    "title": "火山方舟 Seedream 生图免费额度：5.0-lite 50 张",
    "value_score": 2
   },
@@ -2162,7 +2164,7 @@
    "source_name": "程序员晚枫（实测文章，2026-11-13 核对官方定价页）",
    "source_url": "https://www.python4office.cn/ads/agnes-ai/261113-免费用大模型-Agnes视频模型也免费-两条入口全走通/",
    "status": "有效",
-   "summary": "新加坡 Sapiens AI 的 Agnes AI 平台，官网定价页把 6 个 Flash 模型全标 0 元：文本 agnes-2.5-flash / agnes-3.0-flash（512K 上下文）、图片 agnes-image-2.0/2.1/2.5-flash（1K–4K）、视频 agnes-video-2.5-flash（720P、4–12 秒），OpenAI 兼容接口；另有 Pavo 创作应用（app.pavo-ai.cn），手机号登录不用申请 Key 即可免费用视频模型。6 月 1 日宣布免费，11 月 13 日实测文章逐项对过官方定价页仍免费；已进行多日、今日才收录。视频模型免费在同类平台里很稀缺，对视频工作台有价值。",
+   "summary": "新加坡 Sapiens AI 的 Agnes AI 平台，官网定价页把 6 个 Flash 模型全标 0 元：文本 agnes-2.5-flash / agnes-3.0-flash（512K 上下文）、图片 agnes-image-2.0/2.1/2.5-flash（1K–4K）、视频 agnes-video-2.5-flash（720P、4–12 秒），OpenAI 兼容接口；另有 Pavo 创作应用（app.pavo-ai.cn），手机号登录不用申请 Key 即可免费用视频模型。6 月 1 日宣布免费，11 月 13 日实测文章逐项对过官方定价页仍免费；已进行多日、今日才收录。视频模型免费在同类平台里很稀缺，对视频工作台有价值。 网站可用：校对/试玩+场景图供能（Agnes文/图Flash全免费，2026-12-16回扫：可领未领，512K、国内直连；免费档默认可能训练模型，接入须先关opt-out）",
    "title": "Agnes AI：文本/图片/视频 6 个 Flash 模型 API 全免费",
    "value_score": 4
   },
@@ -2178,7 +2180,7 @@
    "source_name": "SoMark 官方博客",
    "source_url": "https://www.somark.ai/blogs/somark-api-update-free-monthly-pages-and-configurable-parsing-output",
    "status": "有效",
-   "summary": "SoMark 开源文档解析模型 OXR（1.3B 参数，三项基准榜首）：每月 2000 页免费解析额度、每日上限 500 页，国内体验页 somark.cn/playground 与免费 API（free-oxr.somark.ai/api/v1）均无需注册、无需申请 Key（api_key 栏填 dummy 占位值即可），支持 PDF/图片及 DOC/DOCX/PPT/XLSX 等 Office 格式，输出 Markdown/JSON（含表格、公式 LaTeX、化学式）。官方博客确认 2000 页/月口径，11 月 8 日聚合站核实、实测文章已走通。剧本杀语料抽取、PDF 转结构化数据可用得上。",
+   "summary": "SoMark 开源文档解析模型 OXR（1.3B 参数，三项基准榜首）：每月 2000 页免费解析额度、每日上限 500 页，国内体验页 somark.cn/playground 与免费 API（free-oxr.somark.ai/api/v1）均无需注册、无需申请 Key（api_key 栏填 dummy 占位值即可），支持 PDF/图片及 DOC/DOCX/PPT/XLSX 等 Office 格式，输出 Markdown/JSON（含表格、公式 LaTeX、化学式）。官方博客确认 2000 页/月口径，11 月 8 日聚合站核实、实测文章已走通。剧本杀语料抽取、PDF 转结构化数据可用得上。 网站可用：拆包文档解析（SoMark每月2000页，2026-12-16回扫：可领未领，托管免费额度商用口径未明示、自托管须署名）",
    "title": "SoMark OXR 文档解析免费 API：每月 2000 页，免注册免 Key",
    "value_score": 2
   },
@@ -2242,7 +2244,7 @@
    "source_name": "Deepgram 官方定价页",
    "source_url": "https://deepgram.com/pricing",
    "status": "有效",
-   "summary": "Deepgram 官方定价页已核实：新账号送 $200 免费额度，免信用卡、无最低消费，官方称额度不过期；约合 43,000 分钟 Nova-3 转写，或约 440 万字符 Flux TTS。常驻新客权益，无明确开始日，不是今日新活动，是炙心免费 API 榜新收录、库内没有的条目。额度用完后按量付费（Nova-3 转写约 $0.0048/分钟起）。用户有视频配音需求，TTS（Flux/Aura-2）与 ASR 可作 Fish/豆包语音之外的备用。",
+   "summary": "Deepgram 官方定价页已核实：新账号送 $200 免费额度，免信用卡、无最低消费，官方称额度不过期；约合 43,000 分钟 Nova-3 转写，或约 440 万字符 Flux TTS。常驻新客权益，无明确开始日，不是今日新活动，是炙心免费 API 榜新收录、库内没有的条目。额度用完后按量付费（Nova-3 转写约 $0.0048/分钟起）。用户有视频配音需求，TTS（Flux/Aura-2）与 ASR 可作 Fish/豆包语音之外的备用。 网站可用：配音兜底（Deepgram $200不过期，2026-12-16回扫：可领未领，中文Early Access、数字须预处理）",
    "title": "Deepgram：新账号送 $200 免费额度（语音转写 + TTS，免绑卡）",
    "value_score": 4
   },
@@ -2290,7 +2292,7 @@
    "source_name": "Cohere 官方速率限制文档（炙心免费 API 榜第 15 名线索）",
    "source_url": "https://docs.cohere.com/docs/rate-limits#trial-key-limitations",
    "status": "有效",
-   "summary": "Cohere 官方速率限制文档已核实：注册即自动创建免费 trial（evaluation）API Key，可用全部模型与接口（Command A/A+、Command R 系列聊天，Embed 向量，Rerank 重排，音频转写等），每月上限 1000 次 API 调用，聊天 20 次/分钟、Rerank 10 次/分钟。常驻免费档，非限时活动。适合拿 Embed/Rerank 做检索实验。",
+   "summary": "Cohere 官方速率限制文档已核实：注册即自动创建免费 trial（evaluation）API Key，可用全部模型与接口（Command A/A+、Command R 系列聊天，Embed 向量，Rerank 重排，音频转写等），每月上限 1000 次 API 调用，聊天 20 次/分钟、Rerank 10 次/分钟。常驻免费档，非限时活动。适合拿 Embed/Rerank 做检索实验。 网站评估（2026-12-16回扫）：不可用——Cohere试用Key明文禁生产/商用",
    "title": "Cohere：注册送免费试用 API Key，每月 1000 次调用（聊天/向量/重排全可用）",
    "value_score": 2
   },
@@ -2354,7 +2356,7 @@
    "source_name": "CCode 官方文档",
    "source_url": "https://ccode.si/docs/plans/free-plan",
    "status": "有效",
-   "summary": "CCode 免费档：GitHub 注册即开通，每月 $10 模型额度、无需绑卡；可用 6 款开源模型（GLM 5.3、GLM 5.3 Flash、Kimi K3.1 Pro、Qwen 4 Max、Qwen 3.8 Max、DeepSeek V4.1 Flash），按官方价折算约 650 次 GLM 5.3 请求、DeepSeek V4.1 Flash 约 2.3 万次；额度按每 5 小时/每周/每月三档刷新。官方文档已核实（2026-11-23）。",
+   "summary": "CCode 免费档：GitHub 注册即开通，每月 $10 模型额度、无需绑卡；可用 6 款开源模型（GLM 5.3、GLM 5.3 Flash、Kimi K3.1 Pro、Qwen 4 Max、Qwen 3.8 Max、DeepSeek V4.1 Flash），按官方价折算约 650 次 GLM 5.3 请求、DeepSeek V4.1 Flash 约 2.3 万次；额度按每 5 小时/每周/每月三档刷新。官方文档已核实（2026-11-23）。 网站评估（2026-12-16回扫）：不可用——CCode免费额度限自家终端应用，网站后端拿不到",
    "title": "CCode 免费档：每月 $10 模型额度，6 款开源模型免绑卡",
    "value_score": 3
   },
@@ -2452,7 +2454,7 @@
    "source_name": "ai-deals-daily（引官方定价页）",
    "source_url": "https://playgroundai.com/design/pricing",
    "status": "有效",
-   "summary": "11月23日新增的长期免费档：Playground v3 模型每 3 小时滚动窗口免费生成 5 张图，每月另有 6 积分用于其他模型，每天可下载 2 张。",
+   "summary": "11月23日新增的长期免费档：Playground v3 模型每 3 小时滚动窗口免费生成 5 张图，每月另有 6 积分用于其他模型，每天可下载 2 张。 网站评估（2026-12-16回扫）：不可用——Playground AI免费档无API",
    "title": "Playground AI：免费档每 3 小时 5 张图 + 每月 6 积分",
    "value_score": 2
   },
@@ -2484,7 +2486,7 @@
    "source_name": "ai-deals-daily（引官方定价页与计费文档）",
    "source_url": "https://www.llamaindex.ai/pricing",
    "status": "有效",
-   "summary": "11月23日新增：文档解析 API LlamaParse 按量付费档每月免费 1 万积分，Fast 档每页 1 积分，约合每月 1000 页基础解析。",
+   "summary": "11月23日新增：文档解析 API LlamaParse 按量付费档每月免费 1 万积分，Fast 档每页 1 积分，约合每月 1000 页基础解析。 网站可用：拆包文档解析（LlamaParse每月1万积分，2026-12-16回扫：可领未领，长期续额、商用干净）",
    "title": "LlamaParse：每月 1 万免费解析积分",
    "value_score": 3
   },
@@ -2534,7 +2536,7 @@
    "source_name": "百川开放平台官方定价页",
    "source_url": "https://platform.baichuan-ai.com/prices",
    "status": "有效",
-   "summary": "百川开放平台新注册用户自动送 80 元赠送金，约合 Baichuan2-Turbo 1000 万 Tokens，有效期 3 个月。长期权益（2024 年 5 月 22 日起实施），非今日新出，站内此前漏收。",
+   "summary": "百川开放平台新注册用户自动送 80 元赠送金，约合 Baichuan2-Turbo 1000 万 Tokens，有效期 3 个月。长期权益（2024 年 5 月 22 日起实施），非今日新出，站内此前漏收。 网站可用：小额补充池（百川¥80赠金，2026-12-16回扫：可领未领，模型32K旧代）",
    "title": "百川智能：新用户送 80 元赠金（约 1000 万 Tokens，3 个月有效）",
    "value_score": 3
   },
@@ -2550,7 +2552,7 @@
    "source_name": "百度 AI Studio 官方文档（经 freetokens / AI技术网核对）",
    "source_url": "https://aistudio.baidu.com/",
    "status": "有效",
-   "summary": "百度 AI Studio（星河社区）每位开发者送 100 万免费 Tokens，OpenAI 兼容接口，可调 ERNIE 5.1、DeepSeek、Kimi-K2 等。长期权益，站内此前漏收（库内百度千帆 d36 是另一条线）。官方文档原文经 freetokens 2026-11-23 与 AI技术网 2026-11-15 两家核对引用。",
+   "summary": "百度 AI Studio（星河社区）每位开发者送 100 万免费 Tokens，OpenAI 兼容接口，可调 ERNIE 5.1、DeepSeek、Kimi-K2 等。长期权益，站内此前漏收（库内百度千帆 d36 是另一条线）。官方文档原文经 freetokens 2026-11-23 与 AI技术网 2026-11-15 两家核对引用。 网站可用：小额补充池（百度AI Studio 100万Token，2026-12-16回扫：可领未领，商用许可未明示）",
    "title": "百度 AI Studio：每位开发者送 100 万免费 Tokens",
    "value_score": 3
   },
@@ -2566,7 +2568,7 @@
    "source_name": "FreeLLMAPI 免费 MiniMax 路由页（引 ModelScope）+ 魔搭官方模型页",
    "source_url": "https://modelscope.cn/models/MiniMax/MiniMax-M3",
    "status": "有效",
-   "summary": "魔搭 ModelScope 免费推理池新入 MiniMax M3（约 428B 总参、23B 激活，原生多模态，1M 上下文）：每日登录领 200 魔粒，绑定阿里云账号再多 50 魔粒，24 小时过期，仅限非商业体验；旗舰模型每次约 2 魔粒。M3 约 11 月 19–20 日上架到免费池。未核实：官方模型页文本未显示免费推理标识，以官方公告与控制台实际显示为准；免费路由口径引 FreeLLMAPI 目录（2026-11-19）与社区实测。 （2026-12-05 复核）aihot 12-04 核实：每日登录领 200 魔粒仍在，日赠当日有效。",
+   "summary": "魔搭 ModelScope 免费推理池新入 MiniMax M3（约 428B 总参、23B 激活，原生多模态，1M 上下文）：每日登录领 200 魔粒，绑定阿里云账号再多 50 魔粒，24 小时过期，仅限非商业体验；旗舰模型每次约 2 魔粒。M3 约 11 月 19–20 日上架到免费池。未核实：官方模型页文本未显示免费推理标识，以官方公告与控制台实际显示为准；免费路由口径引 FreeLLMAPI 目录（2026-11-19）与社区实测。 （2026-12-05 复核）aihot 12-04 核实：每日登录领 200 魔粒仍在，日赠当日有效。 网站评估（2026-12-16回扫）：不可用——魔搭魔粒官方定位非商业化体验产品",
    "title": "魔搭 ModelScope：每日免费魔粒可调 MiniMax M3（428B 旗舰，1M 上下文）",
    "value_score": 2
   },
@@ -2632,7 +2634,7 @@
    "source_name": "AI Promo Now（核对 NVIDIA build.nvidia.com 免费端点列表）",
    "source_url": "https://www.aipromonow.com/en/promos/nvidia-api-catalog-free-nim-endpoints",
    "status": "有效",
-   "summary": "NVIDIA 开发者计划免费层（build.nvidia.com）：38 个带 Free Endpoint 标记的托管模型可免费调用，免绑卡、无按量计费，公开上限 40 请求/分钟、每天 1 万次请求/账号。覆盖 MiniMax M3.1 Flash、GLM-5.3-Flash、阶跃 Step 5 Preview、Gemma 4 31B、Nemotron 3.5 系列、DeepSeek V4.1 Flash、GPT-OSS-20B 等，OpenAI 兼容接口。长期免费层（2026-11-23 第三方探活确认在架），官方未给截止日；仅限原型/测试用途。注意：DeepSeek V4.1 Flash 的免费端点状态各源说法不一，以 build.nvidia.com 当日显示为准。",
+   "summary": "NVIDIA 开发者计划免费层（build.nvidia.com）：38 个带 Free Endpoint 标记的托管模型可免费调用，免绑卡、无按量计费，公开上限 40 请求/分钟、每天 1 万次请求/账号。覆盖 MiniMax M3.1 Flash、GLM-5.3-Flash、阶跃 Step 5 Preview、Gemma 4 31B、Nemotron 3.5 系列、DeepSeek V4.1 Flash、GPT-OSS-20B 等，OpenAI 兼容接口。长期免费层（2026-11-23 第三方探活确认在架），官方未给截止日；仅限原型/测试用途。注意：DeepSeek V4.1 Flash 的免费端点状态各源说法不一，以 build.nvidia.com 当日显示为准。 网站评估（2026-12-16回扫）：不可用——NVIDIA Trial条款明文禁生产/禁服务真实用户",
    "title": "NVIDIA NIM 免费端点：近 40 个模型免费调用，每天 1 万次请求",
    "value_score": 4
   },
@@ -2648,7 +2650,7 @@
    "source_name": "Nebius 官方 Builder Program 页",
    "source_url": "https://dev.nebius.com/builders",
    "status": "有效",
-   "summary": "Nebius 官方开发者计划（Builder Program），免费注册入会即领：$25 AI Cloud GPU 额度（Spot 价可跑 H100 约一天）+$25 Token Factory 推理额度（OpenAI 兼容 API，调开源模型）+$25 Tavily 联网搜索额度，另有 $100 LangSmith、$100 Toloka 合作方额度与 $1 认证考试；官方页写明免信用卡。额度自发放起 90 天有效。2026-11-24 第三方核验仍有效。 （2026-12-02 复核）ai-deals-daily 12-01 版补录官方口径：合计 $125（$25 云 GPU + $25 Token Factory 推理 + $25 Tavily + $50 Toloka），与本站此前记录的 LangSmith/Toloka $100 口径有出入，以官方 builders 页为准。",
+   "summary": "Nebius 官方开发者计划（Builder Program），免费注册入会即领：$25 AI Cloud GPU 额度（Spot 价可跑 H100 约一天）+$25 Token Factory 推理额度（OpenAI 兼容 API，调开源模型）+$25 Tavily 联网搜索额度，另有 $100 LangSmith、$100 Toloka 合作方额度与 $1 认证考试；官方页写明免信用卡。额度自发放起 90 天有效。2026-11-24 第三方核验仍有效。 （2026-12-02 复核）ai-deals-daily 12-01 版补录官方口径：合计 $125（$25 云 GPU + $25 Token Factory 推理 + $25 Tavily + $50 Toloka），与本站此前记录的 LangSmith/Toloka $100 口径有出入，以官方 builders 页为准。 网站评估（2026-12-16回扫）：不可用——Nebius额度条款限原型/实验，禁生产",
    "title": "Nebius AI Builder Program：免费入会领 $25 AI 云额度 + $25 Token Factory 推理额度",
    "value_score": 3
   },
@@ -2681,7 +2683,7 @@
    "source_name": "智谱 BigModel 官方模型文档（经 ai-deals-daily 11-24 版）",
    "source_url": "https://docs.bigmodel.cn/cn/guide/models/free/cogview-3-flash",
    "status": "有效",
-   "summary": "智谱开放平台模型文档列为免费模型：CogView-3-Flash 文生图（多分辨率 1024×1024 等）、CogVideoX-Flash 文生/图生视频，调用免费、未设次数上限（受账号并发与速率限制）。ai-deals-daily 11-22 版补录，今日首次收录；与站内 d143（GLM-4.7-Flash 等文本/视觉 Flash 模型免费）不是同一口径，生图生视频是新增能力。",
+   "summary": "智谱开放平台模型文档列为免费模型：CogView-3-Flash 文生图（多分辨率 1024×1024 等）、CogVideoX-Flash 文生/图生视频，调用免费、未设次数上限（受账号并发与速率限制）。ai-deals-daily 11-22 版补录，今日首次收录；与站内 d143（GLM-4.7-Flash 等文本/视觉 Flash 模型免费）不是同一口径，生图生视频是新增能力。 网站可用：场景图/封面生图（智谱CogView-3-Flash免费，2026-12-16回扫：已接入）",
    "title": "智谱 BigModel：CogView-3-Flash 文生图 + CogVideoX-Flash 视频生成免费调用",
    "value_score": 3
   },
@@ -2713,7 +2715,7 @@
    "source_name": "AI技术网（2026-11-24 核实，来源标注官方）",
    "source_url": "http://ai.jishu5.com/promos/blockrun-9-%E4%B8%AA%E5%BC%80%E6%BA%90%E6%A8%A1%E5%9E%8B-api-%E9%95%BF%E6%9C%9F%E5%85%8D%E8%B4%B9-%E5%85%8D-key-%E5%85%8D%E9%92%B1%E5%8C%85-openai-%E5%85%BC%E5%AE%B9-8475",
    "status": "有效",
-   "summary": "2026-11-24 第三方核实：BlockRun（blockrun.ai）提供 9 个开源模型 API 长期免费调用，无需注册、无需 API Key、无需钱包、OpenAI 兼容（例：nvidia/nemotron-3.5-lightning）。免费容量为 best-effort：某模型饱和时请求可能由另一免费模型代答，返回的 model 字段会写明实际模型；免费模型跑在上游免费层。",
+   "summary": "2026-11-24 第三方核实：BlockRun（blockrun.ai）提供 9 个开源模型 API 长期免费调用，无需注册、无需 API Key、无需钱包、OpenAI 兼容（例：nvidia/nemotron-3.5-lightning）。免费容量为 best-effort：某模型饱和时请求可能由另一免费模型代答，返回的 model 字段会写明实际模型；免费模型跑在上游免费层。 网站评估（2026-12-16回扫）：慎用——BlockRun免费模型上游为NVIDIA免费层，禁生产条款风险",
    "title": "BlockRun：9 个开源模型 API 长期免费，免注册免 Key",
    "value_score": 3
   },
@@ -2729,7 +2731,7 @@
    "source_name": "Leaflow 官方活动页（经 ai-deals-daily 11-24 版）",
    "source_url": "https://leaflow.net/zh/campaigns/",
    "status": "有效",
-   "summary": "官方活动页 11-24 版新增。随行 AI 次日返还：当天调用 deepseek-v4.1-flash，次日手动领回 50% 模型额度（基础 50%，每成功邀请 1 位好友永久 +10%，邀满 4 人达 90%；每日返还上限初始 1000 万 tokens、可随昨日用量上调至 1 亿/日；返还额度领取后 24 小时有效），返还限时至 2026-12-02 00:00，还剩 7 天。新手引导长期开放（限注册 30 天内 USD 结算新用户）：创建云服务器得 $1.00 赠金、启用模型服务得 500 万 tokens、用 AI 部署网站得 2000 万 tokens，合计约 2500 万 tokens，奖励 7 天有效。（2026-12-01 复核）仍有效，次日返还至 12 月 2 日 00:00，明天到期。 （2026-12-02 复核）次日返还活动已于今日 00:00 结束；新手任务（注册 30 天内 USD 结算新用户，合计约 2500 万 tokens）仍开放。 （2026-12-03 复核）ai-deals-daily 12-02 版已把次日返还移入归档；新手任务仍开放。",
+   "summary": "官方活动页 11-24 版新增。随行 AI 次日返还：当天调用 deepseek-v4.1-flash，次日手动领回 50% 模型额度（基础 50%，每成功邀请 1 位好友永久 +10%，邀满 4 人达 90%；每日返还上限初始 1000 万 tokens、可随昨日用量上调至 1 亿/日；返还额度领取后 24 小时有效），返还限时至 2026-12-02 00:00，还剩 7 天。新手引导长期开放（限注册 30 天内 USD 结算新用户）：创建云服务器得 $1.00 赠金、启用模型服务得 500 万 tokens、用 AI 部署网站得 2000 万 tokens，合计约 2500 万 tokens，奖励 7 天有效。（2026-12-01 复核）仍有效，次日返还至 12 月 2 日 00:00，明天到期。 （2026-12-02 复核）次日返还活动已于今日 00:00 结束；新手任务（注册 30 天内 USD 结算新用户，合计约 2500 万 tokens）仍开放。 （2026-12-03 复核）ai-deals-daily 12-02 版已把次日返还移入归档；新手任务仍开放。 网站评估（2026-12-16回扫）：低优先——Leaflow次日返还已结束，新手2500万须建站部署且7天过期",
    "title": "Leaflow 随行 AI：当天用量次日返还 50%~90% + 新手任务领 2500 万 tokens",
    "value_score": 3
   },
@@ -2827,7 +2829,7 @@
    "source_name": "讯飞开放平台国际站官方定价文档",
    "source_url": "https://global.xfyun.cn/doc/platform/pricing.html",
    "status": "有效",
-   "summary": "讯飞开放平台国际站（global.xfyun.cn）官方定价文档：Short Form ASR（短语音识别）与 Online Text to Speech（在线语音合成）均有 Free Package，各 10 万次调用，免费。长期免费包口径，未写截止日。注意：此为国际站定价文档，国内站（xfyun.cn）免费试用规则可能不同，未核实，请以国内站实际显示为准；与站内 d71（SparkAudio 1.0 个人认证 200 万 Tokens）是不同产品。",
+   "summary": "讯飞开放平台国际站（global.xfyun.cn）官方定价文档：Short Form ASR（短语音识别）与 Online Text to Speech（在线语音合成）均有 Free Package，各 10 万次调用，免费。长期免费包口径，未写截止日。注意：此为国际站定价文档，国内站（xfyun.cn）免费试用规则可能不同，未核实，请以国内站实际显示为准；与站内 d71（SparkAudio 1.0 个人认证 200 万 Tokens）是不同产品。 网站评估（2026-12-16回扫）：低优先——讯飞国际站免费包仅3个月试用定位，对外收费服务合规风险",
    "title": "讯飞开放平台国际站：短语音识别与在线语音合成各 10 万次免费包",
    "value_score": 2
   },
@@ -2907,7 +2909,7 @@
    "source_name": "ai-deals-daily（核对官方文档）",
    "source_url": "https://inference-docs.cerebras.ai/console/account-billing",
    "status": "待领",
-   "summary": "Cerebras Inference 新账号 $5 试用额度（ai-deals-daily 11-26 版补录，官方文档已核实）：新账号添加已验证支付方式后获 $5 免费试用额度，可用于全部公开模型；添加支付方式本身不收费，仅在主动购买额外额度时才扣费。$5 自发放起 30 天有效；自动充值默认关闭，开启后余额低于阈值会自动购额，请勿误开、用后确认关闭。 （2026-11-29 补充）11-28 第三方核对 Cerebras 官方速率限制页确认：没有永久免费层，$5 是试用、30 天过期。（2026-12-14 已领：用户绑中行万事达尾号1022选 Limited Credits 免费档，$5.00 已到账、2027-01-14 00:00 UTC 过期，自动充值关、无订阅；连接器 custom.cerebras 已验活，inkling-2-small 约 502 tok/s。绑卡踩坑：Chrome 整页翻译会弄崩保存流程，须对该站关翻译。）",
+   "summary": "Cerebras Inference 新账号 $5 试用额度（ai-deals-daily 11-26 版补录，官方文档已核实）：新账号添加已验证支付方式后获 $5 免费试用额度，可用于全部公开模型；添加支付方式本身不收费，仅在主动购买额外额度时才扣费。$5 自发放起 30 天有效；自动充值默认关闭，开启后余额低于阈值会自动购额，请勿误开、用后确认关闭。 （2026-11-29 补充）11-28 第三方核对 Cerebras 官方速率限制页确认：没有永久免费层，$5 是试用、30 天过期。（2026-12-14 已领：用户绑中行万事达尾号1022选 Limited Credits 免费档，$5.00 已到账、2027-01-14 00:00 UTC 过期，自动充值关、无订阅；连接器 custom.cerebras 已验活，inkling-2-small 约 502 tok/s。绑卡踩坑：Chrome 整页翻译会弄崩保存流程，须对该站关翻译。） 网站可用：试玩快速兜底+校对初筛（Cerebras渠道#53，2026-12-16回扫：已接入，$5额度至2027-01-14）",
    "title": "Cerebras：一次性 $5 体验额度（30 天，未核实）",
    "value_score": 1
   },
@@ -2940,7 +2942,7 @@
    "source_name": "aihot.news（核对 ElevenLabs 官方页面）",
    "source_url": "https://elevenlabs.io",
    "status": "有效",
-   "summary": "ElevenLabs 免费档（长期免费档，2026-11-25 aihot 核对官方页面）：免费注册无需绑卡，每个订阅周期获 10,000 积分（约值 ¥67），可用于语音合成、转写、音效、音乐等免费档功能，也可通过接口调用支持的语音模型（Eleven v4/v4 Turbo/v3 等）；图片每天最多生成 3 张。每个订阅周期自动重置、不结转。",
+   "summary": "ElevenLabs 免费档（长期免费档，2026-11-25 aihot 核对官方页面）：免费注册无需绑卡，每个订阅周期获 10,000 积分（约值 ¥67），可用于语音合成、转写、音效、音乐等免费档功能，也可通过接口调用支持的语音模型（Eleven v4/v4 Turbo/v3 等）；图片每天最多生成 3 张。每个订阅周期自动重置、不结转。 网站评估（2026-12-16回扫）：不可用——ElevenLabs免费档明文禁商用",
    "title": "ElevenLabs 免费档：每月 1 万积分，语音合成/转写/音效免费",
    "value_score": 2
   },
@@ -2956,7 +2958,7 @@
    "source_name": "aihot.news（核对七牛云官方页面）",
    "source_url": "https://www.qiniu.com",
    "status": "有效",
-   "summary": "七牛云免费模型上新：nvidia/nemotron-3-ultra-550b-a55b0-free（Nemotron 3 Ultra 550B A55B），输入输出均为 0 元。2026-11-24 aihot 核对七牛云官方页面。与站内 d37（Conatus Free 每日 1 亿）不是同一模型；免费名单会调整，以控制台实际显示为准。",
+   "summary": "七牛云免费模型上新：nvidia/nemotron-3-ultra-550b-a55b0-free（Nemotron 3 Ultra 550B A55B），输入输出均为 0 元。2026-11-24 aihot 核对七牛云官方页面。与站内 d37（Conatus Free 每日 1 亿）不是同一模型；免费名单会调整，以控制台实际显示为准。 网站评估（2026-12-16回扫）：七牛Nemotron 0元模型在架，但用户规矩七牛只认conatus-free，调用此模型须先拍板",
    "title": "七牛云上新免费模型：Nemotron 3 Ultra 550B 输入输出 0 元",
    "value_score": 2
   },
@@ -2972,7 +2974,7 @@
    "source_name": "aihot.news（核对 LiveKit 官方页面）",
    "source_url": "https://livekit.com",
    "status": "有效",
-   "summary": "LiveKit Build 免费档通过 LiveKit Inference 调用文本、语音识别、语音合成和实时语音模型，支持 SDK 接入，覆盖 Gemma 4 31B、DeepSeek V4.1 Flash、GPT-6.1 Sol、Gemini 4 Hydrogen 等；额度约合 ¥17（按 DeepSeek V4.1 Flash 折算约 2718 万 Token）。2026-11-24 aihot 核对官方页面。每月 1 日刷新，未用额度不结转。",
+   "summary": "LiveKit Build 免费档通过 LiveKit Inference 调用文本、语音识别、语音合成和实时语音模型，支持 SDK 接入，覆盖 Gemma 4 31B、DeepSeek V4.1 Flash、GPT-6.1 Sol、Gemini 4 Hydrogen 等；额度约合 ¥17（按 DeepSeek V4.1 Flash 折算约 2718 万 Token）。2026-11-24 aihot 核对官方页面。每月 1 日刷新，未用额度不结转。 网站评估（2026-12-16回扫）：不适合——LiveKit免费档仅$2.50/月且须改造成语音Agent形态",
    "title": "LiveKit Inference：每月免费额度，约合 DeepSeek V4.1 Flash 2718 万 Token",
    "value_score": 2
   },
@@ -3020,7 +3022,7 @@
    "source_name": "aihot.news（核对 Rime 官方页面）",
    "source_url": "https://www.rime.ai",
    "status": "有效",
-   "summary": "Rime 免费档每月送 $50 语音额度（约 ¥334），可用于 Prism 语音对话、Mist v3 和 Coda v2 语音合成及 Rime STT 转文字；每月刷新不结转；免费额度用完后需自行升级并绑卡才能继续。2026-11-22 aihot 核对官方页面。首次出现约 11 月 22 日，已出现约 4 天、今日才收录。",
+   "summary": "Rime 免费档每月送 $50 语音额度（约 ¥334），可用于 Prism 语音对话、Mist v3 和 Coda v2 语音合成及 Rime STT 转文字；每月刷新不结转；免费额度用完后需自行升级并绑卡才能继续。2026-11-22 aihot 核对官方页面。首次出现约 11 月 22 日，已出现约 4 天、今日才收录。 网站评估（2026-12-16回扫）：不可用——Rime TTS无中文音色",
    "title": "Rime：每月 $50 语音额度免费（Prism 对话/语音合成/转写）",
    "value_score": 3
   },
@@ -3116,7 +3118,7 @@
    "source_name": "ai-deals-daily（核对官方活动页）",
    "source_url": "https://www.streamlake.com/marketing/wanqing-privilege",
    "status": "有效",
-   "summary": "活动期 2026-09-07 至 2026-12-31：首次开通万擎的已实名用户，¥20 代金券自动发到账户，可抵在线推理服务（含模型广场体验与 API 调用），按站内刊例价约合 DeepSeek-V4-Flash 2000 万输入 Tokens；每账号限领 1 次，券自发放起 30 天有效，逾期作废，不可提现转让。另有每日秒杀资源包、首充等额赠送等付费权益，不单列。",
+   "summary": "活动期 2026-09-07 至 2026-12-31：首次开通万擎的已实名用户，¥20 代金券自动发到账户，可抵在线推理服务（含模型广场体验与 API 调用），按站内刊例价约合 DeepSeek-V4-Flash 2000 万输入 Tokens；每账号限领 1 次，券自发放起 30 天有效，逾期作废，不可提现转让。另有每日秒杀资源包、首充等额赠送等付费权益，不单列。 网站可用：校对/试玩补充池（快手万擎¥20券，2026-12-16回扫：可领未领，活动至2026-12-31、券30天有效）",
    "title": "快手万擎（溪流湖）新户 ¥20 体验券",
    "value_score": 2
   },
@@ -3181,7 +3183,7 @@
    "source_url": "https://maas.unisound.com",
    "status": "有效",
    "status_note": "2026-12-14 复核：U2-Decision 多源复核仍为 ¥0（官方模型页更新 2026-09-27，未直读原文，标未核实）；U Plan Free 每周 2500 积分见 d382",
-   "summary": "云知声 Token Hub：U2-Decision（4B 决策模型）限时免费调用。手机号登录并完成开发者实名认证后创建按量计费 API Key，通过 SystemOne 接口调用，可输出分类、路由、评分等结构化结果，每分钟最多 100 次请求。专用决策模型、不是通用聊天模型，适合 Agent 路由、内容审核、结果校验等决策类实验。",
+   "summary": "云知声 Token Hub：U2-Decision（4B 决策模型）限时免费调用。手机号登录并完成开发者实名认证后创建按量计费 API Key，通过 SystemOne 接口调用，可输出分类、路由、评分等结构化结果，每分钟最多 100 次请求。专用决策模型、不是通用聊天模型，适合 Agent 路由、内容审核、结果校验等决策类实验。 网站可用：粗活供能（云知声Free套餐，2026-12-16回扫：已接入，套餐至2026-12-22、每周2500积分）",
    "title": "云知声 U2-Decision 决策模型免费调用",
    "value_score": 2
   },
@@ -3247,7 +3249,7 @@
    "source_name": "炙心排行榜 / aihot.news（每月 ¥10 券 11月21日核实于官方页面）",
    "source_url": "https://developer.ant-ling.com",
    "status": "有效",
-   "summary": "蚂蚁百灵开放平台：新用户注册送 20 元 Token 消费券；每月 1 日向已使用百灵新计费平台的计费账户发 10 元 Token 抵扣券，可抵模型 API 调用，当月有效、不结转，月中完成升级不补发当月券、从下月 1 日开始发放。按各模型实际计费金额抵扣。百灵 Ling-3.2-flash 的两周免费已结束（见 d25），不要与这张券混淆。",
+   "summary": "蚂蚁百灵开放平台：新用户注册送 20 元 Token 消费券；每月 1 日向已使用百灵新计费平台的计费账户发 10 元 Token 抵扣券，可抵模型 API 调用，当月有效、不结转，月中完成升级不补发当月券、从下月 1 日开始发放。按各模型实际计费金额抵扣。百灵 Ling-3.2-flash 的两周免费已结束（见 d25），不要与这张券混淆。 网站可用：粗活供能（蚂蚁百灵券，2026-12-16回扫：已接入）",
    "title": "蚂蚁百灵：新用户 ¥20 Token 消费券＋每月 ¥10 抵扣券",
    "value_score": 2
   },
@@ -3391,7 +3393,7 @@
    "source_name": "炙心排行榜（线索源，未回官方页核实）",
    "source_url": "https://saibodan.com/rank/",
    "status": "有效",
-   "summary": "未核实：仅见炙心免费 API 榜一条：Gonka Broker 每月免费 100 万 Tokens，免绑卡，按月重置。未回 Gonka 官方页核对免费模型清单与领取入口，不当已确认情报；运营方不明，勿传敏感内容、勿绑支付。",
+   "summary": "未核实：仅见炙心免费 API 榜一条：Gonka Broker 每月免费 100 万 Tokens，免绑卡，按月重置。未回 Gonka 官方页核对免费模型清单与领取入口，不当已确认情报；运营方不明，勿传敏感内容、勿绑支付。 网站评估（2026-12-16回扫）：慎用——Gonka去中心化网络+个人定位，稿件隐私风险高",
    "title": "Gonka Broker：每月免费 100 万 Tokens（免绑卡）",
    "value_score": 2
   },
@@ -3589,7 +3591,7 @@
    "source_name": "CoArena 官方文档（多源交叉核实）",
    "source_url": "https://coarena.ai/",
    "status": "有效",
-   "summary": "YC 支持的 AI 评测平台 CoArena：每天送 $5 模型用量（每天重置、不累计），免绑卡，Google 账号登录领 Key，可调 Claude Fable 5.2、Opus 5.5、GPT-6 Astra、Gemini 4、Kimi K3.1 Pro 等前沿模型，OpenAI/Anthropic 双兼容，接 Claude Code、Codex 等直接用。该额度约 11 月 14 日前后已上线，今日才进站内视野。",
+   "summary": "YC 支持的 AI 评测平台 CoArena：每天送 $5 模型用量（每天重置、不累计），免绑卡，Google 账号登录领 Key，可调 Claude Fable 5.2、Opus 5.5、GPT-6 Astra、Gemini 4、Kimi K3.1 Pro 等前沿模型，OpenAI/Anthropic 双兼容，接 Claude Code、Codex 等直接用。该额度约 11 月 14 日前后已上线，今日才进站内视野。 网站可用：粗活供能（CoArena，2026-12-16回扫：已接入）",
    "title": "CoArena：每天 $5 免费 API 额度（前沿模型）",
    "value_score": 4
   },
@@ -3670,7 +3672,7 @@
    "source_name": "aihot.news（核对天翼 AI 开放平台官方页）",
    "source_url": "https://www.aipromonow.com/promos/teleai-xing4-1-preview-1-billion-tokens-free",
    "status": "已领取",
-   "summary": "天翼 AI 开放平台给新开源模型 Xing4.1-Preview（285B MoE，主打代码与长程 Agent）发的 10 亿 Tokens 资源包券，领券后 0 元开通原价 ¥999 的资源包；能接进自己代码调新模型。活动 2026-11-27 至 12-15，领券后 10 天内核销。aihot.news 11-28 在天翼官方页核实。",
+   "summary": "天翼 AI 开放平台给新开源模型 Xing4.1-Preview（285B MoE，主打代码与长程 Agent）发的 10 亿 Tokens 资源包券，领券后 0 元开通原价 ¥999 的资源包；能接进自己代码调新模型。活动 2026-11-27 至 12-15，领券后 10 天内核销。aihot.news 11-28 在天翼官方页核实。 网站可用：校对主力（TeleAI Xing4.1 10亿，2026-12-16回扫：已接入，用户份至2026-12-29、家人份至2027-01-13）",
    "title": "天翼云星辰 Xing4.1-Preview：10 亿 Tokens 资源包券免费领",
    "value_score": 5
   },
@@ -3782,7 +3784,7 @@
    "source_name": "aihot.news（核对 Hanzo 官方页）",
    "source_url": "https://zen.hanzo.ai/",
    "status": "有效",
-   "summary": "Hanzo 自家 Zen 模型接口（Zen 6 / Zen 6 Flash）的新账号试用余额，约 ¥33，可调其自家模型；海外小厂，量小，仅作备选。aihot.news 11-28 在官方页面核实。",
+   "summary": "Hanzo 自家 Zen 模型接口（Zen 6 / Zen 6 Flash）的新账号试用余额，约 ¥33，可调其自家模型；海外小厂，量小，仅作备选。aihot.news 11-28 在官方页面核实。 网站可用：试用位（Hanzo $5，2026-12-16回扫：可领未领，量小）",
    "title": "Hanzo Zen：新账号试用余额（约 ¥33）",
    "value_score": 2
   },
@@ -3847,7 +3849,7 @@
    "risk": "未核实（硅基流动官方模型页未直读成功，以官方页面为准）；免费名单官方随时可能调整；调用需实名认证",
    "source_name": "硅基流动官方新闻页",
    "source_url": "https://www.siliconflow.cn/news/aa52fbe4-3577-4929-8934-b4f3d4981e91",
-   "status": "有效",
+   "status": "已失效",
    "status_note": "2026-12-14 复核：Xing4.1-Preview 免费至 12-15，只剩今天+明天；12-16 起恢复收费（AIHOT 卡面 12-14 核实）；以硅基流动控制台模型页实时价格为准",
    "summary": "硅基流动上新：中国电信刚开源的 285B 大模型 Xing4.1-Preview（1M 上下文，主打写代码和长程任务），输入输出全免费，不用领券、注册账号建个 Key 就能调，免费到 12 月 15 日。未核实：硅基流动官方模型页未直读成功，以官方页面为准；三家聚合源口径一致。 （2026-12-03 复核）硅基流动官方新闻页已核实：即日起至 12 月 15 日免费调用 Xing4.1-Preview（285B MoE、约 17B 激活、1M 上下文，电信星辰开源模型）；12 月 16 日至 12 月 20 日享限时 2 折优惠。未核实标注解除。 （2026-12-06 复核）Xing4.1-Preview 免费至 12 月 15 日，还剩 9 天；12 月 16–20 日改 2 折。 （2026-12-07 复核）免费至 12-15，还剩 8 天；12-16–20 改 2 折。（2026-12-08 复核）仍有效至 12-15；12 月 16 日至 12 月 20 日享限时 2 折优惠。 （2026-12-13 复核）免费至 12-15 口径无变化，还剩 2 天；12-16 至 12-20 转 2 折价。（2026-12-15 复核）今晨直读硅基官方新闻页：免费调用至 12月15日，今天最后一天；12月16日至 20 日转限时 2 折（有余额会自动扣费，介意先看一眼余额）。",
    "title": "硅基流动：Xing4.1-Preview 免费调用至 12月15日",
@@ -3931,7 +3933,7 @@
    "source_name": "BEACON.HOST 官网",
    "source_url": "https://beacon.host",
    "status": "有效",
-   "summary": "一个新出的免费托管站，注册个免费账号（不用绑卡、没有时间限制），就能无限建静态网站、永不过期，总共 10GB 文件空间，还能顺带跑 25 个小接口（Workers，每天 2 万次请求），发个 HTML 报告、搭个小页面、挂个落地页都够用。开发向的常驻免费层，不限时、不抢名额；但它只是静态托管＋轻量接口，跑不了长期后台服务、也不能绑自己的域名。",
+   "summary": "一个新出的免费托管站，注册个免费账号（不用绑卡、没有时间限制），就能无限建静态网站、永不过期，总共 10GB 文件空间，还能顺带跑 25 个小接口（Workers，每天 2 万次请求），发个 HTML 报告、搭个小页面、挂个落地页都够用。开发向的常驻免费层，不限时、不抢名额；但它只是静态托管＋轻量接口，跑不了长期后台服务、也不能绑自己的域名。 网站可用：静态页/镜像托管备用（BEACON.HOST，2026-12-16回扫：连接器已注册；不支持自定义域名，不能当主站）",
    "title": "BEACON.HOST：永久免费静态网站托管（不限站点数＋10GB 存储＋25 个 Workers）",
    "value_score": 3
   },
@@ -4065,7 +4067,7 @@
    "source_name": "FreeLLMAPI 免注册指南（2026-11-30，目录核实于 2026-11-29）",
    "source_url": "https://freellmapi.co/free-llm-api-no-signup",
    "status": "有效",
-   "summary": "Kilo Code 背后的公开模型网关，不用注册、不用 API Key 就能免费用一批:free 模型，每 IP 每小时 200 次请求。能调的包括英伟达 Nemotron 3 Ultra 550B（1M 上下文）、Nemotron 3.5 Super VL / Lightning、Nano Omni 推理版，还有 kilo-auto/free 自动路由。对用户有用：不用到处注册就能白嫖一批大模型当备用调用口，尤其 550B 旗舰平时都是付费的。FreeLLMAPI 2026-11-30 发布的免注册指南、按 11-29 版目录核实，今天刚出，长期有效（免费池会轮换）。",
+   "summary": "Kilo Code 背后的公开模型网关，不用注册、不用 API Key 就能免费用一批:free 模型，每 IP 每小时 200 次请求。能调的包括英伟达 Nemotron 3 Ultra 550B（1M 上下文）、Nemotron 3.5 Super VL / Lightning、Nano Omni 推理版，还有 kilo-auto/free 自动路由。对用户有用：不用到处注册就能白嫖一批大模型当备用调用口，尤其 550B 旗舰平时都是付费的。FreeLLMAPI 2026-11-30 发布的免注册指南、按 11-29 版目录核实，今天刚出，长期有效（免费池会轮换）。 网站可用：校对/试玩兜底（Kilo Gateway渠道#39，2026-12-16回扫：已接入）",
    "title": "Kilo Gateway：免注册免 Key 免费调用一批模型（含 550B 旗舰）",
    "value_score": 3
   },
@@ -4081,7 +4083,7 @@
    "source_name": "llms.free 核验页（2026-11-30 核验）/ LlamaIndex 官方文档",
    "source_url": "https://llms.free/apis/ovhcloud-ai-endpoints",
    "status": "有效",
-   "summary": "欧洲云厂商 OVHcloud 的 AI Endpoints，不用注册、不用 Key、不用绑卡就能匿名调用，OpenAI 兼容。2026-11-30 第三方实测核验：/v1/models 返回 33 个 live 端点，包括 gpt-oss-120b/20b、Llama-3.3-70B、Mistral-Small-3.2、Qwen2.5-VL-72B、bge-m3、whisper-large-v3-turbo，文本/视觉/语音/向量全有。对用户有用：又一个不用注册的免费调用口，欧盟托管，适合拿来跑非敏感的粗活和测试。2026-11-30 刚核验过。",
+   "summary": "欧洲云厂商 OVHcloud 的 AI Endpoints，不用注册、不用 Key、不用绑卡就能匿名调用，OpenAI 兼容。2026-11-30 第三方实测核验：/v1/models 返回 33 个 live 端点，包括 gpt-oss-120b/20b、Llama-3.3-70B、Mistral-Small-3.2、Qwen2.5-VL-72B、bge-m3、whisper-large-v3-turbo，文本/视觉/语音/向量全有。对用户有用：又一个不用注册的免费调用口，欧盟托管，适合拿来跑非敏感的粗活和测试。2026-11-30 刚核验过。 网站可用：零注册备用/探活口（OVHcloud匿名档，2026-12-16回扫：可领未领，2RPM仅适合兜底）",
    "title": "OVHcloud AI Endpoints：欧洲大厂免注册匿名免费层，33 个模型端点",
    "value_score": 3
   },
@@ -4097,7 +4099,7 @@
    "source_name": "aihot.news（11月29日核实于官方页面）",
    "source_url": "https://index-translate.bilibili.com/v1",
    "status": "有效",
-   "summary": "B站开源的翻译大模型 Index-Translate-35B-A3B 开了公网免费推理接口，不用注册、不用 Key，按 OpenAI 兼容格式直接调，能翻文字也能翻图片里的文字。用户读英文页面、X 帖时能当个备用翻译接口，不过他平时翻译办法已经够用，算个顺手备用的小工具。",
+   "summary": "B站开源的翻译大模型 Index-Translate-35B-A3B 开了公网免费推理接口，不用注册、不用 Key，按 OpenAI 兼容格式直接调，能翻文字也能翻图片里的文字。用户读英文页面、X 帖时能当个备用翻译接口，不过他平时翻译办法已经够用，算个顺手备用的小工具。 网站可用：配音外语翻译（B站Index-Translate，2026-12-16回扫：可领未领，免注册，托管API无SLA）",
    "title": "B站 Index-Translate-35B-A3B：免费翻译接口，无需注册",
    "value_score": 2
   },
@@ -4113,7 +4115,7 @@
    "source_name": "AI薅羊毛日报（聚合站，信源懒猫 AI；官方页面未核实到次数）",
    "source_url": "https://hao.itis.chat/deal/229/",
    "status": "有效",
-   "summary": "讯飞开放平台注册并创建应用后，每天可免费调用在线语音合成 500 次（SDK 与 Web API 合计），不够时可再领一次免费次数包；用户做视频配音、猫食堂旁白能顺手用。（未核实：「500 次」这个数字只见于聚合站 11 月 21 日/11 月 26 日的帖子，讯飞官方页面只写了「免费试用」入口、没写具体次数（11 月 19 日第三方实测），以讯飞控制台实际显示为准。)",
+   "summary": "讯飞开放平台注册并创建应用后，每天可免费调用在线语音合成 500 次（SDK 与 Web API 合计），不够时可再领一次免费次数包；用户做视频配音、猫食堂旁白能顺手用。（未核实：「500 次」这个数字只见于聚合站 11 月 21 日/11 月 26 日的帖子，讯飞官方页面只写了「免费试用」入口、没写具体次数（11 月 19 日第三方实测），以讯飞控制台实际显示为准。) 网站可用：配音备选（讯飞国内站每日500次，2026-12-16回扫：可领未领，试用额度对外收费服务有合规风险）",
    "title": "讯飞开放平台：在线语音合成每日免费 500 次（未核实）",
    "value_score": 2
   },
@@ -4129,7 +4131,7 @@
    "source_name": "模真真今日福利",
    "source_url": "https://mozhenzhen.com/",
    "status": "有效",
-   "summary": "公益站星驰公益注册和兑换码领取已恢复，能免费调 gpt-6.1-sol（gpt-6-astra 暂时下架）。用户中转站里好模型已经不少，这就是个备用的免费 API 口，薅来当替补可以，别当主力。（未核实官方页；公益站随时可能跑路或下架，勿传敏感内容、勿绑重要账号。)",
+   "summary": "公益站星驰公益注册和兑换码领取已恢复，能免费调 gpt-6.1-sol（gpt-6-astra 暂时下架）。用户中转站里好模型已经不少，这就是个备用的免费 API 口，薅来当替补可以，别当主力。（未核实官方页；公益站随时可能跑路或下架，勿传敏感内容、勿绑重要账号。) 网站评估（2026-12-16回扫）：不可用——星驰公益未核实、客户端受限、非官方中转隐私风险",
    "title": "星驰公益：注册领额度免费调 gpt-6.1-sol（未核实）",
    "value_score": 2
   },
@@ -4210,7 +4212,7 @@
    "source_name": "华为云官网",
    "source_url": "https://www.huaweicloud.com/solution/implementations/deploying-deepseek-harness-free-trial.html",
    "status": "有效",
-   "summary": "华为云官网的一键部署 DeepSeek Harness 免费试用：单次免费体验180分钟，到期后体验环境自动释放，同一账号可重复试用，试用期间无需购买相关资源。试用环境为华为云AI开发者空间。对用户的用处有限——大肥鱼的 DSH 已在家人 Mac 上跑着，服务器也已有了，这只是个临时体验环境、学着玩可以，不适合当主力；但它是官网挂着的真实免费试用，且未见整体截止日，报上来备查。",
+   "summary": "华为云官网的一键部署 DeepSeek Harness 免费试用：单次免费体验180分钟，到期后体验环境自动释放，同一账号可重复试用，试用期间无需购买相关资源。试用环境为华为云AI开发者空间。对用户的用处有限——大肥鱼的 DSH 已在家人 Mac 上跑着，服务器也已有了，这只是个临时体验环境、学着玩可以，不适合当主力；但它是官网挂着的真实免费试用，且未见整体截止日，报上来备查。 网站评估（2026-12-16回扫）：不可用——华为云Harness试用明文禁生产用途",
    "title": "华为云一键部署 DeepSeek Harness：免费试用 3小时/次，可重复",
    "value_score": 2
   },
@@ -4386,7 +4388,7 @@
    "risk": "领券后 10 日内必须核销，逾期失效；官网公开页未核到规则原文，以官方公告与控制台为准",
    "source_name": "天翼 AI 官方微信公众号（涛哥日报 11/30 转述）",
    "source_url": "https://www.teleai.com.cn/",
-   "status": "有效",
+   "status": "已失效",
    "status_note": "2026-12-14 复核：领券至 12-15 23:59，只剩今天+明天；每账号限领一次、领券后 10 天内核销、仅主账号；家人第二份 12-15 前待用户拍板；官方领券页为控制台登录页未直读，以官方页面为准",
    "summary": "天翼 AI 开放平台（TeleAI）星辰大模型 Xing4.1-Preview：每人可领 10 亿 Token 资源包核销券，核销支付金额 ¥0.00，每账号仅可领取一次；领券后需在 10 日内完成核销，逾期失效。资源包有效期 2026-11-29 至 2026-12-29，限流 100 RPM/200 万 TPM，后付费已关、用完即停。来源为天翼 AI 官方微信公众号 2026-11-28 活动公告原文（涛哥日报 11/30 转述）；天翼官网为动态渲染，公开页面上未核到规则原文，以官方公告与控制台实际显示为准。（2026-12-15 复核）多源一致口径为领券至 2026-12-15 23:59、领后 10 日内核销、每账号限一次，今天是领券最后一天；天翼官网首页今晨直读未见活动文案，官方活动页文本未直核到，以平台内实际显示为准。",
    "title": "天翼 AI 开放平台：Xing4.1-Preview 10 亿 Token 资源包券免费领（领券至 12月15日）",
@@ -4453,7 +4455,7 @@
    "source_name": "ai-deals-daily 12-01 版（官方免费模型页已核实）",
    "source_url": "https://openference.com/free-ai-api",
    "status": "有效",
-   "summary": "第三方推理网关 Openference 免费模型页列出 3 条限时免费路由，调用按 $0 计费、不占套餐额度、不扣信用余额；仅支持流式调用（须 stream: true，否则返回 400）。三条：GLM-5.3-Flash-Free（1M 上下文，含视觉与工具调用）、DeepSeek-V4.1-Flash-1017-Free（1M）、OFL-26B-Uncensored-Free（192K）。截止：GLM-5.3-Flash-Free 至 2026-12-04 23:59:59 UTC（北京时间 12 月 5 日 07:59:59）；另两条至 2026-12-31 23:59:59 UTC（北京时间 2027-01-01 07:59:59）。 （2026-12-03 复核）ai-deals-daily 12-02 版即将到期区确认：GLM-5.3-Flash-Free 免费至 12 月 4 日（UTC，北京时间 12 月 5 日 07:59）。 （2026-12-04 复核）GLM-5.3-Flash-Free 今天是最后一天，北京时间 12 月 5 日 07:59 截止；另两条免费至 12 月 31 日。 （2026-12-05 复核）GLM-5.3-Flash-Free 已于 12 月 4 日 24:00 结束；DeepSeek-V4.1-Flash-1017-Free 免费延期至 2027-01-31，Inkling-2-Mini 至 12-31，Qwen4-35B 至 12-11（月报 12/5 复核官方免费页）。 （2026-12-06 复核）口径与 12-05 复核一致：DeepSeek 至 2027-01-31，Inkling-2-Mini 至 12-31，Qwen4-35B 至 12-11，GLM 已结束。 （2026-12-07 复核）新增 Qwen4-35B-A3B-Uncensored-Free 通道，免费至 12-11；DeepSeek-V4.1-Flash-1017-Free 延期至 2027-01-31；GLM-5.3-Flash-Free 已于 12-04 结束。（2026-12-08 复核）官方免费页直读：DeepSeek-V4.1-Flash-1017-Free 至 2027-01-31；Inkling-2-Mini-Uncensored-Free 至 2026-12-31；Qwen4-35B-A3B-Uncensored-Free 至 2026-12-11（只剩 3 天）；GLM-5.3-Flash-Free 已于 12-04 结束；模型清单有变（原 OFL-26B 已换成 Inkling-2-Mini）；无套餐账号需账上至少 $1 余额（免费调用不扣）。",
+   "summary": "第三方推理网关 Openference 免费模型页列出 3 条限时免费路由，调用按 $0 计费、不占套餐额度、不扣信用余额；仅支持流式调用（须 stream: true，否则返回 400）。三条：GLM-5.3-Flash-Free（1M 上下文，含视觉与工具调用）、DeepSeek-V4.1-Flash-1017-Free（1M）、OFL-26B-Uncensored-Free（192K）。截止：GLM-5.3-Flash-Free 至 2026-12-04 23:59:59 UTC（北京时间 12 月 5 日 07:59:59）；另两条至 2026-12-31 23:59:59 UTC（北京时间 2027-01-01 07:59:59）。 （2026-12-03 复核）ai-deals-daily 12-02 版即将到期区确认：GLM-5.3-Flash-Free 免费至 12 月 4 日（UTC，北京时间 12 月 5 日 07:59）。 （2026-12-04 复核）GLM-5.3-Flash-Free 今天是最后一天，北京时间 12 月 5 日 07:59 截止；另两条免费至 12 月 31 日。 （2026-12-05 复核）GLM-5.3-Flash-Free 已于 12 月 4 日 24:00 结束；DeepSeek-V4.1-Flash-1017-Free 免费延期至 2027-01-31，Inkling-2-Mini 至 12-31，Qwen4-35B 至 12-11（月报 12/5 复核官方免费页）。 （2026-12-06 复核）口径与 12-05 复核一致：DeepSeek 至 2027-01-31，Inkling-2-Mini 至 12-31，Qwen4-35B 至 12-11，GLM 已结束。 （2026-12-07 复核）新增 Qwen4-35B-A3B-Uncensored-Free 通道，免费至 12-11；DeepSeek-V4.1-Flash-1017-Free 延期至 2027-01-31；GLM-5.3-Flash-Free 已于 12-04 结束。（2026-12-08 复核）官方免费页直读：DeepSeek-V4.1-Flash-1017-Free 至 2027-01-31；Inkling-2-Mini-Uncensored-Free 至 2026-12-31；Qwen4-35B-A3B-Uncensored-Free 至 2026-12-11（只剩 3 天）；GLM-5.3-Flash-Free 已于 12-04 结束；模型清单有变（原 OFL-26B 已换成 Inkling-2-Mini）；无套餐账号需账上至少 $1 余额（免费调用不扣）。 网站评估（2026-12-16回扫）：不可用——Openference不充值已禁用搁置",
    "title": "Openference：DeepSeek / Qwen4 / Inkling 免费路由（Qwen4 至 12-11）",
    "value_score": 2
   },
@@ -4480,12 +4482,12 @@
    "found_date": "2026-12-02",
    "how": "OpenRouter 注册建 Key，模型 id 填 scaledown/toolcall:free 调用。",
    "id": "d302",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-16",
    "risk": "免费模型随时可能下线；只返回工具调用、不生成文本；提示词与输出可能被提供方保留，勿传敏感内容",
    "source_name": "OpenRouter 官方 API 模型列表",
    "source_url": "https://openrouter.ai/api/v1/models",
    "status": "有效",
-   "summary": "OpenRouter 12 月 1 日新上架的免费模型 scaledown/toolcall:free：输入输出全免费（$0/$0），1M 上下文，约束解码模型、只返回工具调用不生成文本，适合 Agent 工具调用场景。当天上架的免费模型仅此一个（其余新模型 Amazon Ergo、Gemini 4 Hydrogen/Carbon/Neon、Step 5 均为付费）。免费模型随时可能下线，以官方页为准；免费档限速约 20 次/分、每天 50 次，累计购买满 10 美元后每天可到 1000 次。",
+   "summary": "OpenRouter 12 月 1 日新上架的免费模型 scaledown/toolcall:free：输入输出全免费（$0/$0），1M 上下文，约束解码模型、只返回工具调用不生成文本，适合 Agent 工具调用场景。当天上架的免费模型仅此一个（其余新模型 Amazon Ergo、Gemini 4 Hydrogen/Carbon/Neon、Step 5 均为付费）。免费模型随时可能下线，以官方页为准；免费档限速约 20 次/分、每天 50 次，累计购买满 10 美元后每天可到 1000 次。（2026-12-16 复核：12 月 15 日 OpenRouter 又上架快速版 scaledown/toolcall-fast:free，100K 上下文、标价免费，受免费档限速 20 次/分、50 次/天，累计购满 10 credits 升 1000 次/天。）",
    "title": "OpenRouter 新免费模型 ScaleDown Toolcall :free（12月1日上架）",
    "value_score": 2
   },
@@ -4528,12 +4530,12 @@
    "found_date": "2026-12-03",
    "how": "官网注册后自助创建 API Key，走同一 REST / OpenAI 兼容接口（base URL https://api.scaledown.ai）调用 5 款模型；Playground 也可直接试用。",
    "id": "d305",
-   "last_verified": "2026-12-08",
+   "last_verified": "2026-12-16",
    "risk": "5 款均为约束解码专用模型（只做分类/抽取/工具调用/摘要/压缩），不是通用聊天模型；12 月结束后恢复按量计费",
    "source_name": "ai-deals-daily（核对 ScaleDown 官方文档与创始人原帖）",
    "source_url": "https://docs.scaledown.ai/introduction",
    "status": "有效",
-   "summary": "ScaleDown 为庆祝 500 万美元 pre-seed 融资，整个 12 月向所有人免费开放 5 款约束解码模型（Classify 分类、Extract 抽取、Toolcall 工具调用、Summarize 摘要、Compress 压缩，均已 GA），经同一 REST / OpenAI 兼容接口调用，无需信用卡、不限量免费（官方原帖口径）。注意与已收录的 d302 区别：d302 是 OpenRouter 上的单模型 Toolcall :free，本条是 ScaleDown 自家 API 的 5 款模型 12 月全免。官方定价页仍写 $0.05/百万 Tokens 与 50M 起步赠额，系常驻口径，不要当成限免已结束。（2026-12-08 注）新账户另有 50M 起步赠额（官方定价页口径），与本条 12 月 5 款模型全免为同一免费体系，不要重复领两次当两条。",
+   "summary": "ScaleDown 为庆祝 500 万美元 pre-seed 融资，整个 12 月向所有人免费开放 5 款约束解码模型（Classify 分类、Extract 抽取、Toolcall 工具调用、Summarize 摘要、Compress 压缩，均已 GA），经同一 REST / OpenAI 兼容接口调用，无需信用卡、不限量免费（官方原帖口径）。注意与已收录的 d302 区别：d302 是 OpenRouter 上的单模型 Toolcall :free，本条是 ScaleDown 自家 API 的 5 款模型 12 月全免。官方定价页仍写 $0.05/百万 Tokens 与 50M 起步赠额，系常驻口径，不要当成限免已结束。（2026-12-08 注）新账户另有 50M 起步赠额（官方定价页口径），与本条 12 月 5 款模型全免为同一免费体系，不要重复领两次当两条。 网站可用：分类/摘要/压缩辅助（ScaleDown，2026-12-16回扫：可领未领，12月全免，专用模型非通用聊天）",
    "title": "ScaleDown：5 款约束解码模型 12 月全免（无需信用卡）",
    "value_score": 2
   },
@@ -4576,12 +4578,12 @@
    "found_date": "2026-12-04",
    "how": "Fish Audio 官网注册后 API 调 s3-pro-free（header 设 model: s3-pro-free）；或登录 Pika（pika.art）站内调用；或 Vercel AI Gateway 用一个 Key 调用 fish-audio/s3-pro；OpenRouter 选 fish-audio/s3-pro:free。",
    "id": "d308",
-   "last_verified": "2026-12-12",
+   "last_verified": "2026-12-16",
    "risk": "s3-pro-free 无延迟与可用性保障、仅适合开发测试与非实时场景；免费档仅限个人非商业用途；Vercel/Pika 通道 12 月 31 日后恢复收费",
    "source_name": "Fish Audio 官方博客（Vercel 官方 changelog 交叉核实）",
    "source_url": "https://fish.audio/blog/fish-audio-s3-pro/",
    "status": "有效",
-   "summary": "Fish Audio 12月2日发布新旗舰 TTS 模型 S3 Pro：API 的 s3-pro-free 与付费版同款模型、零费用可调（无延迟与可用性保障，仅适合开发测试与非实时场景）；另可在 Pika API 与 Vercel AI Gateway 免费调用至 12 月 31 日，OpenRouter 也有 fish-audio/s3-pro:free。90+ 语言、语气节奏可控，用户做视频配音、猫食堂旁白正用得上。旧免费模型 s2.1-pro-free 已于 11 月 30 日下线，别再用。（2026-12-08 复核）仍有效；官方博客 2026-12-02 确认 s3-pro-free 免费至 2026-12-31；Vercel AI Gateway 上 s3-pro 与 transcribe-2-pro 同样免费至 12-31。",
+   "summary": "Fish Audio 12月2日发布新旗舰 TTS 模型 S3 Pro：API 的 s3-pro-free 与付费版同款模型、零费用可调（无延迟与可用性保障，仅适合开发测试与非实时场景）；另可在 Pika API 与 Vercel AI Gateway 免费调用至 12 月 31 日，OpenRouter 也有 fish-audio/s3-pro:free。90+ 语言、语气节奏可控，用户做视频配音、猫食堂旁白正用得上。旧免费模型 s2.1-pro-free 已于 11 月 30 日下线，别再用。（2026-12-08 复核）仍有效；官方博客 2026-12-02 确认 s3-pro-free 免费至 2026-12-31；Vercel AI Gateway 上 s3-pro 与 transcribe-2-pro 同样免费至 12-31。 网站可用：高级配音供能（Fish S3 Pro免费通道，2026-12-16回扫：已接入，免费档非商用条款有风险）",
    "title": "Fish Audio 新旗舰 S3 Pro：API 免费调，Pika/Vercel 免费至 12月31日",
    "value_score": 4
   },
@@ -4608,7 +4610,7 @@
    "found_date": "2026-12-04",
    "how": "在 TRAE 中国版内选中 Kuka-T 模型直接使用。",
    "id": "d310",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "risk": "每日次数上限官方未公布具体数字，当天用完须等次日；企业版不参加",
    "source_name": "TRAE 官方文档",
    "source_url": "https://docs.trae.cn/ide_kuka-t-model-two-week-free-trial",
@@ -4647,7 +4649,7 @@
    "source_name": "SubQ 官网（活动出自创始人官方 X 帖，ai-deals-daily 核实）",
    "source_url": "https://subq.ai/",
    "status": "有效",
-   "summary": "（未核实、以官方公告为准）12 月 2 日新发布的超长上下文推理模型 SubQ Savant 1.4（单请求最长 400 万 Token），前 1 万名注册者送 $15 免费 Token，约合 1.5 亿输入或 3000 万输出 Token，适合长文档/大仓库推理。活动文案出自创始人官方 X 帖，官网首页未见到活动入口，未回官方页核对。",
+   "summary": "（未核实、以官方公告为准）12 月 2 日新发布的超长上下文推理模型 SubQ Savant 1.4（单请求最长 400 万 Token），前 1 万名注册者送 $15 免费 Token，约合 1.5 亿输入或 3000 万输出 Token，适合长文档/大仓库推理。活动文案出自创始人官方 X 帖，官网首页未见到活动入口，未回官方页核对。 网站评估（2026-12-16回扫）：不可用——SubQ $15仅见创始人帖、官网无文案，大概率领完",
    "title": "SubQ Savant：新用户 $15 免费额度，前 1 万名（未核实）",
    "value_score": 4
   },
@@ -4695,7 +4697,7 @@
    "source_name": "AWS 官方定价页",
    "source_url": "https://aws.amazon.com/amplify/pricing/",
    "status": "有效",
-   "summary": "AWS 11 月 30 日 re:Invent 重推 Amplify：Basic 档 $0/月永久免费，含托管、Postgres 数据库、登录与数据 API，最多 25 个应用、2 个后端，额度用完自动暂停、绝不扣费。搭小站、放页面不用花钱。",
+   "summary": "AWS 11 月 30 日 re:Invent 重推 Amplify：Basic 档 $0/月永久免费，含托管、Postgres 数据库、登录与数据 API，最多 25 个应用、2 个后端，额度用完自动暂停、绝不扣费。搭小站、放页面不用花钱。 网站可用：静态/轻后端镜像备用（AWS Amplify永久免费档，2026-12-16回扫：可领未领，超限暂停绝不扣费，海外无备案）",
    "title": "AWS Amplify 新版 Basic 永久免费档（$0/月）",
    "value_score": 3
   },
@@ -4710,7 +4712,7 @@
    "risk": "需先充值购买 API credits 才可调用 Orchestrator API（仅注册赠金不解锁，以官方控制台为准）；免费只到 12 月 15 日",
    "source_name": "Perplexity 官方定价文档",
    "source_url": "https://docs.perplexity.ai/docs/getting-started/pricing",
-   "status": "有效",
+   "status": "已失效",
    "summary": "Perplexity 官方定价页写明：至 12 月 15 日，Orchestrator API 里 perplexity/deepseek-v4.1-flash 与 perplexity/glm-5.3-flash 按 $0.00/百万 Token 计费，每组织每模型每小时各 500 万 Token。注意门槛：须先充值购买 API credits 才能解锁 Orchestrator API，仅注册赠金不解锁，不是零门槛免费。 （2026-12-07 复核）仍有效，至 12-15。（2026-12-08 复核）仍有效至 12-15；官方文档 2026-12-02 更新确认 DeepSeek V4.1 Flash 与 GLM 5.3 Flash 两款 $0 至 12-15。（2026-12-15 复核）今晨直读官方定价页原文：Through December 15, 2026 两模型 $0.00/百万 Token，今天最后一天。",
    "title": "Perplexity Orchestrator API：DeepSeek V4.1 Flash 与 GLM 5.3 Flash 限免至 12月15日",
    "value_score": 3
@@ -4877,7 +4879,7 @@
    "source_url": "https://platform.moss.cn/en/docs/models/moss-vl-1.0",
    "status": "有效",
    "status_note": "2026-12-14 复核：MOSS 官方文档页仍标 moss-vl-1.0 图片/视频理解限时免费；实时版 0 积分与 70 次/分钟限流数字未在官方工具页直读到，以官方页为准",
-   "summary": "已核实（2026-12-05 复核助手读官方模型页）：复旦 OpenMOSS 的 moss-vl-1.0 与 moss-vl-realtime-1.0 两款视觉模型在 MOSS API 限时免费、每次调用 0 积分，官方页明确写 Free for a limited time / 0 credits。能看图、看视频、OCR、文档解析；限流为全账号共享每分钟 70 次、每天 3 万次。无公开截止日，说停就停。 （2026-12-06 复核）MOSS-VL 两款视觉模型仍限时 0 积分调用，官方未公布截止日。（2026-12-08 复核）仍限时 0 积分调用，官方未公布截止日。",
+   "summary": "已核实（2026-12-05 复核助手读官方模型页）：复旦 OpenMOSS 的 moss-vl-1.0 与 moss-vl-realtime-1.0 两款视觉模型在 MOSS API 限时免费、每次调用 0 积分，官方页明确写 Free for a limited time / 0 credits。能看图、看视频、OCR、文档解析；限流为全账号共享每分钟 70 次、每天 3 万次。无公开截止日，说停就停。 （2026-12-06 复核）MOSS-VL 两款视觉模型仍限时 0 积分调用，官方未公布截止日。（2026-12-08 复核）仍限时 0 积分调用，官方未公布截止日。 网站可用：视觉/粗活供能（MOSS-VL 0积分，2026-12-16回扫：已接入）",
    "title": "复旦 MOSS-VL 双视觉模型限时 0 积分调用",
    "value_score": 2
   },
@@ -4941,7 +4943,7 @@
    "source_name": "腾讯云开发者社区",
    "source_url": "https://developer.cloud.tencent.com/article/2727729",
    "status": "有效",
-   "summary": "WorkBuddy 个人版用户在 Lighthouse Agent 里召唤「腾讯轻量云专家」、完成腾讯轻量云连接器 OAuth 授权并有效对话一次，可 0 元新购一台 2核2G4M 轻量服务器用一个月（新购 900 台、续费各 50 台，每日 0 点刷新库存，先到先得）；已有入门型 2核2G4M / 4核4G3M 实例可 0 元续 1 个月，地域限北京/上海/广州，至 12-31。已核实：腾讯云开发者社区官方文章。用户本来就在用 WorkBuddy，顺手就能领。",
+   "summary": "WorkBuddy 个人版用户在 Lighthouse Agent 里召唤「腾讯轻量云专家」、完成腾讯轻量云连接器 OAuth 授权并有效对话一次，可 0 元新购一台 2核2G4M 轻量服务器用一个月（新购 900 台、续费各 50 台，每日 0 点刷新库存，先到先得）；已有入门型 2核2G4M / 4核4G3M 实例可 0 元续 1 个月，地域限北京/上海/广州，至 12-31。已核实：腾讯云开发者社区官方文章。用户本来就在用 WorkBuddy，顺手就能领。 网站可用：国内测试/备用机（WorkBuddy×Lighthouse免费1个月2核2G，2026-12-16回扫：可领未领，活动至2026-12-31、每日限量）",
    "title": "WorkBuddy × 腾讯云 Lighthouse：免费领 1 个月 2核2G4M 轻量云服务器",
    "value_score": 3
   },
@@ -5054,7 +5056,7 @@
    "source_name": "官网 imagefree.net 本页 FAQ（复核助手 2026-12-05 亲查）；模型为 Z-Image-Turbo 经 ToolCenter 目录佐证",
    "source_url": "https://imagefree.net",
    "status": "已核实",
-   "summary": "免费生图站 ImageFree.net（阿里 Z-Image-Turbo 模型）。2026-12-05 复核助手亲开官网核实：FAQ 明写无积分、无代币、无每日配额，不用注册不用账号；输出 PNG、最长边 1024；生成前有一个真人验证；官方称提示词与图片 24 小时后删除。Z-Image-Turbo 是通义 6B 开源快速档模型，画质非旗舰级。适合随手草稿/概念图，正经出图咱有更好的渠道。 用户 2026-12-05 拍板：留着备用。",
+   "summary": "免费生图站 ImageFree.net（阿里 Z-Image-Turbo 模型）。2026-12-05 复核助手亲开官网核实：FAQ 明写无积分、无代币、无每日配额，不用注册不用账号；输出 PNG、最长边 1024；生成前有一个真人验证；官方称提示词与图片 24 小时后删除。Z-Image-Turbo 是通义 6B 开源快速档模型，画质非旗舰级。适合随手草稿/概念图，正经出图咱有更好的渠道。 用户 2026-12-05 拍板：留着备用。 网站可用：人工批量生图（ImageFree不限张数，2026-12-16回扫：可领未领，无API、1024上限、官网明许商用）",
    "title": "ImageFree：免费用 Z-Image-Turbo 生成图片，无每日配额",
    "value_score": 2
   },
@@ -5086,7 +5088,7 @@
    "source_name": "官网 loomy.xunfei.cn＋多方评测交叉核实＋喜鹊实测（线索源：抖音 @Soaring 第 14 集）",
    "source_url": "https://loomy.xunfei.cn",
    "status": "已接入",
-   "summary": "科大讯飞桌面智能体 Loomy（loomy.xunfei.cn）。2026-12-05 复核助手核实并接入：视频说的每日 5000 积分属实（当日有效、次日补满不累积；「12 小时重置」无依据、实测约凌晨重置）；永久池实测 0，网文的注册送永久分未兑现。经喜鹊社区插件 @magpie-community/opencode-loomy-auth v0.1.14 接入（短信登录 loomyad.xunfei.cn，账号为小号 186****9067），成为喜鹊第 8 家供应商：19 个模型全选保存（对话 13：DeepSeek V4.1 Flash、Spark X2.6、GLM 5.3 Flash、Qwen 3.8、Kimi k2.6、MiniMax M3、MiMo V2.5、Hy4 Flash、Spark-X2.5 限时免费等；图像 3：Seedream 5 系列；视频 3：Seedance 2.0/2.5），测试 13 个有响应（V4 Flash 0731 回 429 限流）。",
+   "summary": "科大讯飞桌面智能体 Loomy（loomy.xunfei.cn）。2026-12-05 复核助手核实并接入：视频说的每日 5000 积分属实（当日有效、次日补满不累积；「12 小时重置」无依据、实测约凌晨重置）；永久池实测 0，网文的注册送永久分未兑现。经喜鹊社区插件 @magpie-community/opencode-loomy-auth v0.1.14 接入（短信登录 loomyad.xunfei.cn，账号为小号 186****9067），成为喜鹊第 8 家供应商：19 个模型全选保存（对话 13：DeepSeek V4.1 Flash、Spark X2.6、GLM 5.3 Flash、Qwen 3.8、Kimi k2.6、MiniMax M3、MiMo V2.5、Hy4 Flash、Spark-X2.5 限时免费等；图像 3：Seedream 5 系列；视频 3：Seedance 2.0/2.5），测试 13 个有响应（V4 Flash 0731 回 429 限流）。 网站可用：粗活供能（讯飞Loomy，2026-12-16回扫：已接入）",
    "title": "讯飞 Loomy 接入喜鹊：每日 5000 积分池，19 个模型",
    "value_score": 3
   },
@@ -5136,7 +5138,7 @@
    "source_name": "xAI 官方申请页（INSIDE / Wink Pings 12/5 报道）",
    "source_url": "https://grok.com/builders",
    "status": "有效",
-   "summary": "xAI 2026-12-04 上线 Grok for Builders 开发者扶持计划：面向想用 Grok 做东西的开发者、builder 与开源维护者，滚动审核；通过后得 Grok Ultra 订阅（公开价 $200/月，额度为 Plus 的 50 倍），Grok Build、Grok API、Grok 聊天/生图/语音、Grok Bot 共用一个用量池，另有新模型与新功能抢先体验、直连 Grok 团队的通道。申请须填个人信息、X 账号、GitHub 主页与代表作品链接（官方未公布粉丝量/Star 数等硬门槛）。（2026-12-06 申请受阻记录：申请页必须先登录 Grok/X 才能看到表单，而用户的 X 在新浏览器里需要重新登录、其谷歌登录通道已随老谷歌号封停失效，暂搁置；申请长期开放，等 X 补上独立登录方式——密码或手机号——之后再办。）（2026-12-06 用户拍板的新方案：等新谷歌号 liuzifeng1022 养号结束、约 2026-12-09 前后，用新谷歌号登录 Grok 再提交申请，表中 X 栏填他现有 X 账号名——账号名待他提供。）",
+   "summary": "xAI 2026-12-04 上线 Grok for Builders 开发者扶持计划：面向想用 Grok 做东西的开发者、builder 与开源维护者，滚动审核；通过后得 Grok Ultra 订阅（公开价 $200/月，额度为 Plus 的 50 倍），Grok Build、Grok API、Grok 聊天/生图/语音、Grok Bot 共用一个用量池，另有新模型与新功能抢先体验、直连 Grok 团队的通道。申请须填个人信息、X 账号、GitHub 主页与代表作品链接（官方未公布粉丝量/Star 数等硬门槛）。（2026-12-06 申请受阻记录：申请页必须先登录 Grok/X 才能看到表单，而用户的 X 在新浏览器里需要重新登录、其谷歌登录通道已随老谷歌号封停失效，暂搁置；申请长期开放，等 X 补上独立登录方式——密码或手机号——之后再办。）（2026-12-06 用户拍板的新方案：等新谷歌号 liuzifeng1022 养号结束、约 2026-12-09 前后，用新谷歌号登录 Grok 再提交申请，表中 X 栏填他现有 X 账号名——账号名待他提供。） 网站评估（2026-12-16回扫）：不可用——Grok订阅权益转供第三方用户有条款风险",
    "title": "xAI Grok for Builders：审核通过送 Grok Ultra 会员（每月 $200）",
    "value_score": 4
   },
@@ -5200,7 +5202,7 @@
    "source_name": "赛博鸡蛋 12-04 期",
    "source_url": "https://saibodan.com/episodes/deals-2026-12-04",
    "status": "待领",
-   "summary": "（2026-12-07 已领并亲验）两套账别混：算力卡才是 GPU 货币，余额 8.0 点——每天运行一次环境即赠 8 点（不是签到领），高级 GPU 为 V100 16GB（2 核/16G 内存/100G 盘），2.0 点/小时，现有 8 点可跑 4 小时，高级版每周另有 48 小时上限；另有 BI-V150S 32GB 同价，基础 CPU 环境免费不限时。社区积分是另一套（已签到 9 点，任务总共 26 点，剩下的 +5 须公开发布项目/应用/模型/数据集，未办）。晨扫原口径「EasyDL P4 免费 100 小时」「新手任务约 100 算力点 90 天」均核不到、已作废。实测：免费层 V100 环境排队约 8 分钟未启动（未扣点），真跑活宜避开高峰。",
+   "summary": "（2026-12-07 已领并亲验）两套账别混：算力卡才是 GPU 货币，余额 8.0 点——每天运行一次环境即赠 8 点（不是签到领），高级 GPU 为 V100 16GB（2 核/16G 内存/100G 盘），2.0 点/小时，现有 8 点可跑 4 小时，高级版每周另有 48 小时上限；另有 BI-V150S 32GB 同价，基础 CPU 环境免费不限时。社区积分是另一套（已签到 9 点，任务总共 26 点，剩下的 +5 须公开发布项目/应用/模型/数据集，未办）。晨扫原口径「EasyDL P4 免费 100 小时」「新手任务约 100 算力点 90 天」均核不到、已作废。实测：免费层 V100 环境排队约 8 分钟未启动（未扣点），真跑活宜避开高峰。 网站可用：自托管算力（飞桨算力卡，2026-12-16回扫：已领）",
    "title": "百度飞桨 AI Studio：每日运行环境赠 8 点算力卡，V100 16G 2 点/小时",
    "value_score": 2
   },
@@ -5248,7 +5250,7 @@
    "source_name": "炙心排行榜",
    "source_url": "https://saibodan.com/rank/",
    "status": "有效",
-   "summary": "（未核实、以 UCloud Global 官方页为准）UCloud 海外站的云资源体验金，开发者能领 $10、创业团队最高 $100，拿来试云主机、跑个小服务够用；用户主力在华为云和阿里云，这条只作备用。补录，非今日新活动。",
+   "summary": "（未核实、以 UCloud Global 官方页为准）UCloud 海外站的云资源体验金，开发者能领 $10、创业团队最高 $100，拿来试云主机、跑个小服务够用；用户主力在华为云和阿里云，这条只作备用。补录，非今日新活动。 网站可用：海外托管补充（UCloud Global $10/$100体验金，2026-12-16回扫：可领未领，申请制）",
    "title": "UCloud Global 云资源体验金：开发者 $10、创业团队最高 $100",
    "value_score": 2
   },
@@ -5280,7 +5282,7 @@
    "risk": "",
    "source_name": "ai-deals-daily 2026-12-06 版（官方文档已核实）",
    "source_url": "https://docs.coze.cn/coze-brand-upgrade-for-personal",
-   "status": "有效",
+   "status": "已失效",
    "status_note": "2026-12-14 复核：每日登录 120 积分还剩 1 天，至 12-15；扣子已升级为 TRAE 轻量版",
    "summary": "扣子 12 月 11 日起升级为 TRAE 轻量版，品牌升级期间（12-04 14:00 至 12-15 24:00）个人版每天登录能领 120 积分；与站内 d117/d222 的每日 1500 积分口径不同（积分体系随 TRAE 对齐调整），以产品内实际显示为准。用户平时用扣子搭 Bot 的话，顺手登录就能攒点积分。（2026-12-08 复核）积分口径冲突：ai-deals-daily 仍写每日 120 积分，炙心榜写每日 60 积分且 12-11 起更名 TRAE 轻量版（coze.cn → lite.trae.cn，过渡期至 2027-01-07），12-11 后再复核积分口径；以产品内显示为准。（2026-12-15 复核）今晨直读官方文档原文：2026年12月4日 14:00 至 12月15日 24:00 个人版每天登录领 120 积分，今天最后一天；扣子已于 12-11 升级为 TRAE 轻量版，官网迁 lite.trae.cn。",
    "title": "字节扣子 Coze：品牌升级期每日登录领 120 积分（至 12-15）",
@@ -5563,7 +5565,7 @@
    "source_name": "aicredits.tech（2026-12-05 核实）",
    "source_url": "https://aicredits.tech/blog/free-ai-credits-claim-december-2026",
    "status": "有效",
-   "summary": "API 聚合平台 AgentRouter 新账号注册送 $50 免费 API 额度，免绑卡，常驻活动、无公布截止日，约合 334 元，可用于平台内模型调用。未核实：未直读官方页，聚合站称已在官方页核实，以官方注册页显示为准。",
+   "summary": "API 聚合平台 AgentRouter 新账号注册送 $50 免费 API 额度，免绑卡，常驻活动、无公布截止日，约合 334 元，可用于平台内模型调用。未核实：未直读官方页，聚合站称已在官方页核实，以官方注册页显示为准。 网站评估（2026-12-16回扫）：搁置——AgentRouter已结案搁置",
    "title": "AgentRouter：新账号送 $50 免费 API 额度（免绑卡）",
    "value_score": 4
   },
@@ -5579,7 +5581,7 @@
    "source_name": "aicredits.tech（2026-12-06 核实）",
    "source_url": "https://aicredits.tech/blog/free-ai-credits-claim-december-2026",
    "status": "有效",
-   "summary": "River 推理平台新账号送 $25 注册额度，免绑卡，可用于 DeepSeek、GLM、Qwen、Kimi 等模型调用，约合 167 元。未核实：未直读官方页，聚合站称已在官方页核实，以官方注册页显示为准。",
+   "summary": "River 推理平台新账号送 $25 注册额度，免绑卡，可用于 DeepSeek、GLM、Qwen、Kimi 等模型调用，约合 167 元。未核实：未直读官方页，聚合站称已在官方页核实，以官方注册页显示为准。 网站评估（2026-12-16回扫）：不可用——River $25官网无条款、多报expired，未核实",
    "title": "River：新账号送 $25 模型调用额度（免绑卡）",
    "value_score": 4
   },
@@ -5595,7 +5597,7 @@
    "source_name": "优榜 AI 导航 ybqs.cn（2026-12-05 核实官方页面）",
    "source_url": "https://landing.ai",
    "status": "有效",
-   "summary": "文档识别平台 LandingAI 新账号自动进入 Explore 档，获 1000 积分，可用于 DPT-3 Pro、DPT-3 Verity 等文档解析与提取模型，官网体验台和模型接口共用；按标准档约 1.5 积分一页算，约可处理 660 页商务文档。注册后 90 天有效。未核实：未直读官方页，聚合站称已核官方页，以官方页面为准。",
+   "summary": "文档识别平台 LandingAI 新账号自动进入 Explore 档，获 1000 积分，可用于 DPT-3 Pro、DPT-3 Verity 等文档解析与提取模型，官网体验台和模型接口共用；按标准档约 1.5 积分一页算，约可处理 660 页商务文档。注册后 90 天有效。未核实：未直读官方页，聚合站称已核官方页，以官方页面为准。 网站可用：拆包文档解析（LandingAI 1000积分/90天，2026-12-16回扫：可领未领）",
    "title": "LandingAI：新用户领 1000 文档识别积分（约可处理 660 页）",
    "value_score": 3
   },
@@ -5773,14 +5775,14 @@
    "found_date": "2026-12-09",
    "how": "手机号注册并完成实名认证，Free 档需手动点击领取、不自动发放。",
    "id": "d382",
-   "last_verified": "2026-12-10",
-   "risk": "未核实官方页原文；免费期时长口径不一（有称长期、有称免费一个月）",
-   "source_name": "ai-deals-daily（未核实官方页）",
-   "source_url": "https://maas.unisound.com/token-plan",
+   "last_verified": "2026-12-16",
+   "risk": "须实名认证；Free 档须手动领取不自动发放；免费档长期口径以官方文档为准，政策变动可能调整",
+   "source_name": "云知声官方 Token Plan 文档（2026-12-16 直读核实）",
+   "source_url": "https://maas.unisound.com/docs/token-plan/overview",
    "status": "有效",
    "status_note": "2026-12-10 用户拍板：先记下。语音赠额对口，但要实名＋未核实，不急。",
-   "summary": "2026-12-08 补录。云知声 MaaS 的 U Plan 免费档（¥0）每周发放 2,500 积分，可调 U2-Flash、U2-Med 等 U 系列模型 API；另含语音识别、语音合成与 OCR 专项赠额（语音转写 8 小时、语音合成 4 万字、两款文档识别模型各 737.5 万 Token），配音活能用上。未核实：多渠道口径一致转述官方套餐页，未直读官方页原文，以官方公告为准。",
-   "title": "云知声 U Plan：Free 档每周 2,500 积分（未核实）",
+   "summary": "2026-12-08 补录。云知声 MaaS 的 U Plan 免费档（¥0）每周发放 2,500 积分，可调 U2-Flash、U2-Med 等 U 系列模型 API；另含语音识别、语音合成与 OCR 专项赠额（语音转写 8 小时、语音合成 4 万字、两款文档识别模型各 737.5 万 Token），配音活能用上。未核实：多渠道口径一致转述官方套餐页，未直读官方页原文，以官方公告为准。（2026-12-16 复核：已直读云知声官方 Token Plan 文档核实 Free 档口径：每周 2500 积分＋5 小时窗口 500 积分，官方估算约 6068 万 Token/周（缓存命中 90% 以上），另赠 U2-ASR 8 小时、U2-TTS 4 万字、U2-OCR 737.5 万 Token；须手动点「立即领取」、用套餐专属 Key。网站可用：TTS/ASR 可给网站配音供能。）",
+   "title": "云知声 U Plan：Free 档每周 2,500 积分（官方文档已核实）",
    "value_score": 3
   },
   {
@@ -5881,7 +5883,7 @@
    "source_url": "https://github.com/Phoeky/dsh-scnet-connect",
    "status": "有效",
    "status_note": "2026-12-10 亲验（API 侧）：咱用的是 Token Plan 套餐钥匙，只扣套餐积分、永不转现金扣费，实测调用通；传闻的 Max 每日领是另一套通用钥匙体系，不影响咱。套餐 2026-12-14 到期。",
-   "summary": "2026-12-08 起政策调整：SCNet-Max 由免费不限量改为每日领取 3000 万 Tokens，领取后 7 天内有效；不领取直接调用会报错或触发余额扣费。未核实：官方活动页未直接写明此条，依据为 DSH 插件作者 12-08 更新说明 + 奶昔论坛 12-08 帖，以官方公告为准。另 SCNet 官方双十一页已核实：新人礼 1 亿 Tokens（11-06 至 12-31）与光影智创每日免费 3 条 Seedance 2.5 视频均在页上。",
+   "summary": "2026-12-08 起政策调整：SCNet-Max 由免费不限量改为每日领取 3000 万 Tokens，领取后 7 天内有效；不领取直接调用会报错或触发余额扣费。未核实：官方活动页未直接写明此条，依据为 DSH 插件作者 12-08 更新说明 + 奶昔论坛 12-08 帖，以官方公告为准。另 SCNet 官方双十一页已核实：新人礼 1 亿 Tokens（11-06 至 12-31）与光影智创每日免费 3 条 Seedance 2.5 视频均在页上。 网站可用：校对/试玩补充池（SCNet MaaS新客1000万GLM-5.3-Flash，2026-12-16回扫：可领未领，12-31前注册、到账30天；客户端1亿不能接API）",
    "title": "超算互联网 SCNet-Max：改为每日免费领 3000 万 Tokens（未核实）",
    "value_score": 4
   },
@@ -5909,13 +5911,13 @@
    "found_date": "2026-12-09",
    "how": "在 Vercel AI Gateway 开 API Key，调 fish-audio/s3-pro（TTS）与 fish-audio/transcribe-2-pro（转录）。",
    "id": "d390",
-   "last_verified": "2026-12-10",
+   "last_verified": "2026-12-16",
    "risk": "免费仅至 12-31，之后付费；s3-pro-free 端点慢、无延迟/可用性保证，不适合实时场景",
    "source_name": "Vercel 官方 changelog",
    "source_url": "https://vercel.com/changelog/fish-audio-s3-pro-and-transcribe-2-pro-now-available-on-ai-gateway-for-free",
    "status": "有效",
    "status_note": "2026-12-10 用户拍板：先记下。年底前有大批配音/转录活再领（需 Mac 注册 Vercel）。",
-   "summary": "Vercel 2026-12-02 公告：Fish Audio S3 Pro（TTS，低延迟语音助手向）与 Transcribe 2 Pro（ASR，带说话人分离、词级时间戳）在 Vercel AI Gateway 上免费至 2026-12-31；一个 Vercel API Key 调用、无需 Fish 账号。与用户现用的 Fish 免费档不同——这是完整版 S3 Pro 免费 + 转录，对配音/转录 workflow 有用。Vercel 官方 changelog 已核实。",
+   "summary": "Vercel 2026-12-02 公告：Fish Audio S3 Pro（TTS，低延迟语音助手向）与 Transcribe 2 Pro（ASR，带说话人分离、词级时间戳）在 Vercel AI Gateway 上免费至 2026-12-31；一个 Vercel API Key 调用、无需 Fish 账号。与用户现用的 Fish 免费档不同——这是完整版 S3 Pro 免费 + 转录，对配音/转录 workflow 有用。Vercel 官方 changelog 已核实。 网站可用：配音短期顶替（Vercel网关Fish S3 Pro免费，2026-12-16回扫：可领未领，仅至2026-12-31）",
    "title": "Vercel AI Gateway：Fish Audio S3 Pro 与 Transcribe 2 Pro 免费至 12-31",
    "value_score": 3
   },
@@ -6339,7 +6341,7 @@
    "source_url": "https://platform.moss.cn/pricing",
    "status": "待领",
    "status_note": "2026-12-11 真对话实测通：语音问「你好，请用一句话介绍你自己」，moss-live-1.1 语音回复约 4.6 秒，usage 只报时长无扣费字段，账户 0 积分照常可用，限免属实。调用脚本 ~/workspace/tools/moss_live_call.py。",
-   "summary": "复旦 MOSS 实时对话模型 MOSS-Live-1.1 官方定价页明示限时免费：语音通话、视频通话、待机、会话内联网搜索全按 ¥0 计费（原价语音 ¥0.25/分钟、视频 ¥0.40/分钟），0 积分扣除。能听能看，可做语音助手/视频问答原型。官方未公布截止日。已回官方定价页核实。",
+   "summary": "复旦 MOSS 实时对话模型 MOSS-Live-1.1 官方定价页明示限时免费：语音通话、视频通话、待机、会话内联网搜索全按 ¥0 计费（原价语音 ¥0.25/分钟、视频 ¥0.40/分钟），0 积分扣除。能听能看，可做语音助手/视频问答原型。官方未公布截止日。已回官方定价页核实。 网站可用：语音供能（MOSS-Live，2026-12-16回扫：已接入）",
    "title": "复旦 MOSS-Live-1.1 实时语音/视频限时免费（¥0）",
    "value_score": 4
   },
@@ -6371,7 +6373,7 @@
    "source_name": "Speechmatics 官方定价页",
    "source_url": "https://www.speechmatics.com/pricing",
    "status": "有效",
-   "summary": "老牌语音转写厂，55+ 语言、带说话人分离。官方定价页「Start free · $100」：注册赠金 12 个月有效，用完免费档直接暂停不自动扣费；TTS 首 100 万字符免费。$100 按其 Melia 1 价约够转 600 小时音频。配音/转写线多一个大额备胎。已回官方定价页核实，绑卡口径未核实。",
+   "summary": "老牌语音转写厂，55+ 语言、带说话人分离。官方定价页「Start free · $100」：注册赠金 12 个月有效，用完免费档直接暂停不自动扣费；TTS 首 100 万字符免费。$100 按其 Melia 1 价约够转 600 小时音频。配音/转写线多一个大额备胎。已回官方定价页核实，绑卡口径未核实。 网站评估（2026-12-16回扫）：不可用——Speechmatics TTS无中文音色（仅英文）",
    "title": "Speechmatics 新账号 $100 额度 + TTS 前 100 万字符免费",
    "value_score": 4
   },
@@ -6523,7 +6525,7 @@
    "source_url": "https://raon.krafton.ai/en/docs/usage",
    "status": "有效",
    "status_note": "2026-12-14 复核：KRAFTON 官方文档仍写限时免费、无硬截止；涛哥 12/11 期补录，非新发",
-   "summary": "韩国游戏公司 KRAFTON（PUBG 那家）自研 30B 模型 Raon-1 mini，官方文档写明 API 限时免费、OpenAI 兼容格式、上下文 262144 Token；2026-11-25 发布、已进行多日今日才收录，官方未给硬截止、随时可能收。可接进现有工具当备用模型，中文表现未核实。",
+   "summary": "韩国游戏公司 KRAFTON（PUBG 那家）自研 30B 模型 Raon-1 mini，官方文档写明 API 限时免费、OpenAI 兼容格式、上下文 262144 Token；2026-11-25 发布、已进行多日今日才收录，官方未给硬截止、随时可能收。可接进现有工具当备用模型，中文表现未核实。 网站可用：粗活供能候选（KRAFTON Raon限免，2026-12-16回扫：可领未领，中文表现未核实）",
    "title": "KRAFTON Raon-1 mini：API 限时免费（OpenAI 兼容）",
    "value_score": 3
   },
@@ -6550,7 +6552,7 @@
    "found_date": "2026-12-12",
    "how": "官方活动页点立即领取、填邮箱，下载链接和注册码发邮箱。",
    "id": "d430",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-16",
    "risk": "多为 Windows 版、部分支持 Mac；禁止多邮箱/自动化刷取；赠送版 VideoProc Converter AI 为旧版模型。",
    "source_name": "VideoProc 官方活动页",
    "source_url": "https://www.videoproc.com/zh/campaign/adventscalender.htm?ttref=2612-vpc-xmas-app-ocy",
@@ -6567,7 +6569,7 @@
    "found_date": "2026-12-12",
    "how": "ola.cv 搜 7 位以上域名，结账填码 HAXIN26，确认 $0.00 再提交。",
    "id": "d431",
-   "last_verified": "2026-12-12",
+   "last_verified": "2026-12-16",
    "risk": "未核实官方优惠码；6位及以下为溢价域名不免费；仅首年免费、续费 $10/年。",
    "source_name": "Appinn 线索（未核实）",
    "source_url": "https://www.appinn.com/eggs-1year-cv-domain/",
@@ -6670,7 +6672,7 @@
    "source_name": "聚合站转述（未核实）",
    "source_url": "https://asari.ai/pricing",
    "status": "有效",
-   "summary": "聚合站转述海外推理服务商 Asari 新用户送 $20 额度跑 DeepSeek V4.1 Flash，称至12-31、名额有限、额度发放后30天过期；官方站与定价页本次直读未见 $20 横幅原文，未核实。",
+   "summary": "聚合站转述海外推理服务商 Asari 新用户送 $20 额度跑 DeepSeek V4.1 Flash，称至12-31、名额有限、额度发放后30天过期；官方站与定价页本次直读未见 $20 横幅原文，未核实。 网站评估（2026-12-16回扫）：不可用——Asari促销credit已领完，官网已无$20文案",
    "title": "Asari AI 新用户 $20 推理额度（未核实）",
    "value_score": 3
   },
@@ -6702,7 +6704,7 @@
    "source_name": "Cerebras 官方博客",
    "source_url": "https://www.cerebras.ai/blog/inkling-2",
    "status": "待领",
-   "summary": "12月11日上线。Thinking Machines Lab 的 594B 多模态推理模型上线 Cerebras Cloud，OpenAI 兼容 API（模型 ID inkling-2-small），官方称最高 2000 Token/秒。部分核实：官方博客写明限时预览至 2027-01-13、可免费试用，预览价输入 $0.19、输出 $1.50 每百万 Token；但免费试用的具体额度、限流与是否须绑支付方式官方博客未写，以 Cerebras Cloud 控制台为准。与站内 d200（Cerebras $5 体验额度）是同一平台不同活动。（2026-12-14 已实测：账号绑卡后 inkling-2-small 直连 200 出全文，713 completion tokens 用时 1.419 秒约 502 tok/s，扣费走 $5 促销额度。模型列表另有 gpt-oss-120b、qwen-3.8-27b。）",
+   "summary": "12月11日上线。Thinking Machines Lab 的 594B 多模态推理模型上线 Cerebras Cloud，OpenAI 兼容 API（模型 ID inkling-2-small），官方称最高 2000 Token/秒。部分核实：官方博客写明限时预览至 2027-01-13、可免费试用，预览价输入 $0.19、输出 $1.50 每百万 Token；但免费试用的具体额度、限流与是否须绑支付方式官方博客未写，以 Cerebras Cloud 控制台为准。与站内 d200（Cerebras $5 体验额度）是同一平台不同活动。（2026-12-14 已实测：账号绑卡后 inkling-2-small 直连 200 出全文，713 completion tokens 用时 1.419 秒约 502 tok/s，扣费走 $5 促销额度。模型列表另有 gpt-oss-120b、qwen-3.8-27b。） 网站可用：试玩兜底（Cerebras Inkling，2026-12-16回扫：已接入）",
    "title": "Cerebras Inkling 2 Small 限时预览：官方称可免费试用至 2027-01-13",
    "value_score": 3
   },
@@ -6750,7 +6752,7 @@
    "source_name": "OpenAI 官方开发者页",
    "source_url": "https://developers.openai.com/codex/community/codex-for-oss/",
    "status": "有效",
-   "summary": "12月11日炙心榜新增收录。OpenAI 官方页写明：开源项目核心维护者（core maintainer 或 widely used public project）可申请 6 个月 ChatGPT Pro with Codex、Codex Security 条件访问（逐案审核）及开源基金（100 万美元池）API credits，额度按项目审核。官方未写统一申请截止。获批价值高但门槛高：用户的 cyber-egg-feed 非广泛使用项目，过审概率低，报备由他拍板要不要申请。",
+   "summary": "12月11日炙心榜新增收录。OpenAI 官方页写明：开源项目核心维护者（core maintainer 或 widely used public project）可申请 6 个月 ChatGPT Pro with Codex、Codex Security 条件访问（逐案审核）及开源基金（100 万美元池）API credits，额度按项目审核。官方未写统一申请截止。获批价值高但门槛高：用户的 cyber-egg-feed 非广泛使用项目，过审概率低，报备由他拍板要不要申请。 网站评估（2026-12-16回扫）：不可用——Codex for OSS额度限定开源项目维护，挪用不合规",
    "title": "OpenAI Codex for Open Source：开源维护者申请 6 个月 ChatGPT Pro + API 额度",
    "value_score": 4
   },
@@ -6782,7 +6784,7 @@
    "source_name": "AMD 官方开发者计划页",
    "source_url": "https://developer.amd.com/cloud-credit/",
    "status": "有效",
-   "summary": "12月11日炙心榜补录。加入 AMD AI Developer Program 后可申请 $100 AMD Instinct GPU 云算力（MI300X，约 50 小时），可跑推理、训练、微调。AMD 官方云额度页写明 $100 complimentary credit、激活后 30 天过期，须填表申请、账号验证后邮件发激活指引，资格与发放由 AMD 审核决定。与站内 d249（Token Lab 5 点）同计划不同权益，官方页为二选一口径。审核制非注册即得，是 GPU 算力额度不是现成模型 API，需自己部署。",
+   "summary": "12月11日炙心榜补录。加入 AMD AI Developer Program 后可申请 $100 AMD Instinct GPU 云算力（MI300X，约 50 小时），可跑推理、训练、微调。AMD 官方云额度页写明 $100 complimentary credit、激活后 30 天过期，须填表申请、账号验证后邮件发激活指引，资格与发放由 AMD 审核决定。与站内 d249（Token Lab 5 点）同计划不同权益，官方页为二选一口径。审核制非注册即得，是 GPU 算力额度不是现成模型 API，需自己部署。 网站评估（2026-12-16回扫）：不适合——AMD $100仅GPU开发算力且禁为第三方提供服务",
    "title": "AMD AI 开发者计划：申请 $100 Developer Cloud 算力额度（约 50 小时）",
    "value_score": 4
   },
@@ -6798,7 +6800,7 @@
    "source_name": "Numes 官方文档",
    "source_url": "https://numes.ai/docs/models",
    "status": "有效",
-   "summary": "多供应商聚合网关：模型 ID 加 :free 后缀只走 0 元端点，Numes 官方文档写明无免费端点时以 0 成本报错（404/503）、不扣费；免费请求须验证邮箱，有独立限流。当前免费池规模小（社区 12 月实测链上约 2 个免费模型，名单随供应变动），无固定 Token 包，免费池内不限总次数但受 RPM 限流。适合当免费备用线路接进自己工具。运营方不明：聚合网关由独立供应商供货，运营主体与数据留存政策未核实，勿传敏感内容。",
+   "summary": "多供应商聚合网关：模型 ID 加 :free 后缀只走 0 元端点，Numes 官方文档写明无免费端点时以 0 成本报错（404/503）、不扣费；免费请求须验证邮箱，有独立限流。当前免费池规模小（社区 12 月实测链上约 2 个免费模型，名单随供应变动），无固定 Token 包，免费池内不限总次数但受 RPM 限流。适合当免费备用线路接进自己工具。运营方不明：聚合网关由独立供应商供货，运营主体与数据留存政策未核实，勿传敏感内容。 网站可用：兜底线（Numes :free池永不回落付费，2026-12-16回扫：可领未领，数据留存未核实）",
    "title": "Numes 网关 :free 免费模型池：只走 0 元端点、永不回落付费",
    "value_score": 3
   },
@@ -6814,7 +6816,7 @@
    "source_name": "GlobeNewswire（Lebrel 公司新闻稿）",
    "source_url": "https://www.globenewswire.com/news-release/2026/11/18/3405363/0/en/lebrel-brings-uncensored-deepseek-v4-1-flash-from-0-13-per-million-input-tokens-adds-alibaba-s-qwen4-max-on-day-one.html",
    "status": "有效",
-   "summary": "未核实、以官方页为准。主打无审查版 DeepSeek V4.1 Flash 的推理平台：据其公司新闻稿（GlobeNewswire，2026-11-18）与多家 12 月初复核报道，公开测试期每天 UTC 15:00–19:00（北京时间 23:00–03:00）免费调用，窗内不限量（受可用性与用量限制）；另有免费档每日 20 次对话加 20 张图。未直读 lebrel.ai 定价页核实，口径以官方页为准。适合夜里跑批处理；运营方不明，勿传敏感内容。用户已有炮灰号连 superbot 的路线，此条仅作情报报备。",
+   "summary": "未核实、以官方页为准。主打无审查版 DeepSeek V4.1 Flash 的推理平台：据其公司新闻稿（GlobeNewswire，2026-11-18）与多家 12 月初复核报道，公开测试期每天 UTC 15:00–19:00（北京时间 23:00–03:00）免费调用，窗内不限量（受可用性与用量限制）；另有免费档每日 20 次对话加 20 张图。未直读 lebrel.ai 定价页核实，口径以官方页为准。适合夜里跑批处理；运营方不明，勿传敏感内容。用户已有炮灰号连 superbot 的路线，此条仅作情报报备。 网站评估（2026-12-16回扫）：不可用——Lebrel API免费分钟实测为零",
    "title": "Lebrel 每日北京时间 23:00–03:00 免费窗 + 免费档（未核实）",
    "value_score": 2
   },
@@ -6955,7 +6957,7 @@
    "found_date": "2026-12-13",
    "how": "在 12月16日 23:59 前新注册 TRAE 中国版账号，登录桌面端选 MiniMax-M4 使用。",
    "id": "d455",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "risk": "仅限活动期新注册用户，老用户不参与；须用桌面端",
    "source_name": "TRAE 官方中文社区",
    "source_url": "https://forum.trae.cn/t/topic/610660",
@@ -6977,7 +6979,7 @@
    "source_name": "AIJP（第三方，未回华为官方页核实）",
    "source_url": "https://aijp.jizhiku.net/archives/51373",
    "status": "有效",
-   "summary": "未核实、以官方公告为准。资源雷达 12-12 转 TG 线报称华为开发者每天可领 5 亿 DS v4.1 算力；今晨定向搜索只找到第三方 AIJP 12-12 文章（称实名开发者每日可领至多 5 亿 DS compute units、按日刷新不结转、仅限 DS 计费的 AI 资源），未找到华为官方活动页或官方公告原文，DS 单位与 Token 的换算、领取入口均未核实。用户有华为云账号（积分两号在跑），若属实价值高，建议登录华为开发者平台权益中心看一眼有无此卡再定，晨扫未代领。",
+   "summary": "未核实、以官方公告为准。资源雷达 12-12 转 TG 线报称华为开发者每天可领 5 亿 DS v4.1 算力；今晨定向搜索只找到第三方 AIJP 12-12 文章（称实名开发者每日可领至多 5 亿 DS compute units、按日刷新不结转、仅限 DS 计费的 AI 资源），未找到华为官方活动页或官方公告原文，DS 单位与 Token 的换算、领取入口均未核实。用户有华为云账号（积分两号在跑），若属实价值高，建议登录华为开发者平台权益中心看一眼有无此卡再定，晨扫未代领。 网站评估（2026-12-16回扫）：不可用——华为DevEco Code无通用API，5亿数字未核实",
    "title": "华为开发者福利：每天 5 亿 DS 算力单位（未核实）",
    "value_score": 3
   },
@@ -6993,7 +6995,7 @@
    "source_name": "OrcaRouter 官方模型页",
    "source_url": "https://www.orcarouter.ai/models/deepseek/deepseek-v4.1-flash-free",
    "status": "有效",
-   "summary": "今晨直读 OrcaRouter 官方模型页核实：deepseek/deepseek-v4.1-flash-free 输入输出均 $0、用量永不扣余额，超限返回 429 限流；免费档限流较保守，具体配额以其定价页为准。模型为 1M 上下文、多模态输入，OpenAI 兼容接口，支持零数据留存（ZDR）路由。适合当免费备用线路接进自己工具，与站内 SCNet、EdgeOne、Dahl 的免费 V4.1 路线互补。聚合网关，运营与数据政策以其官网为准，敏感内容慎传。",
+   "summary": "今晨直读 OrcaRouter 官方模型页核实：deepseek/deepseek-v4.1-flash-free 输入输出均 $0、用量永不扣余额，超限返回 429 限流；免费档限流较保守，具体配额以其定价页为准。模型为 1M 上下文、多模态输入，OpenAI 兼容接口，支持零数据留存（ZDR）路由。适合当免费备用线路接进自己工具，与站内 SCNet、EdgeOne、Dahl 的免费 V4.1 路线互补。聚合网关，运营与数据政策以其官网为准，敏感内容慎传。 网站评估（2026-12-16回扫）：搁置——OrcaRouter须绑老GitHub账号，待GitHub找回",
    "title": "OrcaRouter：DeepSeek V4.1 Flash 免费路由（$0，限流）",
    "value_score": 3
   },
@@ -7042,7 +7044,7 @@
    "source_name": "Fortytwo 官方文档定价页",
    "source_url": "https://docs.fortytwo.network/docs/pricing",
    "status": "待领",
-   "summary": "海外小厂 Fortytwo 官方定价页列 deepseek/deepseek-v4.1-flash-1017:free 输入/缓存/输出均为 $0，2026-12-14 官方文档直读核实；未公布结束日，官方称可随时变更或撤下免费模型。Free 档限额已核实（官方 Tiers and limits 页）：10 次/分钟、250 次/小时，未缓存输入 50 万/小时、300 万/天，输出 10 万/小时、100 万/天；免费模型零余额可用。用户 2026-12-14 已拍板领取并完成注册接线：账号 fortytwo@xiaoluan.cc（Free 档、余额 $0），连接器 custom.fortytwo 已验活（2026-12-14 直连 :free 模型 200 返回，54 tokens）；中转站渠道 #52 已建并流式实测通（2026-12-14，logs 2706 定案 channel 52；免费档整条约 33 秒，适合非时效粗活）。适合当免费备份位跑非隐私粗活。",
+   "summary": "海外小厂 Fortytwo 官方定价页列 deepseek/deepseek-v4.1-flash-1017:free 输入/缓存/输出均为 $0，2026-12-14 官方文档直读核实；未公布结束日，官方称可随时变更或撤下免费模型。Free 档限额已核实（官方 Tiers and limits 页）：10 次/分钟、250 次/小时，未缓存输入 50 万/小时、300 万/天，输出 10 万/小时、100 万/天；免费模型零余额可用。用户 2026-12-14 已拍板领取并完成注册接线：账号 fortytwo@xiaoluan.cc（Free 档、余额 $0），连接器 custom.fortytwo 已验活（2026-12-14 直连 :free 模型 200 返回，54 tokens）；中转站渠道 #52 已建并流式实测通（2026-12-14，logs 2706 定案 channel 52；免费档整条约 33 秒，适合非时效粗活）。适合当免费备份位跑非隐私粗活。 网站可用：粗活供能（Fortytwo，2026-12-16回扫：已接入，偏慢）",
    "title": "Fortytwo：DeepSeek V4.1 Flash 免费接口（$0）",
    "value_score": 3
   },
@@ -7138,7 +7140,7 @@
    "source_name": "serverkueche 实测（引用 netcup 文档）",
    "source_url": "https://serverkueche.de/tutorials/netcup-eos-praxistest/",
    "status": "有效",
-   "summary": "德国 netcup 新云平台 EOS 处于 Friends & Family 阶段：每月赠 €200 Credits（每月自动补足不滚存），额度内开机器不收费，正式上线（2027 年）后免费额度结束、按小时计费；机器与数据保留到上线之后。配额约 20 核/64GB/300GB 高可用存储+100GB 本地、5 个公网 IPv4（维也纳等节点），实测能开 4 台 4核16G。2026-12-11 起社区热议，今日才收录。官方原文未直读，口径来自德国实测站引用 netcup 文档与多家社区帖交叉，未核实以官方为准。",
+   "summary": "德国 netcup 新云平台 EOS 处于 Friends & Family 阶段：每月赠 €200 Credits（每月自动补足不滚存），额度内开机器不收费，正式上线（2027 年）后免费额度结束、按小时计费；机器与数据保留到上线之后。配额约 20 核/64GB/300GB 高可用存储+100GB 本地、5 个公网 IPv4（维也纳等节点），实测能开 4 台 4核16G。2026-12-11 起社区热议，今日才收录。官方原文未直读，口径来自德国实测站引用 netcup 文档与多家社区帖交叉，未核实以官方为准。 网站可用：海外托管备选（netcup EOS内测，2026-12-16回扫：可领未领，邀请制、欧洲节点）",
    "title": "netcup EOS 云平台内测：每月 €200 免费额度（至 2027 年正式上线）",
    "value_score": 4
   },
@@ -7170,7 +7172,7 @@
    "source_name": "Oracle 官方文档 Always Free Resources",
    "source_url": "https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier_topic-Always_Free_Resources.htm",
    "status": "有效",
-   "summary": "甲骨文云永久免费层（非限时活动，12-13 雷达帖提及对象存储、今日才收录）：ARM 实例合计 2 OCPU/12GB（2026 年 6 月前为 4 OCPU/24GB，已缩水）、2 台 AMD 小机、200GB 块存储、20GB 对象存储（5 万次 API 请求/月）、2 个 20GB Autonomous 数据库、每月 10TB 出站流量；另新户 $300 试用金 30 天。Always Free 资源在账号存续期永久免费、仅限注册时选定的主区域。",
+   "summary": "甲骨文云永久免费层（非限时活动，12-13 雷达帖提及对象存储、今日才收录）：ARM 实例合计 2 OCPU/12GB（2026 年 6 月前为 4 OCPU/24GB，已缩水）、2 台 AMD 小机、200GB 块存储、20GB 对象存储（5 万次 API 请求/月）、2 个 20GB Autonomous 数据库、每月 10TB 出站流量；另新户 $300 试用金 30 天。Always Free 资源在账号存续期永久免费、仅限注册时选定的主区域。 网站可用：托管降本（Oracle Always Free ARM+20GB存储，2026-12-16回扫：在办，租户开通中）",
    "title": "Oracle Cloud Always Free：永久免费 ARM 服务器 + 20GB 对象存储",
    "value_score": 4
   },
@@ -7218,7 +7220,7 @@
    "source_name": "key ruo 站长 LINUX DO 帖",
    "source_url": "https://linux.do/t/topic/3353826",
    "status": "有效",
-   "summary": "站长本人 LINUX DO 帖（2026-12-13）核实：站内现有 gpt-6.3-astra 与 gpt-6.1-sol 两个模型，OpenAI 兼容接口（api.keyruo.com），GPT 分组倍率 0.75 按 Token 扣费；注册送 100 额度（LINUX DO 一键登录到账，邮箱注册须绑 LINUX DO 账号才能调用）；新用户加 TG 群可领一次兑换码；回帖抽奖 20 位每人 300 额度，截止北京时间 2026-12-18 23:59。原线索称有 Claude Opus 5.5 不成立：站长明说 Claude 号池已被封、月底前计划上 Opus 5.5 系列，目前没有。与已有 Jarvis Astra 通道功能重叠，价值在多一条备胎。（2026-12-15 复核）LINUX DO 原帖仍在，抽奖截止 2026-12-18T15:59:00Z（北京时间 12-18 23:59），与条目一致，仍有效；该站含邀请奖励机制，按站规只报不推邀请。",
+   "summary": "站长本人 LINUX DO 帖（2026-12-13）核实：站内现有 gpt-6.3-astra 与 gpt-6.1-sol 两个模型，OpenAI 兼容接口（api.keyruo.com），GPT 分组倍率 0.75 按 Token 扣费；注册送 100 额度（LINUX DO 一键登录到账，邮箱注册须绑 LINUX DO 账号才能调用）；新用户加 TG 群可领一次兑换码；回帖抽奖 20 位每人 300 额度，截止北京时间 2026-12-18 23:59。原线索称有 Claude Opus 5.5 不成立：站长明说 Claude 号池已被封、月底前计划上 Opus 5.5 系列，目前没有。与已有 Jarvis Astra 通道功能重叠，价值在多一条备胎。（2026-12-15 复核）LINUX DO 原帖仍在，抽奖截止 2026-12-18T15:59:00Z（北京时间 12-18 23:59），与条目一致，仍有效；该站含邀请奖励机制，按站规只报不推邀请。 网站评估（2026-12-16回扫）：搁置——key ruo公益站已搁置",
    "title": "key ruo 公益 API：Astra 免费通道（Opus 5.5 尚未上线）",
    "value_score": 3
   },
@@ -7453,7 +7455,7 @@
    "found_date": "2026-12-15",
    "how": "在 Meta Model API 官方文档开通账号并创建 API Key，模型 ID 用 muse-ember-1.1（Standard 模式）调用；官方定价页未写免费期必须绑卡，以账号开通页实际要求为准。",
    "id": "d486",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "risk": "需海外账号与海外网络环境，中国大陆可达性未核实；免费期后自动按量计费（输入 $0.07、输出 $0.35、缓存输入 $0.002 每百万 Token），已绑支付方式的账号到期后继续调用会扣费；联网搜索工具另收 $2.50/千次查询，不在免费 Token 内",
    "source_name": "Meta Model API 官方定价与限速文档",
    "source_url": "https://dev.meta.ai/docs/pricing-rate-limits.md",
@@ -7474,7 +7476,7 @@
    "source_name": "Subquadratic 官方站",
    "source_url": "https://subq.ai/",
    "status": "有效",
-   "summary": "Subquadratic 的超长上下文推理模型 Savant 1.4（单请求最长 400 万 Token，主打大仓库、长文档、长程 Agent 推理）官网横幅与定价区今日仍标「Savant and Snap are free for a limited time」，Snap 同在免费横幅内。适合一次性塞进整本剧本或大批资料做长文推理。模型 12月2日发布；ai-deals-daily 12-13 曾核到「free to use until December 13」旧文案，今日官网已换成节日限时免费文案，剩余天数无法确定、说停就停。注意与站内 d312「前 1 万名 $15」是两个口径：$15 文案今日官网首页仍未见、维持未核实，不要混写。",
+   "summary": "Subquadratic 的超长上下文推理模型 Savant 1.4（单请求最长 400 万 Token，主打大仓库、长文档、长程 Agent 推理）官网横幅与定价区今日仍标「Savant and Snap are free for a limited time」，Snap 同在免费横幅内。适合一次性塞进整本剧本或大批资料做长文推理。模型 12月2日发布；ai-deals-daily 12-13 曾核到「free to use until December 13」旧文案，今日官网已换成节日限时免费文案，剩余天数无法确定、说停就停。注意与站内 d312「前 1 万名 $15」是两个口径：$15 文案今日官网首页仍未见、维持未核实，不要混写。 网站可用：整本校对/长文推理（SubQ Savant 4M上下文限免，2026-12-16回扫：可领未领，250RPM，preview随时停、大陆可达性未实测）",
    "title": "SubQ Savant 1.4（及 Snap）：官网限时免费，结束日未公布",
    "value_score": 4
   },
@@ -7490,7 +7492,7 @@
    "source_name": "Meldport 官方免费模型页",
    "source_url": "https://meldport.com/free-models",
    "status": "有效",
-   "summary": "海外 API 网关站 Meldport：注册验证邮箱后每月白送 300 万 Token（输入输出共用一个池子），可调其标 :free 的模型：DeepSeek V4.1 Flash、GLM 5.3 Flash、GPT 6 Luna、GPT 5.6 Luna、MiniMax M3；每月 1 日 00:00 UTC 重置、不用不累积。官方写明无需手机号验证、无需先充值。适合当免费备用通道跑小活。长期月度机制，官方页未写结束日（页面标注 Last updated: 6 November 2026，模型目录快照 2026-12-14 仍在更新）。",
+   "summary": "海外 API 网关站 Meldport：注册验证邮箱后每月白送 300 万 Token（输入输出共用一个池子），可调其标 :free 的模型：DeepSeek V4.1 Flash、GLM 5.3 Flash、GPT 6 Luna、GPT 5.6 Luna、MiniMax M3；每月 1 日 00:00 UTC 重置、不用不累积。官方写明无需手机号验证、无需先充值。适合当免费备用通道跑小活。长期月度机制，官方页未写结束日（页面标注 Last updated: 6 November 2026，模型目录快照 2026-12-14 仍在更新）。 网站可用：粗活供能（Meldport渠道#55，2026-12-16回扫：已接入，每月300万）",
    "title": "Meldport：每月 300 万免费 Token（验证邮箱即领，免绑卡）",
    "value_score": 3
   },
@@ -7538,7 +7540,7 @@
    "source_name": "VLM Run 官方定价页",
    "source_url": "https://vlm.run/pricing",
    "status": "有效",
-   "summary": "VLM Run 是做文档、图片、音频、视频理解与抽取的 API（Orion 2 模型，可做 OCR、文档解析、图片问答、UI 解析），新账号自动得 $10 余额，官方 FAQ 写明无需绑卡；Starter 限速 10 请求/分钟。适合处理图片/文档素材时当免费试用位。官方未公布活动截止日与余额过期规则；属站内此前未收录的补录型条目，非近两天新发活动。",
+   "summary": "VLM Run 是做文档、图片、音频、视频理解与抽取的 API（Orion 2 模型，可做 OCR、文档解析、图片问答、UI 解析），新账号自动得 $10 余额，官方 FAQ 写明无需绑卡；Starter 限速 10 请求/分钟。适合处理图片/文档素材时当免费试用位。官方未公布活动截止日与余额过期规则；属站内此前未收录的补录型条目，非近两天新发活动。 网站可用：图片/文档素材处理（VLM Run $10，2026-12-16回扫：可领未领）",
    "title": "VLM Run：新账号 $10 免费注册余额（免绑卡）",
    "value_score": 3
   },
@@ -7554,7 +7556,7 @@
    "source_name": "SambaNova 官方限速文档",
    "source_url": "https://docs.sambanova.ai/docs/en/models/rate-limits.md",
    "status": "有效",
-   "summary": "美国 AI 芯片厂 SambaNova 的云 API 免费层：不绑支付方式即可用，现行免费模型 2 个（gpt-oss-120b、gemma-4-31B-it），每个每天 20 次请求、20 万 Token，OpenAI 兼容接口。长期免费层，官方未写截止日；非近两天新开，属站内此前未收录的存量免费层，今日回官方限速文档核实。",
+   "summary": "美国 AI 芯片厂 SambaNova 的云 API 免费层：不绑支付方式即可用，现行免费模型 2 个（gpt-oss-120b、gemma-4-31B-it），每个每天 20 次请求、20 万 Token，OpenAI 兼容接口。长期免费层，官方未写截止日；非近两天新开，属站内此前未收录的存量免费层，今日回官方限速文档核实。 网站评估（2026-12-16回扫）：不可用——SambaNova $5积分未到账、调用不可用",
    "title": "SambaNova SambaCloud 免费层：免绑卡每天每模型 20 次请求",
    "value_score": 2
   },
@@ -7581,7 +7583,7 @@
    "found_date": "2026-12-15",
    "how": "打开 Epic Games Store 移动端 App，用 Epic 账号登录，在免费游戏区领取《Horn》。",
    "id": "d494",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-16",
    "risk": "iOS 版锁区（仅欧盟、日本、巴西等 Epic 移动商店运营地区），安卓版全球可领；领取前以 Epic 移动端商店实际显示为准",
    "source_name": "Gameforce Mobile（与小众软件赛博领鸡蛋汇总三方一致）",
    "source_url": "https://www.gameforcemobile.com/news/6277-epic-games-offers-horn-remaster-free-on-mobile-until-december-17",
@@ -7605,6 +7607,118 @@
    "summary": "聚合站今日（2026-12-15）按国区 App Store 核价的五款限免（未回 App Store 直核，领前看商店是否显示 0 元）：Travel Animator 3D Video-TripQ 终身内购限免（原价约 ¥100，旅行路线动画视频工具，做视频能用）；Timer4 重力计时器 Lifetime Access 内购限免（约 ¥36）；Peacemaker 本体限免（¥22→¥0，亲子情绪沟通工具，用处不大）；NeverLate: Calendar Alarms 本体限免（¥15→¥0，日历变闹钟）；Slideshow Frames Premium 内购限免（约 ¥14，相册幻灯片）。均未公布截止日、随时恢复收费。用户主力是安卓，家里 iOS 设备（家人 iPhone、iPad）可领。Minpick 聚合页自相矛盾未收录。",
    "title": "iOS 国区今日限免五款：旅行动画/计时器/日历闹钟等（未回 App Store 直核）",
    "value_score": 2
+  },
+  {
+   "category": "AI相关",
+   "expires": "长期（免费计划每日重置，无到期日）",
+   "expires_date": null,
+   "found_date": "2026-12-15",
+   "how": "注册 Cloudflare 账号并验证邮箱 → 控制台 Workers AI → Create a Workers AI API Token（Workers AI Read+Edit）→ OpenAI 兼容 base https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/v1 调用。",
+   "id": "d496",
+   "last_verified": "2026-12-15",
+   "risk": "每天 10,000 Neurons 全模型共享、北京时间 8:00 重置，用完停不扣费；新模型（DeepSeek V4.1 Flash 1214、GLM-5.3、Inkling-2-Small）锁 Workers Paid $5/月；推理模型须大 max_tokens 否则回复为空",
+   "source_name": "免费 API 线索核实（2026-12-15 官方定价页亲核）",
+   "source_url": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+   "status": "待领",
+   "summary": "Cloudflare Workers AI 免费计划：每天 10,000 Neurons（约 $0.11/天），北京时间 8:00 重置，用完报错停不扣费，不绑卡不实名。OpenAI 兼容端点，54 个模型含 GLM-4.7-Flash、gpt-oss-120b/20b、Llama-3.3-70B、Gemma-4-26B、Qwen3.8-27B、Whisper 转写、FLUX 生图、bge 嵌入。GLM-4.7-Flash 免费池约 275K 输出 token/天、整本校对量级约 28 次/天。2026-12-15 已用 cloudflare@xiaoluan.cc 注册接通并实测（GLM 5.86s、gpt-oss-20b 2.63s），连接器 custom.cloudflare-workers-ai。",
+   "title": "Cloudflare Workers AI 每天 10000 Neurons 免费",
+   "value_score": 8
+  },
+  {
+   "id": "d497",
+   "category": "AI相关",
+   "title": "Sakana Code 上线送 $10 额度：前 5000 账号、免绑卡口径未写明",
+   "summary": "日本 Sakana AI 12 月 15 日上线的开源编程智能体 Sakana Code（支持 macOS/Linux，无 Windows 版；用户的 Mac 能装）。在 Sakana Code 内登录 Sakana API Platform 账号即得 $10 额度，前 5000 个账号、每账号一次，发放后 1 个月内有效。活动 2026-12-15 至 2027-01-31 23:59（日本时间）。网站可用：$10 额度可用于网站代码施工与维护的编程调用。已回官方页核实活动口径；是否绑卡官方页未写明，以注册页实际要求为准。",
+   "how": "官网下载 Sakana Code（Mac 版）→ 在工具内登录 Sakana API Platform 账号 → $10 额度自动到账（前 5000 名内）→ 1 个月内用完。",
+   "expires": "2027-01-31 23:59（日本时间）；额度发放后 1 个月内有效",
+   "expires_date": "2027-01-31",
+   "source_name": "Sakana AI 官方页（2026-12-16 核实）",
+   "source_url": "https://sakana.ai/code/",
+   "found_date": "2026-12-16",
+   "last_verified": "2026-12-16",
+   "risk": "前 5000 账号限量，领完即止；额度用完后按量扣费，注意别超额继续调用；仅 macOS/Linux",
+   "value_score": 3,
+   "status": "有效"
+  },
+  {
+   "id": "d498",
+   "category": "软件限免",
+   "title": "iOS 国区今日限免精选（12月16日）：路线规划/条码工具/SSH/计时器四款 0 元",
+   "summary": "2026-12-16 国区 App Store 限免中挑四款实用的：Map Play 路线距离规划本体 $9.99→0 元（今日首免，内含月度订阅内购，别误点）；Tag Shark 条码/NFC 工具 $2.99→0 元（iPhone/iPad/Mac/手表通用）；Termini SSH 客户端内购「永久 Pro」$3.99→0 元（先下 App 再进内购页 0 元领）；Timer4 重力计时器内购「Lifetime Access」$4.99→0 元（12 月 14 日起生效）。限免站按小时复核 App Store 价格，四款今日均为生效中且国区上架；最终以 App Store 实际显示 0 元为准，限免随时可能结束。与 12 月 15 日五款不重复。",
+   "how": "打开来源页点对应 App → 跳 App Store 国区确认显示 0 元再下载；内购型（Termini/Timer4）下载后进 App 内购页按 0 元领取永久版；Map Play 下载后不要点订阅内购。",
+   "expires": "限免随时结束（2026-12-16 校验生效中），以 App Store 显示为准",
+   "expires_date": "",
+   "source_name": "App Store 国区限免榜（2026-12-16 校验）",
+   "source_url": "https://zw.applecompare.com/free/2026-12-16",
+   "found_date": "2026-12-16",
+   "last_verified": "2026-12-16",
+   "risk": "限免价格随时恢复原价，领前务必看 App Store 是否显示 0 元；Map Play 含订阅内购，勿误订",
+   "value_score": 3,
+   "status": "有效"
+  },
+  {
+   "id": "d500",
+   "category": "AI相关",
+   "title": "OpenRouter 新增 z-ai/glm-5.3:free 免费模型（未核实，端点不稳定）",
+   "summary": "多家监测称 OpenRouter 12 月 15 日实时免费列表新增 z-ai/glm-5.3:free 与 ~z-ai/glm-latest:free，计价 $0；但二手监测称可用率仅约 29%、端点不稳定。未直读 OpenRouter 模型页核实，标未核实。网站可用（若属实）：GLM-5.3 可作网站校对/拟稿供能候选，但稳定性存疑，只适合当兜底不适合当主力。",
+   "how": "OpenRouter 注册建 Key 后试模型 id z-ai/glm-5.3:free；调不通或频繁报错就放弃，以 OpenRouter 模型页实际状态为准。",
+   "expires": "未核实（免费模型随时可能下线）",
+   "expires_date": "",
+   "source_name": "免费模型监测汇总（未核实官方页）",
+   "source_url": "https://cheapintel.com/blog/openrouter-free-models",
+   "found_date": "2026-12-16",
+   "last_verified": "2026-12-16",
+   "risk": "未核实：未直读 OpenRouter 官方模型页；二手监测称可用率约 29%、端点不稳定",
+   "value_score": 3,
+   "status": "有效"
+  },
+  {
+   "id": "d501",
+   "category": "AI相关",
+   "title": "ZZ 公益站（zz.7myz.cn）：Linux.do 一键注册送 5 额度（未核实）",
+   "summary": "模真真免费中转站列表 12 月 15 日新收录的公益站：称 Linux.do 一键注册送 5 额度，可用 gpt-6.2-astra/sol 等模型。公益站非官方运营，未回站内核实额度实账，标未核实。网站可用（若属实）：可作网站校对/试玩的临时供能候选，但公益站随时跑路，不能当网站主力通道。",
+   "how": "打开 zz.7myz.cn 用 Linux.do 账号一键注册后看站内额度与模型列表；注册门槛与额度以站内实际显示为准。",
+   "expires": "未核实（公益站随时可能下线）",
+   "expires_date": "",
+   "source_name": "模真真免费中转站列表（未核实站内）",
+   "source_url": "https://mozhenzhen.com/free-relays",
+   "found_date": "2026-12-16",
+   "last_verified": "2026-12-16",
+   "risk": "运营方不明、公益站随时跑路；勿传敏感内容、勿绑重要账号；额度口径未核实",
+   "value_score": 3,
+   "status": "有效"
+  },
+  {
+   "id": "d502",
+   "category": "AI相关",
+   "title": "LightCanvas AI 免费生图 API：每邮箱每天 10 张（未核实）",
+   "summary": "kirito8/free-newapi 免费站清单 12 月 15 日更新中收录的免费生图 API，称每邮箱每天免费 10 张。未逐站回站内核实注册门槛与实账，标未核实。网站可用（若属实）：可给网站场景图/封面生成供能，量小适合补位不适合主力。",
+   "how": "从来源仓库清单找到 LightCanvas 入口，按站内说明注册领取；以站内实际额度为准。",
+   "expires": "未核实",
+   "expires_date": "",
+   "source_name": "kirito8/free-newapi 清单（未核实站内）",
+   "source_url": "https://github.com/kirito8/free-newapi",
+   "found_date": "2026-12-16",
+   "last_verified": "2026-12-16",
+   "risk": "未核实：未回站内核实；免费站随时调整额度或下线，勿传敏感图片",
+   "value_score": 2,
+   "status": "有效"
+  },
+  {
+   "id": "d504",
+   "category": "免费机场",
+   "title": "免费机场 12 月试用线索三家：水牛云/海豚岛/CoCoDuck（未核实）",
+   "summary": "聚合站 12 月实测名单线索（未回各家官网核实，标未核实）：水牛云商店白嫖档输码 0 元激活、有效至 2026-12-31（聚合站实测 5 条节点仅 1 条美国 VLESS 在线，限 QQ/Gmail 注册）；海豚岛 VPN 注册送 30 天 5GB（节点仅新加坡/纽约/伦敦）；CoCoDuck 新用户 1 天 2GB 试用。试用码可能已被刷爆下架，以各家官网当下页面为准。",
+   "how": "从来源页找到各家官网入口后按官网说明注册试用；先小流量测速再决定是否长期用。",
+   "expires": "水牛云白嫖档至 2026-12-31（聚合站口径，未核实）",
+   "expires_date": "2026-12-31",
+   "source_name": "机场聚合站实测名单（未核实官网）",
+   "source_url": "https://jichangtuijian1.com/paihangbang/mianfei-vpn",
+   "found_date": "2026-12-16",
+   "last_verified": "2026-12-16",
+   "risk": "免费机场通病：可能记录访问、随时跑路、速度不稳，敏感账号勿用免费机场；未核实各家官网，试用码可能已失效",
+   "value_score": 2,
+   "status": "有效"
   },
   {
    "id": "s1",
@@ -7640,5 +7754,5 @@
   }
  ],
  "note": "分享定制版：已剔除宠物猫咪、英雄联盟手游分类与仅限中国联通用户的条目，新增平台游戏分类；个人称呼与账号信息已中性化；原状态「已领」统一改为「待领」。情报时效性强，以各平台活动页当时显示为准。",
- "updated_at": "2026-12-15"
+ "updated_at": "2026-12-16"
 }
