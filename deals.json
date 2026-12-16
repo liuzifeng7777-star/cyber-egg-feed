@@ -7611,7 +7611,7 @@
   {
    "category": "AI相关",
    "expires": "长期（免费计划每日重置，无到期日）",
-   "expires_date": null,
+   "expires_date": "",
    "found_date": "2026-12-15",
    "how": "注册 Cloudflare 账号并验证邮箱 → 控制台 Workers AI → Create a Workers AI API Token（Workers AI Read+Edit）→ OpenAI 兼容 base https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/v1 调用。",
    "id": "d496",
